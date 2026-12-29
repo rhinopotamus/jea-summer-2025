@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ol marker="A.">
+    <li>
+        <p>
+            What the decimal approximation of the number <m>e</m> to one decimal place is?
+        </p>
+    </li>
+
+    <li>
+        <p>
+            How to evaluate an exponential function that involves <m>e</m>?
+        </p>
+    </li>
+
+    <li>
+        <p>
+            How to use successive approximation to solve an exponential equation involving <m>e</m>?
+        </p>
+    </li>
+
+    <li>
+        <p>
+            How to use the Natural Log Formula (and <m>\ln</m>) to solve an exponential equation involving <m>e</m>?
+        </p>
+    </li>
+
+    <li>
+        <p>
+            How to write an exponential equation using a growth factor <m>g</m> (like 1.06) as an exponential equation involving <m>e</m>, and vice versa, using the Exponential Base Change Formula?
+        </p>
+    </li>
+
+    <li>
+        <p>
+            How to tell whether an exponential function is increasing or decreasing, from equations using either the growth factor <m>g</m> or the number <m>e</m> as the base?
+        </p>
+    </li>
+</ol>

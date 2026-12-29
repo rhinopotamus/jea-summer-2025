@@ -1,7 +1,9 @@
-<section>
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<section xml:id="sec-8-4-Exp_functions" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Exponential functions with base <m>e</m></title>
 
-    <subsection>
+    <subsection xml:id="ss-8-4-losing-fizz" component="not-workbook">
         <title>Seltzer loses its fizz</title>
 
         <p>
@@ -9,19 +11,19 @@
         </p>
     </subsection>
 
-    <subsection>
+    <subsection xml:id="ss-8-4-exp-with-e" component="not-workbook">
         <title>An exponential equation with <m>e</m></title>
 
         <p>
             Because the rate at which carbon dioxide escapes depends on how much is left in the drink, Tallulah models this decrease in fizziness with the equation:
             <md>
-                c(t) = 100e^{-.025T}
+                c(t) = 100e^{-0.025T}
             </md>
             where <m>C=c(T)</m> is the remaining carbonation (as a percentage of the carbonation of a fresh can). after <m>T</m> minutes.
         </p>
 
         <p>
-            You might notice the letter <m>e</m> in the equation. In calculus and many of the sciences, exponential equations are mainly written with base <m>e</m>. Don't let it throw you off: <m>e \approx 2.71828</m> is a just special constant much like <m>\pi \approx 3.14159</m>.
+            You might notice the letter <m>e</m> in the equation. In calculus and many of the sciences, exponential equations are mainly written with base <m>e</m>. Don't let it throw you off: <m>e \approx 2.71828</m> is just a special constant much like <m>\pi \approx 3.14159</m>.
         </p>
 
         <p>
@@ -38,7 +40,7 @@
         <p>
             For example, Tallulah can find the percentage of carbonation that remains after 5 minutes by evaluating
             <md>
-                c(5) = 100e^{-.025(5)}= 100 * \fbox{\texttt{INV}}\fbox{\texttt{LN}}(-.025*5) = 88.2496902585\ldots \approx 88 \%
+                c(5) = 100e^{-0.025(5)}= 100 * \fbox{\texttt{INV}}\fbox{\texttt{LN}}(-0.025*5) = 88.2496902585\ldots \approx 88 \%
             </md>
             After 5 minutes, about 88%of the carbonation remains.
         </p>
@@ -47,56 +49,54 @@
             Tallulah makes a table showing the remaining carbonation at different times.
         </p>
 
-        <blockquote>
-            <tabular>
-                <col halign="center" right="minor"/>
-                <col halign="center" right="minor"/>
-                <col halign="center" right="minor"/>
-                <col halign="center" right="minor"/>
-                <col halign="center" right="minor"/>
-                <col halign="center" right="minor"/>
-                <col halign="center" right="minor"/>
-                <col halign="center" right="minor"/>
-                <col halign="center"/>
-                <row bottom="minor">
-                    <cell><m>T</m></cell>
-                    <cell>0</cell>
-                    <cell>5</cell>
-                    <cell>10</cell>
-                    <cell>20</cell>
-                    <cell>30</cell>
-                    <cell>45</cell>
-                    <cell>60</cell>
-                    <cell>90</cell>
-                </row>
+        <tabular>
+            <col halign="center" right="minor"/>
+            <col halign="center" right="minor"/>
+            <col halign="center" right="minor"/>
+            <col halign="center" right="minor"/>
+            <col halign="center" right="minor"/>
+            <col halign="center" right="minor"/>
+            <col halign="center" right="minor"/>
+            <col halign="center" right="minor"/>
+            <col halign="center"/>
+            <row bottom="minor">
+                <cell><m>T</m></cell>
+                <cell>0</cell>
+                <cell>5</cell>
+                <cell>10</cell>
+                <cell>20</cell>
+                <cell>30</cell>
+                <cell>45</cell>
+                <cell>60</cell>
+                <cell>90</cell>
+            </row>
 
-                <row>
-                    <cell><m>C=c(T)</m></cell>
-                    <cell>100</cell>
-                    <cell>88</cell>
-                    <cell>78</cell>
-                    <cell>61</cell>
-                    <cell>47</cell>
-                    <cell>32</cell>
-                    <cell>22</cell>
-                    <cell>11</cell>
-                </row>
-            </tabular>
-        </blockquote>
+            <row>
+                <cell><m>C=c(T)</m></cell>
+                <cell>100</cell>
+                <cell>88</cell>
+                <cell>78</cell>
+                <cell>61</cell>
+                <cell>47</cell>
+                <cell>32</cell>
+                <cell>22</cell>
+                <cell>11</cell>
+            </row>
+        </tabular>
 
         <p>
             Next, she draws the graph.
         </p>
 
-        <blockquote>
-            <image>
-                <latex-image>[x=0.12cm, y=0.055cm]
+        <image>
+            <latex-image xml:id="tikz-8-4-carbonation">
+\begin{tikzpicture}[x=0.12cm, y=0.055cm]
     % Grid lines (every 5 on T up to 90, every 10 on C from 10 to 100)
     \foreach \t in {5,10,15,20,25,30,35,40,45,50,55,60,65,70,75,80,85,90} {
-      \draw[gray!20] (\t,0) -- (\t,105);
+    \draw[gray!20] (\t,0) -- (\t,105);
     }
     \foreach \c in {10,20,30,40,50,60,70,80,90,100} {
-      \draw[gray!20] (0,\c) -- (92,\c);
+    \draw[gray!20] (0,\c) -- (92,\c);
     }
 
     % Axes (no units on labels)
@@ -105,20 +105,20 @@
 
     % Horizontal ticks every 5 up to 90 (no label for 0)
     \foreach \t in {5,10,15,20,25,30,35,40,45,50,55,60,65,70,75,80,85,90} {
-      \draw (\t,0) -- (\t,-2.5);
+    \draw (\t,0) -- (\t,-2.5);
     }
     \foreach \t in {10,20,30,40,50,60,70,80,90} {
-      \node[below, font=\scriptsize] at (\t,-2.5) {\t};
+    \node[below, font=\scriptsize] at (\t,-2.5) {\t};
     }
 
     % Vertical ticks every 10% (no 0%)
     \foreach \c in {10,20,30,40,50,60,70,80,90,100} {
-      \draw (0,\c) -- (-1.8,\c) node[left, font=\scriptsize] {\c\%};
+    \draw (0,\c) -- (-1.8,\c) node[left, font=\scriptsize] {\c\%};
     }
 
     % Exponential decay curve in blue
     \draw[blue, very thick, smooth, samples=80, domain=0:90]
-      plot (\x, {100*exp(-0.025*\x)});
+    plot (\x, {100*exp(-0.025*\x)});
 
     % Table points (only) marked with red dots and coordinate labels
     \fill[red] (0,100) circle (2.2pt) node[above right, font=\scriptsize] {$(0,100)$};
@@ -129,12 +129,12 @@
     \fill[red] (45,32) circle (2.2pt) node[above right, font=\scriptsize] {$(45,32)$};
     \fill[red] (60,22) circle (2.2pt) node[above right, font=\scriptsize] {$(60,22)$};
     \fill[red] (90,11) circle (2.2pt) node[above right, font=\scriptsize] {$(90,11)$};
-                </latex-image>
-            </image>
-        </blockquote>
+\end{tikzpicture}
+            </latex-image>
+        </image>
     </subsection>
 
-    <subsection>
+    <subsection xml:id="ss-8-4-solving-e" component="not-workbook">
         <title>Solving exponential equations involving <m>e</m></title>
 
         <p>
@@ -148,42 +148,40 @@
             Let's start with successive approximation. We know that the points <m>(20,61)</m> and <m>(30,47)</m> are on the graph. That means <m>c(20)=61</m> and <m>c(30)=47</m>, so the answer must be between 20 and 30 minutes. We make a table to summarize our guesses.
         </p>
 
-        <blockquote>
-            <tabular>
-                <col halign="center" right="minor"/>
-                <col halign="center" right="minor"/>
-                <col halign="center" right="minor"/>
-                <col halign="center" right="minor"/>
-                <col halign="center" right="minor"/>
-                <col halign="center"/>
-                <row bottom="minor">
-                    <cell><m>T</m></cell>
-                    <cell>20</cell>
-                    <cell>30</cell>
-                    <cell>25</cell>
-                    <cell>27</cell>
-                    <cell>28</cell>
-                </row>
+        <tabular>
+            <col halign="center" right="minor"/>
+            <col halign="center" right="minor"/>
+            <col halign="center" right="minor"/>
+            <col halign="center" right="minor"/>
+            <col halign="center" right="minor"/>
+            <col halign="center"/>
+            <row bottom="minor">
+                <cell><m>T</m></cell>
+                <cell>20</cell>
+                <cell>30</cell>
+                <cell>25</cell>
+                <cell>27</cell>
+                <cell>28</cell>
+            </row>
 
-                <row bottom="minor">
-                    <cell><m>C</m></cell>
-                    <cell>61</cell>
-                    <cell>47</cell>
-                    <cell>54</cell>
-                    <cell>51</cell>
-                    <cell>50</cell>
-                </row>
+            <row bottom="minor">
+                <cell><m>C</m></cell>
+                <cell>61</cell>
+                <cell>47</cell>
+                <cell>54</cell>
+                <cell>51</cell>
+                <cell>50</cell>
+            </row>
 
-                <row>
-                    <cell>vs. 50</cell>
-                    <cell>high</cell>
-                    <cell>low</cell>
-                    <cell>high</cell>
-                    <cell>high</cell>
-                    <cell>good</cell>
-                </row>
-            </tabular>
-        </blockquote>
+            <row>
+                <cell>vs. 50</cell>
+                <cell>high</cell>
+                <cell>low</cell>
+                <cell>high</cell>
+                <cell>high</cell>
+                <cell>good</cell>
+            </row>
+        </tabular>
 
         <p>
             Tallulah observes that the carbonation <m>c(T) \approx 50</m> after around <m>T \approx 28</m> minutes. That means half the original carbonation will be gone by then. We can also check on the graph that <m>c(T) \approx 50</m> at some time between 25 and 30 minutes.
@@ -196,57 +194,60 @@
             </md>
             Using the equation, we get
             <md>
-                100e^{-.025T}=50
+                100e^{-0.025T}=50
             </md>
             Dividing each side by 100 we get
             <md>
-                e^{-.025T}=\frac{50}{100}=.5
+                e^{-0.025T}=\frac{50}{100}=0.5
             </md>
         </p>
 
         <p>
             One way Tallulah knows how to solve this equation is to use the log-divides formula (from Section 3.4) but it's a huge mess:
             <md>
-                -.025T = \frac{\log(.5)}{\log(e)}= \fbox{LOG}(.5) \div \fbox{LOG}(\fbox{INV}\fbox{LN}(1))=-.6931471806\ldots
+                -0.025T = \frac{\log(0.5)}{\log(e)}= \fbox{LOG}(0.5) \div \fbox{LOG}(\fbox{INV}\fbox{LN}(1))=-0.6931471806\ldots
             </md>
         </p>
 
         <p>
-            <q>Since base <m>e</m> is used throughout calculus and the sciences,</q> Tallulah thinks <q>there must be a simpler way to solve exponential equations involving <m>e</m>.</q> Indeed, there is a special formula for solving exponential equations involving <m>e</m>:
+            <q>Since base <m>e</m> is used throughout calculus and the sciences,</q> Tallulah thinks, <q>there must be a simpler way to solve exponential equations involving <m>e</m>.</q> Indeed, there is a special formula for solving exponential equations involving <m>e</m>:
         </p>
 
-        <p>
-            <TODO type="unknown-macro"> <!--todo: unknown macro "\framebox"--> <c>\framebox</c> </TODO>
-        </p>
+        <assemblage>
+            <title>Natural Log Formula</title>
+            <p>
+                The equation <m>e^{Y} = v</m> has solution <m>Y = \ln(v)</m>.
+            </p>
+        </assemblage>
 
         <p>
             Instead of that mess from before, Tallulah solves
             <md>
-                e^{-.025T}=.5
+                e^{-0.025T}=0.5
             </md>
             using the Natural Log Formula. That is,
             <md>
-                -.025T = \ln(.5) = \fbox{LN}(.5) = -0.6931471806\ldots
+                -0.025T = \ln(0.5) = \fbox{LN}(0.5) = -0.6931471806\ldots
             </md>
             as before (but with way fewer keystrokes!)
         </p>
 
         <p>
-            Finally, she divides by -.025 to get
+            Finally, she divides by -0.025 to get
             <md>
-                T = \frac{-.6931471806\ldots}{-.025}= -.6931471806\ldots \div -.025 = 27.7258872224 \approx 28
+                T = \frac{-0.6931471806\ldots}{-0.025}= -0.6931471806\ldots \div -0.025 = 27.7258872224 \approx 28
             </md>
         </p>
 
         <p>
-            Notice that we can do this last part from <m>e^{-.025T}=.5</m> without reentering numbers in our calculator by calculating
+            Notice that we can do this last part from <m>e^{-0.025T}=0.5</m> without reentering numbers in our calculator by calculating
             <md>
-                T = \frac{ \ln(5)}{-.025}= \fbox{LN}(.5) \div -.025 = 27.7258872224 \approx 28
+                T = \frac{ \ln(5)}{-0.025}= \fbox{LN}(0.5) \div -0.025 = 27.7258872224 \approx 28
             </md>
         </p>
     </subsection>
 
-    <subsection>
+    <subsection xml:id="ss-8-4-e-and-ln" component="not-workbook">
         <title>The constant <m>e</m> and the natural logarithm</title>
 
         <p>
@@ -257,15 +258,15 @@
             To understand what this statement means, we can compare the graphs of <m>y = 1.06^{x}</m>, <m>y = 2^{x}</m>, <m>y = e^{x}</m>, and <m>y = 3^{x}</m> on the same axes. We label each graph with the slope (or rate of change) near the point <m>P=(0,1)</m>.
         </p>
 
-        <blockquote>
-            <image>
-                <latex-image>[x=1.85cm, y=1.85cm]
+        <image>
+            <latex-image>
+\begin{tikzpicture}[x=1.85cm, y=1.85cm]
     % Grid lines (x every 0.2 from -1 to 1; y every 0.25 from 0.25 to 3)
     \foreach \x in {-1,-0.8,-0.6,-0.4,-0.2,0.2,0.4,0.6,0.8,1} {
-      \draw[gray!20] (\x,0) -- (\x,3.1);
+    \draw[gray!20] (\x,0) -- (\x,3.1);
     }
     \foreach \y in {0.25,0.5,0.75,1,1.25,1.5,1.75,2,2.25,2.5,2.75,3} {
-      \draw[gray!20] (-1.05,\y) -- (1.05,\y);
+    \draw[gray!20] (-1.05,\y) -- (1.05,\y);
     }
 
     % Axes
@@ -274,28 +275,28 @@
 
     % X-axis ticks every 0.2 from -1 to 1, labeled only at -1 and 1
     \foreach \x in {-1,-0.8,-0.6,-0.4,-0.2,0.2,0.4,0.6,0.8,1} {
-      \draw (\x,0) -- (\x,-0.07);
+    \draw (\x,0) -- (\x,-0.07);
     }
     \node[below, font=\footnotesize] at (-1,-0.07) {$-1$};
     \node[below, font=\footnotesize] at (1,-0.07) {$1$};
 
     % Y-axis ticks every 0.25 up to 3, labeled only at 1, 2, 3
     \foreach \y in {0.25,0.5,0.75,1,1.25,1.5,1.75,2,2.25,2.5,2.75,3} {
-      \draw (0,\y) -- (-0.04,\y);
+    \draw (0,\y) -- (-0.04,\y);
     }
     \foreach \y in {1,2,3} {
-      \node[left, font=\footnotesize] at (-0.04,\y) {\y};
+    \node[left, font=\footnotesize] at (-0.04,\y) {\y};
     }
 
     % Curves y = b^x on [-1, 1]
     \draw[black, thick, smooth, samples=50, domain=-1:1]
-      plot (\x, {1.06^\x});
+    plot (\x, {1.06^\x});
     \draw[teal, thick, smooth, samples=50, domain=-1:1]
-      plot (\x, {2^\x});
+    plot (\x, {2^\x});
     \draw[blue, very thick, smooth, samples=60, domain=-1:1]
-      plot (\x, {exp(\x)});
+    plot (\x, {exp(\x)});
     \draw[purple, thick, smooth, samples=50, domain=-1:1]
-      plot (\x, {3^\x});
+    plot (\x, {3^\x});
 
     % Point P at (0,1) labeled in red
     \fill[red] (0,1) circle (2.5pt);
@@ -304,11 +305,11 @@
     % Curve labels (no leading 0s on decimals)
     \node[right, font=\footnotesize, purple] at (1.03, 3.00) {$y=3^x$ (slope at $P \approx 1.10$)};
     \node[right, font=\footnotesize, blue]   at (1.03, 2.72) {$y=e^x$ (slope at $P = 1$)};
-    \node[right, font=\footnotesize, teal]   at (1.03, 2.00) {$y=2^x$ (slope at $P \approx .69$)};
-    \node[right, font=\footnotesize, black]  at (1.03, 1.06) {$y=1.06^x$ (slope at $P \approx .06$)};
-                </latex-image>
-            </image>
-        </blockquote>
+    \node[right, font=\footnotesize, teal]   at (1.03, 2.00) {$y=2^x$ (slope at $P \approx 0.69$)};
+    \node[right, font=\footnotesize, black]  at (1.03, 1.06) {$y=1.06^x$ (slope at $P \approx 0.06$)};
+\end{tikzpicture}
+            </latex-image>
+        </image>
 
         <p>
             Next, to understand the natural logarithm, <m>\ln</m>, it is helpful to see examples:
@@ -335,35 +336,41 @@
         </p>
     </subsection>
 
-    <subsection>
+    <subsection xml:id="ss-8-4-gf-and-e" component="not-workbook">
         <title>Growth factors and base <m>e</m></title>
 
         <p>
             Back to Tallulah and her seltzer. What is the growth factor (technically, the decay factor) for the carbonation of Tallulah's seltzer? The equation can be rewritten:
             <md>
-                c(T) = 100e^{-.025T}= 100 (e^{-.025})^{T} = 100 (0.975309912\ldots)^{T} \approx 100(.9753)^{T}
+                c(T) = 100e^{-0.025T}= 100 (e^{-0.025})^{T} = 100 (0.975309912\ldots)^{T} \approx 100(0.9753)^{T}
             </md>
         </p>
 
         <p>
             That is, the growth (decay) factor is
             <md>
-                g = e^{-.025}\approx .9753
+                g = e^{-0.025}\approx 0.9753
             </md>
-            We can solve to get the growth rate <m>r = 1-g = 1-.9753 = .0247</m> that corresponds to a decrease of <m>.0247*100\% = 2.47\%</m> per minute.
+            We can solve to get the growth rate <m>r = 1-g = 1-0.9753 = 0.0247</m> that corresponds to a decrease of <m>0.0247*100\% = 2.47\%</m> per minute.
         </p>
 
         <p>
             Any exponential equation can be written both ways <ndash/> with the growth factor as the base (as we did earlier in the textbook) or with <m>e</m> as the base (as we see in this section). For Tallulah's seltzer the two forms of the equation are
             <md>
-                c(T) = 100e^{-.025T}\quad \longleftrightarrow \quad c(T) = 100(.9753)^{T}
+                c(T) = 100e^{-0.025T}\quad \longleftrightarrow \quad c(T) = 100(0.9753)^{T}
             </md>
             This correspondence works in general.
         </p>
 
-        <p>
-            <TODO type="unknown-macro"> <!--todo: unknown macro "\framebox"--> <c>\framebox</c> </TODO>
-        </p>
+        <assemblage>
+            <title>Exponential Base Change formula</title>
+            <p>
+                <md>
+                    f(x) = a \cdot e^{kx}\quad \longleftrightarrow \quad f(x) = a \cdot g^{x}
+                </md>
+                where <m>g = e^{k}</m> or, equivalently, <m>k = \ln(g)</m>.
+            </p>
+        </assemblage>
 
         <p>
             We can use this correspondence to write any exponential equation using <m>e</m>. For example, wildlife biologists were tracking the population of white-tailed deer (in Section 8.2 exercises). In one area, they found the equation was
@@ -376,402 +383,35 @@
         <p>
             To write this equation using <m>e</m>, we use the Exponential Base Change Formula to get
             <md>
-                k = \ln (1.11) = \fbox{LN}(1.11) = .1043600153\ldots \approx .1043
+                k = \ln (1.11) = \fbox{LN}(1.11) = 0.1043600153\ldots \approx 0.1043
             </md>
             Thus, we can write
             <md>
-                d(Y) = 80 e^{.1043Y}
+                d(Y) = 80 e^{0.1043Y}
             </md>
         </p>
-
-        <p>
-            <TODO type="unknown-macro"> <!--todo: unknown macro "\input"--> <c>\input</c> </TODO>
-        </p>
-
-        <p>
-            <alert>Do you know <ellipsis/> </alert>
-        </p>
-
-        <p>
-            <ul>
-                <li>
-                    <p>
-                        What the decimal approximation of the number <m>e</m> to one decimal place is?
-                    </p>
-                </li>
-
-                <li>
-                    <p>
-                        How to evaluate an exponential function that involves <m>e</m>?
-                    </p>
-                </li>
-
-                <li>
-                    <p>
-                        How to use successive approximation to solve an exponential equation involving <m>e</m>?
-                    </p>
-                </li>
-
-                <li>
-                    <p>
-                        How to use the Natural Log Formula (and <m>\ln</m>) to solve an exponential equation involving <m>e</m>?
-                    </p>
-                </li>
-
-                <li>
-                    <p>
-                        How to write an exponential equation using a growth factor <m>g</m> (like 1.06) as an exponential equation involving <m>e</m>, and vice versa, using the Exponential Base Change Formula?
-                    </p>
-                </li>
-
-                <li>
-                    <p>
-                        How to tell whether an exponential function is increasing or decreasing, from equations using either the growth factor <m>g</m> or the number <m>e</m> as the base? <TODO type="unknown-macro"> <!--todo: unknown macro "\input"--> <c>\input</c> </TODO>
-                    </p>
-                </li>
-            </ul>
-        </p>
     </subsection>
 
-    <subsection>
-        <title>Exercises</title>
+	<subsection component="not-workbook">
+		<title>Do you know <ellipsis /></title>
 
-        <p>
-            <ol>
-                <li>
-                    <p>
-                        In ceramics class, Mandawuy is making a small mug out of clay. After he creates the shape, he sets the mug aside to air dry before it goes into the kiln, a very hot oven. (If the clay in the mug were wet when it went into the kiln, the heat would turn any water in the clay to steam and the mug would explode, or at least crack badly.) The remaining water <m>W=w(H)</m> (in grams) in the clay in Mandawuy's mug after <m>H</m> hours of air drying is modeled by the function
-                        <md>
-                            w(H) = 73e^{-0.168H}
-                        </md>
-                        and the graph is drawn below.
-                    </p>
+		<p>
+			<xi:include href="./dyk/dyk-Exp_functions.ptx" />
+		</p>
+		<xi:include href="./NotSure.ptx" />
+	</subsection>
 
-                    <blockquote>
-                        <image>
-                            <latex-image>[x=0.52cm, y=0.52cm]
-    % Fake coords: xp = H/2 (0 to 12 -&gt; H = 0 to 24), yp = W/10 (0 to 8 -&gt; W = 0 to 80)
-    \foreach \xp in {1,2,3,4,5,6,7,8,9,10,11,12} {
-      \draw[gray!20] (\xp,0) -- (\xp,8.2);
-    }
-    \foreach \yp in {1,2,3,4,5,6,7,8} {
-      \draw[gray!20] (0,\yp) -- (12.4,\yp);
-    }
+	
+	<xi:include href="./exercises/ex-8-4-Exp_functions.ptx" />
 
-    % Axes
-    \draw[-&gt;, thick] (0,0) -- (12.8,0) node[right, font=\small] {$H$};
-    \draw[-&gt;, thick] (0,0) -- (0,8.6) node[above, font=\small] {$W$};
-
-    % Horizontal ticks and labels: 2, 4, ..., 24 (no 0 or 1)
-    \foreach \xp/\hval in {
-      1/2, 2/4, 3/6, 4/8, 5/10, 6/12,
-      7/14, 8/16, 9/18, 10/20, 11/22, 12/24
-    } {
-      \draw (\xp,0) -- (\xp,-0.16) node[below, font=\scriptsize] {\hval};
-    }
-
-    % Vertical ticks and labels: 10 to 80 by 10s (no 0 or 1)
-    \foreach \yp/\wval in {
-      1/10, 2/20, 3/30, 4/40, 5/50, 6/60, 7/70, 8/80
-    } {
-      \draw (0,\yp) -- (-0.16,\yp) node[left, font=\scriptsize] {\wval};
-    }
-
-    % W(2*xp) = 73*exp(-0.336*xp); in yp units: 7.3*exp(-0.336*xp)
-    \draw[blue, very thick, smooth, samples=80, domain=0:12]
-      plot (\x, {7.3*exp(-0.336*\x)});
-                            </latex-image>
-                        </image>
-                    </blockquote>
-
-                    <p>
-                        <ol>
-                            <li>
-                                <p>
-                                    Evaluate <m>W(0)</m> and <m>W(6)</m>, including units, and explain what they mean in the story.
-                                </p>
-                            </li>
-
-                            <li>
-                                <p>
-                                    The mug can safely go into the kiln when there's less than 2 grams of water left in the clay. Use successive approximations to estimate when that happens to the nearest tenth of an hour.
-                                </p>
-                            </li>
-
-                            <li>
-                                <p>
-                                    Now set up and solve an equation, using the Natural Log Formula, to determine when there's less than 2 grams of water left in the clay.
-                                </p>
-                            </li>
-                        </ol>
-                    </p>
-                </li>
-
-                <li>
-                    <p>
-                        Utility providers typically bring new smart grid sensor online gradually, beginning with a small number and letting it expand exponentially. The number of sensors <m>S = s(M)</m> after <m>M</m> months is given by the equation
-                        <md>
-                            s(M) = 250e^{0.16M}
-                        </md>
-                        Here is the graph.
-                    </p>
-
-                    <blockquote>
-                        <image>
-                            <latex-image>[x=0.75cm, y=0.65cm]
-    % Grid lines: M = 1..12 (step 1), S = 200..2000 (step 200 -&gt; y = 1..10)
-    \foreach \x in {1,2,...,12} {
-      \draw[gray!20] (\x,0) -- (\x,10.3);
-    }
-    \foreach \y in {1,2,...,10} {
-      \draw[gray!20] (0,\y) -- (12.5,\y);
-    }
-
-    % Axes
-    \draw[-&gt;, thick] (0,0) -- (12.8,0) node[right, font=\small] {$M$};
-    \draw[-&gt;, thick] (0,0) -- (0,10.6) node[above, font=\small] {$S$};
-
-    % Horizontal ticks and labels (1 to 12 by 1)
-    \foreach \x in {1,2,...,12} {
-      \draw (\x,0) -- (\x,-0.15) node[below, font=\footnotesize] {\x};
-    }
-
-    % Vertical ticks and labels (200 to 2000 by 200; y = S/200)
-    \foreach \y/\sval in {1/200, 2/400, 3/600, 4/800, 5/1000, 6/1200, 7/1400, 8/1600, 9/1800, 10/2000} {
-      \draw (0,\y) -- (-0.15,\y) node[left, font=\footnotesize] {\sval};
-    }
-
-    % Curve: S = s(M) = 250*exp(0.16*M); y = S/200 -&gt; 1.25*exp(0.16*x)
-    \draw[blue, very thick, smooth, samples=100, domain=0:12]
-      plot (\x, {1.25*exp(0.16*\x)});
-                            </latex-image>
-                        </image>
-                    </blockquote>
-
-                    <p>
-                        <ol>
-                            <li>
-                                <p>
-                                    Evaluate <m>s(0)</m>, <m>s(6)</m>, and <m>s(12)</m> and explain what they mean in the story. Don't forget the units.
-                                </p>
-                            </li>
-
-                            <li>
-                                <p>
-                                    The implementation is half done when there have been 850 sensors online. Use successive approximations to estimate when the network reaches <m>850</m> sensors to the nearest tenth of a month.
-                                </p>
-                            </li>
-
-                            <li>
-                                <p>
-                                    Solve <m>250e^{0.16m}= 850</m> for <m>m</m> using the Natural Log Formula.
-                                </p>
-                            </li>
-                        </ol>
-                    </p>
-                </li>
-
-                <li>
-                    <p>
-                        <ol>
-                            <li>
-                                <p>
-                                    The area <m>A = a(T)</m> (in square inches (in<m>^{2}</m>)) of an ice-fishing hole <m>T</m> hours after it was cut is described by the function <m>a(T) = 50e^{0.06T}</m>. Is the area increasing or decreasing? Use the Exponential Base Change Formula to rewrite the equation using the growth factor <m>g</m> as the base. Then check both equations as <m>T=0</m> and <m>T=4</m> to confirm that you get (approximately) the same answer.
-                                </p>
-                            </li>
-
-                            <li>
-                                <p>
-                                    The number of skin cells <m>C = c(H)</m> (in thousands of cells) left in a dish without nutrients after <m>H</m> hours is described by the function <m>c(H) = 900e^{-0.025H}</m>. Is the number of skin cells increasing or decreasing? Use the Exponential Base Change Formula to rewrite the equation using the growth factor <m>g</m> as the base. Then check both equations as <m>H=0</m> and <m>H=6</m> to confirm that you get (approximately) the same answer.
-                                </p>
-                            </li>
-                        </ol>
-                    </p>
-                </li>
-
-                <li>
-                    <p>
-                        <ol>
-                            <li>
-                                <p>
-                                    The volume <m>V = v(M)</m> (in milliliters (mL)) of seasoned broth (stock) in a chef's pot after <m>M</m> minutes of boiling is described by the function <m>v(M) = 800(0.9967)^{M}</m>. Is the volumne increasing or decreasing? Use the Exponential Base Change Formula to rewrite the equation using <m>e</m> as the base. Then check both equations as <m>M=0</m> and <m>M=30</m> to confirm that you get (approximately) the same answer.
-                                </p>
-                            </li>
-
-                            <li>
-                                <p>
-                                    The height <m>H=h(D)</m> (in millimeters (mm)) of grass on a golf putting green <m>D</m> days after it was cut is described by the function <m>h(D) = 3.5(1.12)^{D}</m>. Is the height increasing or decreasing? Use the Exponential Base Change Formula to rewrite the equation using <m>e</m> as the base. Then check both equations as <m>D=0</m> and <m>D=5</m> to confirm that you get (approximately) the same answer.
-                                </p>
-                            </li>
-                        </ol>
-                    </p>
-                </li>
-
-                <li>
-                    <p>
-                        Tallulah considers seltzer <alert>flat</alert> (not bubbly enough to drink) when carbonation drops below 25%. Recall that carbonation <m>C=c(T)</m> after <m>T</m> minutes is given by the equation
-                        <md>
-                            c(T) = 100e^{-}.025T
-                        </md>
-
-                        <ol>
-                            <li>
-                                <p>
-                                    Use successive approximations to estimate when Tallulah's seltzer will be flat to the nearest minute. Hint: look at the graph to get a good first guess.
-                                </p>
-                            </li>
-
-                            <li>
-                                <p>
-                                    Solve the equation exactly using <m>\ln</m>.
-                                </p>
-                            </li>
-
-                            <li>
-                                <p>
-                                    Previously, we found that the half-life of carbonation was approximately 28 minutes. That is, carbonation reduced by half (from 100%to 50%) in about 28 minutes. Note that the seltzer is flat when carbonation reduces by half again (from 50%to 25%). Explain why that takes another 28 minutes and use this fact to check your earlier answers.
-                                </p>
-                            </li>
-                        </ol>
-                    </p>
-                </li>
-
-                <li>
-                    <p>
-                        The balance <m>B = b(Y)</m> (in dollars) of a small savings account <m>Y</m> years after a <m>\$450</m> deposit is described by the function <m>b(Y) = 450(1.055)^{Y}</m>. Is the balance increasing or decreasing? Use the Exponential Base Change Formula to rewrite the equation using <m>e</m> as the base. Then check both equations at <m>Y = 0</m> and <m>Y = 10</m> to confirm that you get (approximately) the same answer.
-                    </p>
-                </li>
-
-                <li>
-                    <p>
-                        The usable charge <m>Q = q(H)</m> (in watt-hours, <m>\text{Wh}</m>) of a remote weather station's backup battery <m>H</m> hours after solar charging stops is described by the function <m>q(H) = 120e^{-0.045H}</m>. Is the charge increasing or decreasing? Use the Exponential Base Change Formula to rewrite the equation using the growth factor <m>g</m> as the base. Then check both equations at <m>H = 0</m> and <m>H = 8</m> to confirm that you get (approximately) the same answer.
-                    </p>
-                </li>
-
-                <li>
-                    <p>
-                        The volume <m>V = v(H)</m> (in milliliters, <m>\text{mL}</m>) of a fed sourdough starter <m>H</m> hours after mixing is described by the function <m>v(H) = 150(1.18)^{H}</m>. Is the volume increasing or decreasing? Use the Exponential Base Change Formula to rewrite the equation using <m>e</m> as the base. Then check both equations at <m>H = 0</m> and <m>H = 3</m> to confirm that you get (approximately) the same answer.
-                    </p>
-                </li>
-
-                <li>
-                    <p>
-                        The attendance <m>B=b(T)</m> (people) at a ballpark <m>T</m> minutes after 6:00 PM is described by the function
-                        <md>
-                            b(T) = \frac{24000}{1 + 11e^{-0.14T}}
-                        </md>
-                        The graph is drawn below.
-                    </p>
-
-                    <blockquote>
-                        <image>
-                            <latex-image>[x=1.25cm, y=0.72cm]
-    % Scaled coords: x_p = T/10 (0 to 6 -&gt; T = 0 to 60), y_p = B/5000 (0 to 6 -&gt; B = 0 to 30000)
-    % Minor grid lines at every tick mark: every 5 min (0.5 in x_p) and every 2500 (0.5 in y_p)
-    \foreach \xp in {0.5,1.5,2.5,3.5,4.5,5.5} {
-      \draw[gray!12] (\xp,0) -- (\xp,6.0);
-    }
-    \foreach \yp in {0.5,1.5,2.5,3.5,4.5,5.5} {
-      \draw[gray!12] (0,\yp) -- (6.0,\yp);
-    }
-
-    % Major grid lines every 10 min (1.0 in x_p) and every 5000 (1.0 in y_p)
-    \foreach \xp in {1,2,3,4,5,6} {
-      \draw[gray!30] (\xp,0) -- (\xp,6.0);
-    }
-    \foreach \yp in {1,2,3,4,5,6} {
-      \draw[gray!30] (0,\yp) -- (6.0,\yp);
-    }
-
-    \draw[-&gt;, thick] (0,0) -- (6.3,0) node[right, font=\small] {$T$};
-    \draw[-&gt;, thick] (0,0) -- (0,6.3) node[above, font=\small] {$B$};
-
-    % T-axis ticks every 5 minutes (0.5 in x_p)
-    \foreach \xp in {0.5, 1.5, 2.5, 3.5, 4.5, 5.5} {
-      \draw (\xp,0) -- (\xp,-0.08);
-    }
-    % T-axis labels every 10 minutes
-    \foreach \xp/\Tval in {1/10, 2/20, 3/30, 4/40, 5/50, 6/60} {
-      \draw (\xp,0) -- (\xp,-0.14) node[below, font=\footnotesize] {\Tval};
-    }
-
-    % B-axis ticks every 2500 (0.5 in y_p)
-    \foreach \yp in {0.5, 1.5, 2.5, 3.5, 4.5, 5.5} {
-      \draw (0,\yp) -- (-0.08,\yp);
-    }
-    % B-axis labels every 5000
-    \foreach \yp/\Bval in {1/5000, 2/10000, 3/15000, 4/20000, 5/25000, 6/30000} {
-      \draw (0,\yp) -- (-0.12,\yp) node[left, font=\footnotesize] {\Bval};
-    }
-
-    % b(10*x_p)/5000 = 4.8 / (1 + 11*exp(-1.4*x_p))
-    \draw[blue, very thick, smooth, samples=80, domain=0:6]
-      plot (\x, {4.8/(1 + 11*exp(-1.4*\x))});
-                            </latex-image>
-                        </image>
-                    </blockquote>
-
-                    <p>
-                        <ol>
-                            <li>
-                                <p>
-                                    How many people were at the ballpark at 6:00 PM? At 6:20 PM? At 6:40 PM?
-                                </p>
-                            </li>
-
-                            <li>
-                                <p>
-                                    Use the graph to estimate when attendance reached <m>15000</m> people.
-                                </p>
-                            </li>
-
-                            <li>
-                                <p>
-                                    What is the likely capacity of the ballpark?
-                                </p>
-                            </li>
-                        </ol>
-                    </p>
-                </li>
-            </ol>
-        </p>
-
-        <p>
-            <alert>When you're done <ellipsis/> </alert>
-        </p>
-
-        <p>
-            <ul>
-                <li>
-                    <p>
-                        Don't forget to check your answers with those in the back of the textbook.
-                    </p>
-                </li>
-
-                <li>
-                    <p>
-                        Not sure if your answers are close enough? Compare with a classmate or ask the instructor.
-                    </p>
-                </li>
-
-                <li>
-                    <p>
-                        Getting the wrong answers or stuck on a problem? Re-read the section and try the problem again. If you're still stuck, work with a classmate or go to your instructor's office hours.
-                    </p>
-                </li>
-
-                <li>
-                    <p>
-                        It's normal to find some parts of some problems difficult, but if all the problems are giving you grief, be sure to talk with your instructor or advisor about it. They might be able to suggest strategies or support services that can help you succeed.
-                    </p>
-                </li>
-
-                <li>
-                    <p>
-                        Make a list of key ideas or processes to remember from the section. The <q>Do you know?</q> questions can be a good starting point.
-                    </p>
-                </li>
-            </ul>
-        </p>
-    </subsection>
+	<xi:include href="./WYD.ptx" />
+		
+		
+	<subsection component="workbook">
+		<title>Do you know <ellipsis /></title>
+		<p>
+			<xi:include href="./dyk/dyk-Exp_functions.ptx" />
+		</p>
+		<xi:include href="./NotSure.ptx" />
+	</subsection>
 </section>

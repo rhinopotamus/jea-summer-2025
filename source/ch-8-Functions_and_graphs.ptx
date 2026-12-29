@@ -21,7 +21,7 @@
 	<xi:include href="./sec-8-1-Function_notation.ptx" />
 	<xi:include href="./sec-8-2-Function_families.ptx" />
 	<xi:include href="./sec-8-3-Describing_graphs_functions.ptx" />
-	<!-- <xi:include href="./sec-8-4-Exp_functions.ptx" /> -->
+	<xi:include href="./sec-8-4-Exp_functions.ptx" />
 
 	<!-- practice exams? surely not -->
 </chapter>

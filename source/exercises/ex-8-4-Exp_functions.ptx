@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<exercises xml:id="ex-8-4-Exp_functions" xmlns:xi="http://www.w3.org/2001/XInclude">
+<title component="not-workbook">Exercises</title>
+
+<introduction component="not-workbook">
+<p>
+Exercises 1-4 are available in a separate workbook format.
+</p>
+</introduction>
+
+<exercise xml:id="dry-mug-exp-functions">
+    <introduction>
+        <p>
+            In ceramics class, Mandawuy is making a small mug out of clay. After he creates the shape, he sets the mug aside to air dry before it goes into the kiln, a very hot oven. (If the clay in the mug were wet when it went into the kiln, the heat would turn any water in the clay to steam and the mug would explode, or at least crack badly.) The remaining water <m>W=w(H)</m> (in grams) in the clay in Mandawuy's mug after <m>H</m> hours of air drying is modeled by the function
+            <md>
+                w(H) = 73e^{-0.168H}
+            </md>
+            and the graph is drawn below.
+        </p>
+        <image>
+            <latex-image>
+\begin{tikzpicture}[x=0.52cm, y=0.52cm]
+% Fake coords: xp = H/2 (0 to 12 -&gt; H = 0 to 24), yp = W/10 (0 to 8 -&gt; W = 0 to 80)
+\foreach \xp in {1,2,3,4,5,6,7,8,9,10,11,12} {
+    \draw[gray!20] (\xp,0) -- (\xp,8.2);
+}
+\foreach \yp in {1,2,3,4,5,6,7,8} {
+    \draw[gray!20] (0,\yp) -- (12.4,\yp);
+}
+
+% Axes
+\draw[-&gt;, thick] (0,0) -- (12.8,0) node[right, font=\small] {$H$};
+\draw[-&gt;, thick] (0,0) -- (0,8.6) node[above, font=\small] {$W$};
+
+% Horizontal ticks and labels: 2, 4, ..., 24 (no 0 or 1)
+\foreach \xp/\hval in {
+    1/2, 2/4, 3/6, 4/8, 5/10, 6/12,
+    7/14, 8/16, 9/18, 10/20, 11/22, 12/24
+} {
+    \draw (\xp,0) -- (\xp,-0.16) node[below, font=\scriptsize] {\hval};
+}
+
+% Vertical ticks and labels: 10 to 80 by 10s (no 0 or 1)
+\foreach \yp/\wval in {
+    1/10, 2/20, 3/30, 4/40, 5/50, 6/60, 7/70, 8/80
+} {
+    \draw (0,\yp) -- (-0.16,\yp) node[left, font=\scriptsize] {\wval};
+}
+
+% W(2*xp) = 73*exp(-0.336*xp); in yp units: 7.3*exp(-0.336*xp)
+\draw[blue, very thick, smooth, samples=80, domain=0:12]
+    plot (\x, {7.3*exp(-0.336*\x)});
+\end{tikzpicture}
+            </latex-image>
+        </image>
+    </introduction>
+
+    <task>
+        <p>
+            Evaluate <m>W(0)</m> and <m>W(6)</m>, including units, and explain what they mean in the story.
+        </p>
+    </task>
+
+    <task>
+        <p>
+            The mug can safely go into the kiln when there's less than 2 grams of water left in the clay. Use successive approximations to estimate when that happens to the nearest tenth of an hour.
+        </p>
+    </task>
+
+    <task>
+        <p>
+            Now set up and solve an equation, using the Natural Log Formula, to determine when there's less than 2 grams of water left in the clay.
+        </p>
+    </task>
+</exercise>
+
+<exercise xml:id="smart-grid-exp-functions">
+    <introduction>
+        <p>
+            Utility providers typically bring new smart grid sensors online gradually, beginning with a small number and letting it expand exponentially. The number of sensors <m>S = s(M)</m> after <m>M</m> months is given by the equation
+            <md>
+                s(M) = 250e^{0.16M}
+            </md>
+            Here is the graph.
+        </p>
+        <image>
+            <latex-image>
+        \begin{tikzpicture}[x=0.75cm, y=0.65cm]
+        % Grid lines: M = 1..12 (step 1), S = 200..2000 (step 200 -&gt; y = 1..10)
+        \foreach \x in {1,2,...,12} {
+        \draw[gray!20] (\x,0) -- (\x,10.3);
+        }
+        \foreach \y in {1,2,...,10} {
+        \draw[gray!20] (0,\y) -- (12.5,\y);
+        }
+        % Axes
+        \draw[-&gt;, thick] (0,0) -- (12.8,0) node[right, font=\small] {$M$};
+        \draw[-&gt;, thick] (0,0) -- (0,10.6) node[above, font=\small] {$S$};
+        % Horizontal ticks and labels (1 to 12 by 1)
+        \foreach \x in {1,2,...,12} {
+        \draw (\x,0) -- (\x,-0.15) node[below, font=\footnotesize] {\x};
+        }
+        % Vertical ticks and labels (200 to 2000 by 200; y = S/200)
+        \foreach \y/\sval in {1/200, 2/400, 3/600, 4/800, 5/1000, 6/1200, 7/1400, 8/1600, 9/1800, 10/2000} {
+        \draw (0,\y) -- (-0.15,\y) node[left, font=\footnotesize] {\sval};
+        }
+        % Curve: S = s(M) = 250*exp(0.16*M); y = S/200 -&gt; 1.25*exp(0.16*x)
+        \draw[blue, very thick, smooth, samples=100, domain=0:12]
+        plot (\x, {1.25*exp(0.16*\x)});
+        \end{tikzpicture}
+                </latex-image>
+            </image>
+    </introduction>
+
+    <task>
+        <p>
+            Evaluate <m>s(0)</m>, <m>s(6)</m>, and <m>s(12)</m> and explain what they mean in the story. Don't forget the units.
+        </p>
+    </task>
+
+    <task>
+        <p>
+            The implementation is half done when there have been 850 sensors online. Use successive approximations to estimate when the network reaches <m>850</m> sensors to the nearest tenth of a month.
+        </p>
+    </task>
+
+    <task>
+        <p>
+            Solve <m>250e^{0.16m}= 850</m> for <m>m</m> using the Natural Log Formula.
+        </p>
+    </task>
+</exercise>
+
+<exercise xml:id="e-to-g-exp-functions">
+    <task>
+        <p>
+            The area <m>A = a(T)</m> (in square inches (in<m>^{2}</m>)) of an ice-fishing hole <m>T</m> hours after it was cut is described by the function <m>a(T) = 50e^{0.06T}</m>. Is the area increasing or decreasing? Use the Exponential Base Change Formula to rewrite the equation using the growth factor <m>g</m> as the base. Then check both equations as <m>T=0</m> and <m>T=4</m> to confirm that you get (approximately) the same answer.
+        </p>
+    </task>
+
+    <task>
+        <p>
+            The number of skin cells <m>C = c(H)</m> (in thousands of cells) left in a dish without nutrients after <m>H</m> hours is described by the function <m>c(H) = 900e^{-0.025H}</m>. Is the number of skin cells increasing or decreasing? Use the Exponential Base Change Formula to rewrite the equation using the growth factor <m>g</m> as the base. Then check both equations as <m>H=0</m> and <m>H=6</m> to confirm that you get (approximately) the same answer.
+        </p>
+    </task>
+</exercise>
+
+<exercise xml:id="g-to-e-exp-functions">
+    <task>
+        <p>
+            The volume <m>V = v(M)</m> (in milliliters (mL)) of seasoned broth (stock) in a chef's pot after <m>M</m> minutes of boiling is described by the function <m>v(M) = 800(0.9967)^{M}</m>. Is the volumne increasing or decreasing? Use the Exponential Base Change Formula to rewrite the equation using <m>e</m> as the base. Then check both equations as <m>M=0</m> and <m>M=30</m> to confirm that you get (approximately) the same answer.
+        </p>
+    </task>
+
+    <task>
+        <p>
+            The height <m>H=h(D)</m> (in millimeters (mm)) of grass on a golf putting green <m>D</m> days after it was cut is described by the function <m>h(D) = 3.5(1.12)^{D}</m>. Is the height increasing or decreasing? Use the Exponential Base Change Formula to rewrite the equation using <m>e</m> as the base. Then check both equations as <m>D=0</m> and <m>D=5</m> to confirm that you get (approximately) the same answer.
+        </p>
+    </task>
+</exercise>
+
+<!-- not-workbook -->
+<exercise xml:id="flat-seltzer-exp-functions" component="not-workbook">
+    <introduction>
+        <p>
+            Tallulah considers seltzer <alert>flat</alert> (not bubbly enough to drink) when carbonation drops below 25%. Recall that carbonation <m>C=c(T)</m> after <m>T</m> minutes is given by the equation
+            <md>
+                c(T) = 100e^{-0.025T}
+            </md>
+        </p>
+    </introduction>
+
+    <task>
+        <p>
+            Use successive approximations to estimate when Tallulah's seltzer will be flat to the nearest minute. Hint: look at the graph to get a good first guess.
+        </p>
+    </task>
+
+    <task>
+        <p>
+            Solve the equation exactly using <m>\ln</m>.
+        </p>
+    </task>
+
+    <task>
+        <p>
+            Previously, we found that the half-life of carbonation was approximately 28 minutes. That is, carbonation reduced by half (from 100% to 50%) in about 28 minutes. Note that the seltzer is flat when carbonation reduces by half again (from 50% to 25%). Explain why that takes another 28 minutes and use this fact to check your earlier answers.
+        </p>
+    </task>
+</exercise>
+
+<exercise xml:id="balance-exp-functions" component="not-workbook">
+    <statement>
+        <p>
+            The balance <m>B = b(Y)</m> (in dollars) of a small savings account <m>Y</m> years after a <m>\</m> deposit is described by the function <m>b(Y) = 450(1.055)^{Y}</m>. Is the balance increasing or decreasing? Use the Exponential Base Change Formula to rewrite the equation using <m>e</m> as the base. Then check both equations at <m>Y = 0</m> and <m>Y = 10</m> to confirm that you get (approximately) the same answer.
+        </p>
+    </statement>
+</exercise>
+
+<exercise xml:id="weather-station-exp-functions" component="not-workbook">
+    <statement>
+        <p>
+            The usable charge <m>Q = q(H)</m> (in watt-hours, <m>\text{Wh}</m>) of a remote weather station's backup battery <m>H</m> hours after solar charging stops is described by the function <m>q(H) = 120e^{-0.045H}</m>. Is the charge increasing or decreasing? Use the Exponential Base Change Formula to rewrite the equation using the growth factor <m>g</m> as the base. Then check both equations at <m>H = 0</m> and <m>H = 8</m> to confirm that you get (approximately) the same answer.
+        </p>
+    </statement>
+</exercise>
+
+<exercise xml:id="sourdough-starter-exp-functions" component="not-workbook">
+    <p>
+        The volume <m>V = v(H)</m> (in milliliters, <m>\text{mL}</m>) of a fed sourdough starter <m>H</m> hours after mixing is described by the function <m>v(H) = 150(1.18)^{H}</m>. Is the volume increasing or decreasing? Use the Exponential Base Change Formula to rewrite the equation using <m>e</m> as the base. Then check both equations at <m>H = 0</m> and <m>H = 3</m> to confirm that you get (approximately) the same answer.
+    </p>
+</exercise>
+
+<exercise xml:id="ballpark-attendance-exp-functions" component="not-workbook">
+    <introduction>
+        <p>
+            The attendance <m>B=b(T)</m> (people) at a ballpark <m>T</m> minutes after 6:00 PM is described by the function
+            <md>
+                b(T) = \frac{24000}{1 + 11e^{-0.14T}}
+            </md>
+            The graph is drawn below.
+        </p>
+        <image>
+            <latex-image>
+        \begin{tikzpicture}[x=1.25cm, y=0.72cm]
+        % Scaled coords: x_p = T/10 (0 to 6 -&gt; T = 0 to 60), y_p = B/5000 (0 to 6 -&gt; B = 0 to 30000)
+        % Minor grid lines at every tick mark: every 5 min (0.5 in x_p) and every 2500 (0.5 in y_p)
+        \foreach \xp in {0.5,1.5,2.5,3.5,4.5,5.5} {
+        \draw[gray!12] (\xp,0) -- (\xp,6.0);
+        }
+        \foreach \yp in {0.5,1.5,2.5,3.5,4.5,5.5} {
+        \draw[gray!12] (0,\yp) -- (6.0,\yp);
+        }
+        % Major grid lines every 10 min (1.0 in x_p) and every 5000 (1.0 in y_p)
+        \foreach \xp in {1,2,3,4,5,6} {
+        \draw[gray!30] (\xp,0) -- (\xp,6.0);
+        }
+        \foreach \yp in {1,2,3,4,5,6} {
+        \draw[gray!30] (0,\yp) -- (6.0,\yp);
+        }
+        \draw[-&gt;, thick] (0,0) -- (6.3,0) node[right, font=\small] {$T$};
+        \draw[-&gt;, thick] (0,0) -- (0,6.3) node[above, font=\small] {$B$};
+        % T-axis ticks every 5 minutes (0.5 in x_p)
+        \foreach \xp in {0.5, 1.5, 2.5, 3.5, 4.5, 5.5} {
+        \draw (\xp,0) -- (\xp,-0.08);
+        }
+        % T-axis labels every 10 minutes
+        \foreach \xp/\Tval in {1/10, 2/20, 3/30, 4/40, 5/50, 6/60} {
+        \draw (\xp,0) -- (\xp,-0.14) node[below, font=\footnotesize] {\Tval};
+        }
+        % B-axis ticks every 2500 (0.5 in y_p)
+        \foreach \yp in {0.5, 1.5, 2.5, 3.5, 4.5, 5.5} {
+        \draw (0,\yp) -- (-0.08,\yp);
+        }
+        % B-axis labels every 5000
+        \foreach \yp/\Bval in {1/5000, 2/10000, 3/15000, 4/20000, 5/25000, 6/30000} {
+        \draw (0,\yp) -- (-0.12,\yp) node[left, font=\footnotesize] {\Bval};
+        }
+        % b(10*x_p)/5000 = 4.8 / (1 + 11*exp(-1.4*x_p))
+        \draw[blue, very thick, smooth, samples=80, domain=0:6]
+        plot (\x, {4.8/(1 + 11*exp(-1.4*\x))});
+        \end{tikzpicture}
+            </latex-image>
+        </image>
+    </introduction>
+
+    <task>
+        <p>
+            How many people were at the ballpark at 6:00 PM? At 6:20 PM? At 6:40 PM?
+        </p>
+    </task>
+
+    <task>
+        <p>
+            Use the graph to estimate when attendance reached <m>15000</m> people.
+        </p>
+    </task>
+
+    <task>
+        <p>
+            What is the likely capacity of the ballpark?
+        </p>
+    </task>
+</exercise>
+</exercises>
