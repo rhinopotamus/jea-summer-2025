@@ -1,0 +1,590 @@
+\section{Graphs of families of functions} 
+
+\subsection*{Playing cornhole}
+
+Up on the rooftop deck of The Blue Jay-- a lively pub with string lights and lawn games, Gr\'ainne and Dagan play cornhole. In the game of cornhole, players take turns pitching fabric beanbags toward an angled wooden board with a hole in it.% (beanbags in the hole count 3 points; beanbags on the board count 1).
+
+It's Gr\'ainne's turn.  The path of her beanbag follows the equation 
+$$h(D) = -.07(D - 8.6)^2 + 7.6
+$$
+where $D$ is the horizontal distance (in feet) from where Gr\'ainne is standing  and $H=h(D)$ is the vertical height of the beanbag (also in feet) as it flies towards Dagan's board.
+
+For example, 
+$$h(0)=-.07(0-8.6)^2+7.6
+=-.07 \times (0-8.6) \land 2 + 7.6
+=2.4228 \approx 2.4$$
+Since $h(0) \approx 2.4$, Gr\'ainne pitches the beanbag from a height of 2.4 feet. Note that 
+$$2.4228 \text{ feet } = 2.4228 \text{ feet} \times \frac{12 \text{ inches}}{1 \text{ foot}} = 2.4228 \times 12 = 29.07... \approx 29 \text{ inches}
+$$
+is a reasonable height for her hand to start.
+
+Let's find a couple more values.  We have
+$$h(10)=-.07(10-8.6)^2+7.6
+=-.07 \times (10-8.6) \land 2 + 7.6
+=7.4628 \approx 7.5$$
+That means, when the beanbag is 10 feet away it's at a height of 7.5 feet.
+Also $$h(20)=-.07(20-8.6)^2+7.6
+=-.07 \times (20-8.6) \land 2 + 7.6
+=-1.4972 \approx -1.5$$
+Note that $h(20)=-1.5$ does not make sense in the story because we can't have a negative height.  That means her beanbag must land before it's 20 feet away.
+
+We have three points on the graph:
+$$(0,2.4), (10,7.5), \text{ and } (20, -1.5)$$
+If you're graphing by hand you'll need additional points  such as 
+$$(5,6.7) \text{ and } (15, 4.7)$$
+to see the shape of the curve.
+
+Let's start with a graph from $0 \le D \le 20$ which we know is slightly wider than the actual realistic domain.
+\begin{center}
+\begin{tikzpicture}[xscale=0.42, yscale=0.65]
+  \draw[->] (-0.6, 0) -- (21.5, 0) node[right] {$D$ (ft)};
+  \draw[->] (0, -2.2) -- (0, 8.2) node[above] {$H$ (ft)};
+
+  % Faint vertical grid lines and tick marks at every integer 1..20 along D
+  \foreach \x in {1, 2, ..., 20} {
+    \draw[gray!15] (\x, -2.2) -- (\x, 8.2);
+    \draw (\x, 0.12) -- (\x, -0.12);
+  }
+
+  % Major grid lines and tick marks counting by 2s along D
+  \foreach \x in {0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20} {
+    \draw[gray!30] (\x, -2.2) -- (\x, 8.2);
+    \draw (\x, 0.18) -- (\x, -0.18);
+  }
+
+  % Axis labels along D (excluding 0)
+  \foreach \x in {2, 4, 6, 8, 10, 12, 14, 16, 18, 20} {
+    \draw (\x, -0.18) node[below, font=\small] {\x};
+  }
+
+  % Horizontal grid lines and labels along H
+  \foreach \y in {-2, -1, 1, 2, 3, 4, 5, 6, 7, 8} {
+    \draw[gray!25] (-0.6, \y) -- (21.5, \y);
+    \draw (0.14, \y) -- (-0.14, \y) node[left, font=\small] {\y};
+  }
+
+  % Threshold line H = 1
+  \draw[dashed, gray] (-0.6, 1) -- (21.5, 1) node[right, font=\small] {$H = 1$};
+
+  % Full curve for 0 <= D <= 20 (kept thin in blue)
+  \draw[blue!70!black, thin, domain=0:20, smooth, variable=\x]
+    plot (\x, {-0.070*(\x - 8.6)^2 + 7.6});
+
+  % Red highlight where D > 0 and H > 1 (on 0 < D <= 18.3101, extra thick)
+  \draw[red, line width=2.8pt, domain=0.01:18.3101, smooth, variable=\x]
+    plot (\x, {-0.070*(\x - 8.6)^2 + 7.6});
+
+  % Labeled points at D = 0, 5, 10, 15, 20 (H rounded to 1 decimal place, all in black)
+  \fill[black] (0, 2.4228) circle (4pt) node[black, left, xshift=-3pt, font=\small] {$(0, 2.4)$};
+  \fill[black] (5, 6.6928) circle (4pt) node[black, above left, font=\small] {$(5, 6.7)$};
+  \fill[black] (10, 7.4628) circle (4pt) node[black, above right, font=\small] {$(10, 7.5)$};
+  \fill[black] (15, 4.7328) circle (4pt) node[black, above right, font=\small] {$(15, 4.7)$};
+  \fill[black] (20, -1.4972) circle (4pt) node[black, below right, font=\small] {$(20, -1.5)$};
+\end{tikzpicture}
+\end{center}
+
+Gr\'ainne's beanbag lands on the cornhole board at 1 foot off the ground so we drew a horizontal line at $H=1$ foot.  That's where the realistic domain ends.
+
+We can use successive approximation (or  graphing technology) to see that Gr\'ainne's beanbag hits the board at a distance of approximately 18.3 feet away. By the way, the bar distance for cornhole is usually much less than the competition distance of 27 feet to keep the game fun.
+
+Let's zoom out on the graph to see more of the domain. As before, the red highlighted section corresponds to the realistic domain.
+
+\begin{center}
+\begin{center}
+  \begin{tikzpicture}[xscale=0.24, yscale=0.24]
+  \draw[->] (-11.5, 0) -- (27.5, 0) node[right] {$D$ (ft)};
+  \draw[->] (0, -15.5) -- (0, 11.5) node[above] {$H$ (ft)};
+
+  % Faint vertical grid lines and minor ticks every 1 unit along D (no tick at 0)
+  \foreach \x in {-10, -9, ..., -1, 1, 2, ..., 25} {
+    \draw[gray!15] (\x, -15.5) -- (\x, 11.5);
+    \draw (\x, 0.3) -- (\x, -0.3);
+  }
+
+  % Major grid lines and labeled ticks counting by 5s along D (no tick at 0)
+  \foreach \x in {-10, -5, 5, 10, 15, 20, 25} {
+    \draw[gray!30] (\x, -15.5) -- (\x, 11.5);
+    \draw (\x, 0.5) -- (\x, -0.5) node[below, font=\small] {\x};
+  }
+
+  % Faint horizontal grid lines and tick marks at every integer along H from -15 to 10 (no tick at 0)
+  \foreach \y in {-15, -14, ..., -1, 1, 2, ..., 10} {
+    \draw[gray!12] (-11.5, \y) -- (27.5, \y);
+    \draw (0.3, \y) -- (-0.3, \y);
+  }
+
+  % Labeled ticks counting by 5s along H from -15 to 10 (no tick at 0)
+  \foreach \y in {-15, -10, -5, 5, 10} {
+    \draw[gray!30] (-11.5, \y) -- (27.5, \y);
+    \draw (0.45, \y) -- (-0.45, \y) node[left, font=\small] {\y};
+  }
+
+  % Dotted threshold line H = 1
+  \draw[dotted, gray, thick] (-11.5, 1) -- (27.5, 1) node[right, font=\small] {$H = 1$};
+
+  % Full curve clipped at H = -15 on [-10, 25] (thin blue)
+  \begin{scope}
+    \clip (-11.5, -15) rectangle (27.5, 11.5);
+    \draw[blue!70!black, thin, domain=-10:25, smooth, variable=\x]
+      plot (\x, {-0.070*(\x - 8.6)^2 + 7.6});
+  \end{scope}
+
+  % Thicker red highlight starting at (0, 2.4) and ending where curve crosses H = 1 (D = 18.3101)
+  \draw[red, line width=2.8pt, domain=0:18.3101, smooth, variable=\x]
+    plot (\x, {-0.070*(\x - 8.6)^2 + 7.6});
+  \end{tikzpicture}
+\end{center}
+\end{center}
+
+\subsection*{Making sense of the constants}
+
+Now that we have the graph and some sample points, we are ready to explain what the different constants in the equation mean in the story and the graph.  Notice that the high point on the graph looks like it occurs between $D = 8$ and $D=9$ feet away and at height between $H = 7$ and $H=8$ feet.  It turns out that the highest point is exactly $(8.6,7.6)$. The constants 8.6 and 7.6 in the equation give us the D-coordinate and the H-coordinate of the maximum point on the graph.
+
+\begin{center}
+\begin{tikzpicture}[xscale=0.35, yscale=0.35]
+  \draw[->] (-1.5, 0) -- (22, 0) node[right] {$D$ (ft)};
+  \draw[->] (0, -2.3) -- (0, 8.8) node[above] {$H$ (ft)};
+
+  % Faint vertical grid lines for every 1 unit along D (0 to 20)
+  \foreach \x in {1, 2, ..., 20} {
+    \draw[gray!15] (\x, -2.3) -- (\x, 8.8);
+  }
+
+  % Odd D values: tick mark only (no label)
+  \foreach \x in {1, 3, 5, 7, 9, 11, 13, 15, 17, 19} {
+    \draw (\x, 0.22) -- (\x, -0.22);
+  }
+
+  % Even D values: tick mark and label
+  \foreach \x in {2, 4, 6, 8, 10, 12, 14, 16, 18, 20} {
+    \draw[gray!25] (\x, -2.3) -- (\x, 8.8);
+    \draw (\x, 0.35) -- (\x, -0.35) node[below, font=\small] {\x};
+  }
+
+  % Faint horizontal grid lines and tick marks + labels counting by 1, 2, 3, ... along H from -2 to 8 (no tick/label at 0)
+  \foreach \y in {-2, -1, 1, 2, 3, 4, 5, 6, 7, 8} {
+    \draw[gray!12] (-1.5, \y) -- (22, \y);
+    \draw (0.3, \y) -- (-0.3, \y) node[left, font=\small] {\y};
+  }
+
+  % Dotted threshold line H = 1
+  \draw[dotted, gray, thick] (-1.5, 1) -- (22, 1) node[right, font=\small] {$H = 1$};
+
+  % Full curve for 0 < D < 20 (thin blue), clipped to H in [-2, 8]
+  \begin{scope}
+    \clip (-1.5, -2) rectangle (22, 8);
+    \draw[blue!70!black, thin, domain=0:20, smooth, variable=\x]
+      plot (\x, {-0.070*(\x - 8.6)^2 + 7.6});
+  \end{scope}
+
+  % Thicker red highlight starting at D = 0 and ending where curve crosses H = 1 (D = 18.3101)
+  \draw[red, line width=2.8pt, domain=0:18.3101, smooth, variable=\x]
+    plot (\x, {-0.070*(\x - 8.6)^2 + 7.6});
+
+  % Black dashed lines from (8.6, 7.6) to each axis
+  \draw[black, dashed] (8.6, 7.6) -- (8.6, 0);
+  \draw[black, dashed] (8.6, 7.6) -- (0, 7.6);
+
+  % Larger highlighted maximum point at (8.6, 7.6)
+  \fill[black] (8.6, 7.6) circle (6pt) node[above, yshift=5pt, font=\small] {$(8.6, 7.6)$};
+\end{tikzpicture}
+\end{center}
+
+What does the constant -.07 in the equation tell us?  The negative sign has an important impact.  The U-shape opens downward (like a frown).  Let's compare the graph of our function $$h(D)=-.07(D - 8.6)^2 + 7.6$$
+to the graphs of two new closely-related functions
+$$f(D) = -.05(D - 8.6)^2 + 7.6$$
+$$g(D) = -.09(D - 8.6)^2 + 7.6$$
+Notice that the only thing we changed in the first constant. In particular, all three graphs are U-shaped, opening down, and have maximum point of $(8.6,7.6)$.
+\begin{center}
+ \begin{tikzpicture}[xscale=0.24, yscale=0.24]
+  \draw[->] (-11.5, 0) -- (27.5, 0) node[right] {$D$ (ft)};
+  \draw[->] (0, -24.5) -- (0, 11.5) node[above] {$H$ (ft)};
+
+  % Faint vertical grid lines and minor ticks every 1 unit along D (no tick at 0)
+  \foreach \x in {-10, -9, ..., -1, 1, 2, ..., 25} {
+    \draw[gray!15] (\x, -24.5) -- (\x, 11.5);
+    \draw (\x, 0.3) -- (\x, -0.3);
+  }
+
+  % Major grid lines and labeled ticks counting by 5s along D (no tick at 0)
+  \foreach \x in {-10, -5, 5, 10, 15, 20, 25} {
+    \draw[gray!30] (\x, -24.5) -- (\x, 11.5);
+    \draw (\x, 0.5) -- (\x, -0.5) node[below, font=\small] {\x};
+  }
+
+  % Faint horizontal grid lines along H
+  \foreach \y in {-24, -23, ..., -1, 1, 2, ..., 10} {
+    \draw[gray!12] (-11.5, \y) -- (27.5, \y);
+  }
+
+  % Labeled ticks counting by 5s along H (no tick at 0)
+  \foreach \y in {-20, -15, -10, -5, 5, 10} {
+    \draw[gray!30] (-11.5, \y) -- (27.5, \y);
+    \draw (0.4, \y) -- (-0.4, \y) node[left, font=\small] {\y};
+  }
+
+  % h(D): blue (middle at D = 25: H = -11.227)
+  \draw[blue!70!black, thick, domain=-10:25, smooth, variable=\x]
+    plot (\x, {-0.070*(\x - 8.6)^2 + 7.6})
+    node[right, font=\small] {$h(D) = -.07(D - 8.6)^2 + 7.6$};
+
+  % f(D): black (highest at D = 25: H = -5.848)
+  \draw[black, thick, domain=-10:25, smooth, variable=\x]
+    plot (\x, {-0.05*(\x - 8.6)^2 + 7.6})
+    node[right, font=\small] {$f(D) = -.05(D - 8.6)^2 + 7.6$};
+
+  % g(D): red (lowest at D = 25: H = -16.606)
+  \draw[red, thick, domain=-10:25, smooth, variable=\x]
+    plot (\x, {-0.09*(\x - 8.6)^2 + 7.6})
+    node[right, font=\small] {$g(D) = -.09(D - 8.6)^2 + 7.6$};
+\end{tikzpicture}
+\end{center}
+
+What's different among the graphs is how wide the U-shape opens.  The first constant in the equation influences that.  We see the function with -.09 has the narrowest graph, our function with -.07 is the middle, and the function with -.05 has the widest graph.
+
+Lastly, we can use the distributive rule to show that 
+\begin{align*}
+h(D) &= -.07(D - 8.6)^2 + 7.6 \\
+     &= -.07(D - 8.6)(D-8.6) + 7.6 \\
+     &= -.07(D^2 - 8.6D -8.6D + 73.96) + 7.6 \\
+     &= -.07(D^2 - 17.2D + 73.96) + 7.6 \\
+     &= -.07D^2 + 1.204D - 5.1772 + 7.6 \\
+     &= -.07D^2 + 1.204D + 2.4228
+\end{align*}
+
+In this format, we see a familiar constant.  The constant 2.4428 was the starting height of Gr\'ainne's beanbag.
+
+\subsection*{The shape of a graph is determined by the function's family}
+
+When we're graphing functions by hand, we can plot lots of points.  How do we know the shape of the curve connecting the points?  Or, if you're using graphing technology, how do you know how to set the viewing window to see all of the interesting features of the graph?   It turns out that the shape depends on the function's family. 
+
+In this textbook, we have visited a variety of function families including constant, linear, quadratic, cubic (and other polynomials), exponential, saturation, logistic, and sine.  Each family has its own shape graph.
+
+Let's take a closer look at the quadratic and cubic function families. In the exercises, we explore other families.
+
+\subsection*{The quadratic function family}
+
+The equation describing Gr\'ainne's pitch involves the square of the variable. Recall that
+$$h(D) = -.07(D - 8.6)^2 + 7.6 = -.07D^2 + 1.204D + 2.4228$$
+The second format shows that the formula for the function $h$ is a quadratic equation.
+
+It turns out all functions in the quadratic family are U-shaped.  No other wiggles or squiggles, just up then down (or vice versa). For example, in the cornhole game Gr\'ainne's beanbag followed a quadratic function.  The graph looked like a downward U-shape (frown). 
+
+Graphs of quadratic functions are called \textbf{parabolas}. They can also look like an upward U-shape (smile).  Here are the graphs of four functions in the quadratic family. We use $x$ and $y$ as the variables because we don't know what the actual story is. 
+
+\begin{center}
+ \begin{tikzpicture}[xscale=0.42, yscale=0.22]
+  % Gridlines: x every 1, y every 2
+  \foreach \x in {-10, -9, ..., 10} {
+    \draw[gray!15, very thin] (\x, -20) -- (\x, 20);
+  }
+  \foreach \y in {-20, -18, ..., 20} {
+    \draw[gray!15, very thin] (-10, \y) -- (10, \y);
+  }
+
+  % Axes
+  \draw[->, thick] (-11.2, 0) -- (11.5, 0) node[right] {$x$};
+  \draw[->, thick] (0, -21.5) -- (0, 21.5) node[above] {$y$};
+
+  % X-axis tick marks every 1 unit
+  \foreach \x in {-10, -9, ..., -1, 1, 2, ..., 10} {
+    \draw (\x, 0.35) -- (\x, -0.35);
+  }
+  % X-axis labels counting by 5s
+  \foreach \x in {-10, -5, 5, 10} {
+    \draw (\x, 0.65) -- (\x, -0.65) node[below, font=\small] {\x};
+  }
+
+  % Y-axis tick marks every 2 units
+  \foreach \y in {-20, -18, ..., -2, 2, 4, ..., 20} {
+    \draw (0.18, \y) -- (-0.18, \y);
+  }
+  % Y-axis labels counting by 5s
+  \foreach \y in {-20, -15, -10, -5, 5, 10, 15, 20} {
+    \draw (0.32, \y) -- (-0.32, \y) node[left, font=\small] {\y};
+  }
+
+  % b(x): black
+  \draw[black, thick, domain=-10:10, smooth, variable=\x]
+    plot (\x, {0.12*(\x - 1)^2 + 3})
+    node[right, font=\small] {$y=b(x)$};
+
+  % a(x): blue
+  \draw[blue, thick, domain=-10:10, smooth, variable=\x]
+    plot (\x, {0.15*(\x + 2)^2 - 3})
+    node[right, font=\small] {$y=a(x)$};
+
+  % c(x): red
+  \draw[red, thick, domain=-10:10, smooth, variable=\x]
+    plot (\x, {-0.15*(\x - 2)^2 + 5})
+    node[right, font=\small] {$y=c(x)$};
+
+  % d(x): green
+  \draw[green!60!black, thick, domain=-10:10, smooth, variable=\x]
+    plot (\x, {-0.12*(\x + 1)^2 - 5})
+    node[right, font=\small] {$y=d(x)$};
+\end{tikzpicture}   
+\end{center}
+
+The equations are
+\begin{align*}
+a(x) & = .15(x+2)^2 - 3 = .15x^2 + .6x - 2.4 \\[1em]
+b(x) & = .12(x-1)^2 + 3 = .12x^2 - .24x + 3.12 \\[1em]
+c(x) &= -.15(x-2)^2 + 5 = -.15x^2 + .6x + 4.4 \\[1em]
+d(x) &= -.12(x+1)^2 - 5 = -.12x^2 - .24x - 5.12
+\end{align*}
+
+We wrote each equation in two formats. The first shows where the max or min point is on the graph.  The second shows the standard quadratic format where we can see the starting value (where the graph crosses the vertical axis).
+
+\subsection*{The cubic function family}
+
+Remember Pytu and his terrible cough?  The function given by $$a(R) = 3.7556R + 89.8519R^2 - 103.1R^3$$
+is in the \textbf{cubic} family because it is a polynomial equation with the highest power 3.  All functions in the cubic family have graphs that look like stretched out S-shapes.  Here are the graphs of four functions in the cubic family.
+
+\begin{center}
+ \begin{tikzpicture}[xscale=0.65, yscale=0.75]
+  % Gridlines: x every 1 (-7 to 7), y every 1 (-5 to 5)
+  \foreach \x in {-7, -6, ..., 7} {
+    \draw[gray!15, very thin] (\x, -5) -- (\x, 5);
+  }
+  \foreach \y in {-5, -4, ..., 5} {
+    \draw[gray!15, very thin] (-7, \y) -- (7, \y);
+  }
+
+  % Axes
+  \draw[->, thick] (-7.8, 0) -- (8.2, 0) node[right] {$x$};
+  \draw[->, thick] (0, -5.7) -- (0, 5.7) node[above] {$y$};
+
+  % X-axis tick marks and labels every 1 unit (no label at 0)
+  \foreach \x in {-7, -6, -5, -4, -3, -2, -1, 1, 2, 3, 4, 5, 6, 7} {
+    \draw (\x, 0.16) -- (\x, -0.16) node[below, font=\scriptsize] {\x};
+  }
+
+  % Y-axis tick marks and labels every 1 unit from -5 to 5 (no label at 0)
+  \foreach \y in {-5, -4, -3, -2, -1, 1, 2, 3, 4, 5} {
+    \draw (0.16, \y) -- (-0.16, \y) node[left, font=\scriptsize] {\y};
+  }
+
+  % Clip curves to [-5, 5] vertically and [-7, 7] horizontally
+  \begin{scope}
+    \clip (-7, -5) rectangle (7, 5);
+
+    % h(x): black
+    \draw[black, thick, domain=-7:7, smooth, variable=\x]
+      plot (\x, {.075*(\x)^3 - .488*(\x)^2 + .929*(\x) + 1.804});
+
+    % k(x): blue
+    \draw[blue, thick, domain=-7:7, smooth, variable=\x]
+      plot (\x, {-.075*(\x)^3 - .158*(\x)^2 + .368*(\x) + 1.417});
+
+    % g(x): red
+    \draw[red, thick, domain=-7:7, smooth, variable=\x]
+      plot (\x, {.075*(\x)^3 - .923*(\x)^2 + 3.782*(\x) - 1.969});
+
+    % f(x): green
+    \draw[green!60!black, thick, domain=-7:7, smooth, variable=\x]
+      plot (\x, {.075*(\x)^3 + .51*(\x)^2 + .867*(\x)});
+  \end{scope}
+
+  % Color-matched function labels near the top, starting at requested x positions
+  \node[blue, right, font=\small] at (-6, 5.45) {$y = k(x)$};
+  \node[green!60!black, right, font=\small] at (1, 5.45) {$y = f(x)$};
+  \node[black, right, font=\small] at (4, 5.45) {$y = h(x)$};
+  \node[red, right, font=\small] at (6.5, 5.45) {$y = g(x)$};
+
+ \end{tikzpicture}
+\end{center}
+
+The equations are
+\begin{align*}
+f(x) &= .075x^3 + .51x^2 + .867x \\
+g(x) &= .075x^3 - .923x^2 + 3.782x - 1.969 \\
+h(x) &= .075x^3 - .488x^2 + .929x + 1.804 \\
+k(x) &= -.075x^3 - .158x^2 + .368x + 1.417
+\end{align*}
+
+Notice that the graph of $k$ has a similar shape to Pytu's graph, it goes down, up, and then down again. That happens when the coefficient of $x^3$ is negative. 
+
+The graphs of $f$ and $h$ are the opposite.  They go up, down, and then up again. That happens when the coefficient of $x^3$ is positive.  The graph of $g$ goes up, almost levels off, and then goes up again which can also happen when the coefficient of $x^3$ is positive.  We didn't show an example, but a cubic graph can also go down, almost level off, and then go down again which can happen when the coefficient of $x^3$ us negative. 
+
+We haven't explained how we know where the valleys and hills in the graphs occur.  That's the sort of thing we'll see in a calculus class!  But it turns out that a cubic function can have at most one hill and one valley, as in our examples.
+
+ \input{GoDoWS}
+
+\noindent \textbf{Do you know \ldots}
+
+\begin{itemize}
+\item What's the shape for functions in each of the following families:  constant functions, linear functions, quadratic functions, cubic functions, exponential functions, and sine functions?
+\item How to interpret constants from the equation in the graph and in the story?
+\item How to use graphing technology to compare generic graphs of functions (in the $xy$-plane)?
+ \input{NotSure} 
+\end{itemize}
+
+%%Does NOT include: $y = \sqrt{x}$, $y = |x|$, $y = \frac{1}{x}$.
+
+\subsection*{Exercises}
+
+\begin{enumerate}
+
+\item % workbook
+I'm comparing the rate for plumbers using the variables $T$ for the time the plumber takes (in hours) and $P$ for the plumber's total charge (in dollars) as a function of T. We have the following equations:
+\begin{center}
+\begin{tabular} {ll}
+    James $a(T) =50+120T$ & Mario $r(T) = 90T$ \\
+    Jo $j(T) = 45+55T$ & Luigi $g(T) = 150$
+\end{tabular}
+\end{center}
+Each of these functions is a \textbf{linear function}. Luigi's function is a special case called a \textbf{constant function}.
+\hfill \emph{Story also appears in Section 2.1 and Section 4.1}
+\begin{enumerate}
+    \item Evaluate each function at $T=0,3,6$ and display your results in a table. Gosh, I hope the plumber doesn't take 6 hours!!
+    \item Draw all four graphs of the same set of axes for the domain $0<T<6$.
+    \item All of these linear equations fit the format $f(T) = b + mT$. Find the values of $b$ and $m$ in each equation. Hint: if it's missing, it's 0.
+    \item Explain the impact of the constant $b$ on the graph. Hint: what is it called?
+    \item Explain the impact of the constant $m$ on the graph. Hint: what is it called?
+    \item Add the graph of $f(T) = 200-15T$ even though that wouldn't be the pricing function for a plumber. What do you see when $m$ is negative?
+\end{enumerate}
+
+\item % workbook
+Wildlife biologists monitor populations of white-tailed deer because their browsing shapes forest regrowth, and high numbers can affect tick-borne disease and road collisions. Biologists track deer population $D$ (in deer) over time $Y$ (in years) across four locations:
+\begin{center}
+\begin{tabular} {ll}
+    \textbf{Area A:} $a(Y) = 180(0.95)^Y$& \textbf{Area C:} $c(Y) = 220(0.84)^Y$ \\
+    \textbf{Area B:} $b(Y) = 150(1.03)^Y$ & \textbf{Area D:} $d(Y) = 80(1.11)^Y$
+\end{tabular}
+\end{center}
+Each of these populations is being modeled by an \textbf{exponential function}.
+\begin{enumerate}
+    \item Evaluate $D=a(Y)$, $D=b(Y)$, $D=c(Y)$, and $D=d(Y)$ at $Y = 0, 5,10$.  Display your answers in a table.
+  \item What were the initial populations in each location when monitoring began?
+  \item Which location had the highest population after $10$ years, and which location had the smallest?
+  \item Which population is growing fastest (such as on protected land with low hunting pressure and plenty of forage) and which population is growing more slowly (such as where a regulated hunt keeps growth modest)?
+  \item Which population is shrinking slowly (such as during a dry year with reduced browse), and which is shrinking rapidly (such as from severe winters/food shortages and predators)?
+  \item Graph all four functions on the same set of axes over the realistic domain of $0 \le Y \le 10$, choosing a vertical scale for $D$ that fits all four graphs cleanly.
+  \item Now graph all functions for $-10 \le Y \le 15$ using a vertical scale that shows the full spread of values (for example, $0 \le D \le 400$).
+  \item Each of these exponential equations has the form $D = ag^Y$. Determine the value of the growth factor $g$ in each equation and the corresponding annual percent increase or decrease. How can you see the influence of the constant $g$ on the graph?
+  \item Determine the value of the constant $a$ in each equation. What does $a$ mean in the story, and how can you see its influence on the graph?
+\end{enumerate}
+
+\item % workbook
+Udo loves relaxing with a cup of tea. He tracks the temperatures $L$ (in $^\circ\text{F}$) of liquids in four scenarios over time $M$ (in minutes).
+\begin{center}
+\begin{tabular} {ll}
+    \textbf{Liquid A:} $a(M) = 210-140(.88)^M$ & \textbf{Liquid C:} $c(M) = 25+140(.87)^M$ \\
+   \textbf{Liquid B:} $b(M) = 70+130(.92)^M$ & \textbf{Liquid D:} $d(M) = 85-45(.91)^M $
+\end{tabular}
+\end{center}
+Each of these temperatures is being modeled by an \textbf{saturation function} which is a type of \textbf{exponential function}. It might be helpful to know that on the Farhenheit temperature scale that water freezes at 32$^\circ$F, water boils at 212$^\circ$F, room temperature is 68-72$^\circ$F, and a hot summer day is 80-100$^\circ$F.
+\begin{enumerate}
+  \item Evaluate $T=a(M)$, $T=b(M)$, $T=c(M)$, and $T=d(M)$ at $M = 0, 4, 8$ and display your answers in table.
+  \item What were the initial temperatures of each liquid?
+  \item Which sample had the highest temperature after $8$ minutes and which had the lowest?
+  \item Graph all four functions on the same set of axes over the realistic domain of $0 \le M \le 10$, choosing a vertical scale for $T$ that fits all four graphs cleanly.
+  \item Based on the graph, which liquid might be a glass of iced tea that Udo left sitting out on the patio in the summer?
+  \item Which liquid might be a mug of hot tea the Udo accidentally left out in the car during winter?
+  \item Which liquid might be in Udo's electric kettle heating to a boil?
+  \item Which liquid might be mug of hot tea Udo left on the counter?
+  \item Each of these temperature equations can be written in the form $T = b+ag^M$ for some constants $a$, $b$, and $g$ where, as usual, $g$ is the growth factor. Determine the value of $b$ in each story and say what it represents in that story. Don't forget the units.
+  \item What does the sign (positive or negative) of the constant $a$ tell you about the liquid?
+  \item Now graph all functions for $-10 \le m \le 20$ using the vertical scale $0 \le T \le 230$.
+  \item How can you see the value of $b$ in the graph?
+\end{enumerate}
+
+\item % workbook
+Solana is modeling how daylight hours vary across the year depending on latitude and hemisphere. She measures daily hours of sunlight $S$ as a function of $N$, the number of days since January 1, across four cities in North and South America.
+\begin{itemize}
+  \item \textbf{Minneapolis:} $m(N) = 3.45 \sin\big(0.986(N - 81)\big) + 12.25$
+  \item \textbf{Oaxaca de Ju\'arez:} $x(N) = 1.00 \sin\big(0.986(N - 81)\big) + 12.00$
+  \item \textbf{Quito:} $q(N) = 0.05 \sin\big(0.986(N - 81)\big) + 12.10$
+  \item \textbf{Buenos Aires:} $b(N) = -2.35 \sin\big(0.986(N - 81)\big) + 12.15$
+\end{itemize}
+The input of each sine function is in degrees.
+\begin{enumerate}
+  \item Evaluate $S=m(N)$, $S=x(N)$, $S=q(N)$, and $S=b(N)$ on January 1 ($N = 0$), March 22 ($N = 81$), June 21 ($N = 172$), and December 21 ($N = 355$). Make a table for the values.
+  \item Which city has the most hours of sunlight near June~21 and which has the most hours of sunlight near December~21? How does that connect to the location of each city? (It's okay to look at a map.)
+  \item Graph all four functions on the same set of axes for $0 \le N \le 365$, choosing a vertical scale for $S$ that clearly shows all four curves.
+  \item Each of these functions can be written in the form $S = a \sin(0.986(N - 81)) + b$. Identify the values of the constant $a$ in each equation and how you can see the effect of the value of $a$ on the graph. What is this constant called? Hint: not sure? Look back at Section 6.4.
+  \item Identify the values of the constant $b$ in each equation and how you can see the effect of the value of $b$ on the graph. What is this constant called?
+  \item All of these models have the same period. What is the period, and how can you confirm using the equation?
+\end{enumerate}
+
+\item Remember Gr\'ainne and Dagan? They were playing cornhole at the Blue Jay. Suppose Dagan's pitch is modeled by
+$$f(D) = -0.0825D^2 + 1.4246D + 2.75$$
+where $D$ is horizontal distance (in feet) and $H=f(D)$ is height above the ground (in feet).
+
+\begin{enumerate}
+  \item Make a table showing the values of $f(D)$ for D = $0,2, 4,6,8,10,12,16,18$ and 20. (Note: 20 is past the realistic domain.)
+  \item What is the starting height of Dagan's pitch? Report your answer in feet and also convert to inches.
+  \item Graph $H=f(D)$ over the domain $0 \le D \le 20$ using a vertical scale for $H$ that shows the maximum height.
+  \item Approximate the distance at which Dagan's beanbag hits the board which is 1 foot off the ground.
+  \item Use your graph to approximate the maximum height of the beanbag and the distance from Dagan where that occurs. Compare that to the actual point from the equation.
+\end{enumerate}
+
+\item
+Ming is curious about when his best study times are throughout the day. Every hour from 8 AM to 1 AM he completes an online cognitive test scored from 0-100. He repeats this over several days and records the average score at each time.
+
+\begin{center}
+\begin{tabular}{l | c| c| c |c |c |c |c |c |c}
+\textbf{Time} & $8\text{ AM}$ & $9\text{ AM}$ & $10\text{ AM}$ & $11\text{ AM}$ & $12\text{ PM}$ & $1\text{ PM}$ & $2\text{ PM}$ & $3\text{ PM}$ & $4\text{ PM}$ \\ \hline
+\textbf{$H$} & $0$ & $1$ & $2$ & $3$ & $4$ & $5$ & $6$ & $7$ & $8$ \\ \hline
+\textbf{$S$} & $55$ & $64$ & $72$ & $77$ & $76$ & $70$ & $64$ & $62$ & $65$
+\end{tabular}
+
+\vspace{0.6em}
+
+\begin{tabular}{l | c| c| c |c |c |c |c |c |c}
+\textbf{Time} & $5\text{ PM}$ & $6\text{ PM}$ & $7\text{ PM}$ & $8\text{ PM}$ & $9\text{ PM}$ & $10\text{ PM}$ & $11\text{ PM}$ & $12\text{ AM}$ & $1\text{ AM}$ \\ \hline
+\textbf{$H$} & $9$ & $10$ & $11$ & $12$ & $13$ & $14$ & $15$ & $16$ & $17$ \\ \hline
+\textbf{$S$} & $70$ & $74$ & $73$ & $67$ & $58$ & $49$ & $41$ & $34$ & $28$
+\end{tabular}
+\end{center}
+Here $S$ is Ming's average score at $H$ hours after 8 AM. Ming compares five different polynomial models for the data.
+\begin{itemize}
+  \item \textbf{Quadratic:} $q(H) = -0.35H^2 + 4.2H + 57.5$
+  \item \textbf{Cubic:} $c(H) = -0.012H^3 - 0.14H^2 + 3.8H + 57.0$
+  \item \textbf{Quartic:} $t(H) = -0.0085H^4 + 0.28H^3 - 3.1H^2 + 12.5H + 54.0$
+  \item \textbf{Quintic:} $f(H) = 0.0019H^5 - 0.085H^4 + 1.34H^3 - 9.0H^2 + 24.2H + 52.5$
+  \item \textbf{7th-degree polynomial:} $p(H) = -0.000069H^7 + 0.00424H^6 - 0.10075H^5 + 1.1555H^4 - 6.4109H^3 + 14.157H^2 - 1.376H + 55.30$
+\end{itemize}
+\begin{enumerate}
+  \item According to the data, when are Ming's best study times? That is, when are his cognitive scores the highest?
+  \item Evaluate $q(H)$, $c(H)$, $t(H)$, $f(H)$, and $p(H)$ at $H = 0, 8$ and $17$.
+  \item Compare those predictions to the recorded scores.
+  \item Graph the models along with the plotted data points over the realistic domain $0 \le H \le 17$ (with a vertical scale that fits the data cleanly).
+  \item What does each model predict for Ming's best study times?
+  \item Which model best captures Ming's afternoon slump?
+  \item Now graph the models over a wider window such as $-6 \le H \le 23$ with a vertical scale like $-300 \le S \le 160$.
+  \item Discuss why would it be unrealistic in this story to use any of these polynomial equations to predict alertness scores far outside $0 \le H \le 17$.
+  \item If we wanted to model Ming's cognitive scores over the course of a month, what sort of functions might be involved?
+\end{enumerate}
+
+\item Foung just hates carrying cash and when he uses his credit card he loses track of his budget. His solution?  Start each semester with prepaid cards for things he buys regularly.
+He estimates what his weekly spending will be on each card and writes linear equations to estimate the balance, $B$ (in dollars) as a function of the week $W$.
+\begin{itemize}
+  \item \textbf{Parking pass:} $p(W) = -20W + 500$
+  \item \textbf{Coffee Shop card:} $c(W) = -12W + 200$
+  \item \textbf{Snack Shop card:} $s(W) = -6W + 100$
+  \item \textbf{Express Bus pass:} $e(W) = -8W + 120$
+\end{itemize}
+\begin{enumerate}
+  \item What is the initial value Foung puts on each card?
+  \item How much does Foung estimate he spends each week on parking, coffee, snacks, and the express bus?
+  \item Graph all four functions on the same set of axes over the domain $0 < W < 16$ (because there are approximately 16 weeks in the semester.
+  \item Which card runs out of money first and which has the most left at the end of the term?
+  \item Explain how the slope of the lines influences the graph.
+\end{enumerate}
+
+\end{enumerate}
+
+\bigskip
+
+\noindent \textbf{When you're done \ldots}
+
+\begin{itemize}
+\item Don't forget to check your answers with those in the back of the textbook. 
+\item Not sure if your answers are close enough? Compare with a classmate or ask the instructor.  
+\item Getting the wrong answers or stuck on a problem?  Re-read the section and try the problem again.   If you're still stuck, work with a classmate or go to your instructor's office hours.
+\item It's normal to find some parts of some problems difficult, but if all the problems are giving you grief, be sure to talk with your instructor or advisor about it.  They might be able to suggest strategies or support services that can help you succeed.
+\item Make a list of key ideas or processes to remember from the section.  The ``Do you know?'' questions can be a good starting point.
+\end{itemize}
+

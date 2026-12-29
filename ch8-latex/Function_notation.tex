@@ -1,0 +1,420 @@
+
+\section{Function notation} 
+
+\subsection*{Couging}
+It's cold season and  Pytu keeps coughing.  Over and over.  What's the science behind coughing?
+
+When Pytu coughs to clear phlegm or dust from their throat, their body uses a clever physics trick---the same one you use if you place your thumb over the end of a garden hose or sink tap to make water spray faster.
+
+Normally, an adult's windpipe (trachea) has a radius of about $.9$ cm. During a cough, the muscles around your windpipe squeeze inward, narrowing the opening to a smaller radius $R$ (measured in centimeters). If the windpipe stays wide open ($R = .9$), air moves too gently to clear anything out, about 1 meter/second. If it squeezed completely shut ($R = 0$), no air would pass through at all. In between, there's a radius that creates a high-speed jet of air.
+
+The air velocity, $A$, during a cough is measured in meters per second (m/s). So you know, we measure the velocity as the air leaves the mouth. This air velocity depends on the contracted radius of the windpipe, $R$. Because $A$ depends on $R$, we say that \textbf{$A$ is a function of $R$}, and we write:
+$$A = a(R)$$
+
+We read $a(R)$ aloud as \textbf{``$a$ of $R$.''} It might look like $a$ times $R$ but it's not.  The notation $a(R)$ is called \textbf{function notation}. Here, $a$ is the name of the function, $R$ is the independent variable which is also known as the \textbf{input} to the function, and $A$ is the dependent variable which is also known as the \textbf{output} of the function. For example, from the story we know that $a(0)=0$ and also $a(.9) = 1$.
+
+For Pytu, this relationship is modeled by the equation
+$$a(R) = 3.7556R + 89.8519R^2 - 103.1R^3$$
+Notice that we have a polynomial equation. 
+For example, we can check that 
+$$a(0)= 3.7556(0) + 89.8519(0)^2 - 103.1(0)^3$$
+$$= 3.7556\times 0 + 89.8519\times 0 \land 2 - 103.1 \times 0 \land 3 = 0.0 \text{ m/s}$$
+and
+$$a(.9) = 3.7556(.9) + 89.8519(.9)^2 - 103.1(.9)^3$$
+$$= 3.7556\times .9 + 89.8519\times .9 \land 2 - 103.1 \times .9 \land 3 = 1.000179\ldots \approx 1.0 \text{ m/s}$$
+It's okay that we didn't get an exact decimal match at $.9$.  After all, this model is only approximate.
+
+\subsection*{Evaluating a Function vs.\ Solving a Function Equation}
+
+Function notation gives us a compact way to ask two very different questions.
+\begin{itemize}
+    \item Given an input value, evaluate the function to find the corresponding output value.  For example,  what's $a(.8)$?
+    \item Given an output value, solve or approximate a solution to the function equation to find the corresponding input value(s).  For example, when is $a(R) = 9$?
+\end{itemize} 
+
+Let's look more closely at these two questions. First, Pytu wants to know the air velocity when their windpipe narrows to a radius of .8 cm. In function notation, we want to \textbf{evaluate} $a(.8)$. When Pytu substitutes $.8$ for $R$, they get
+$$a(.8)= 3.7556(.8) + 89.8519(.8)^2 - 103.1(.8)^3$$
+$$= 3.7556\times .8 + 89.8519\times .8 \land 2 - 103.1 \times .8 \land 3 = 7.722496\ldots \approx 7.7 \text{ m/s}$$
+So $a(.8) \approx 7.7$. When Pytu's windpipe contracts to a radius of .8 cm, the cough's air velocity is about 7.7 m/s.  In this example, we knew the input value $R=.8$, and we evaluated the function to find the corresponding output value $a(R) \approx 7.7$.
+
+Next, Pytu wonders if there is a radius that would produce a cough with air velocity of 9 m/s.  In function notation, we are asked to \textbf{solve} $a(R) = 9$.  That is, we want to solve the equation
+$$3.7556R + 89.8519R^2 - 103.1R^3 =9$$
+
+Hmmm.  We know how to solve some types of equations exactly including linear equations (Section 3.1), quadratic equations (Section 3.5), power equations (Section 3.3), and exponential equations (Section 3.4).  This equation is a polynomial equation, but it's not a quadratic equation because of the $R^3$ term.  It's also not a power equation because it has $R^3$, $R^2$, and $R$ terms.  We don't know how to solve this type of complicated cubic equation.
+
+Pytu decides to estimate the solution and starts by making a table of values.  They round the values to one decimal place.
+\begin{center}
+    \begin{tabular}{c|c|c | c|c|c | c|c|c | c|c}
+        $R$ & 0 & .1 & .2 & .3 & .4 & .5 & .6 &  .7 & .8 & .9\\ \hline
+        $a(R)$ & 0.0 & 1.2 & 3.5 & 6.4 & 9.3 & 11.5 & 12.3 & 11.3 & 7.7 & 1.0 
+    \end{tabular}
+\end{center}
+
+Because a cough speeds up as the windpipe first narrows and then slows back down as the airway becomes too tight, the equation $a(R) =9$ has two valid solutions. We see in the table that $a(.3) = 6.4$ which is less than 9 and $a(.4) = 9.3$ which is greater than 9, so there is one solution between .3 and .4 cm.  Also, $a(.7)=11.3$ which is greater than 9 and $a(.8)=7.7$ is less than 9, so there is another solution between .7 and .8 cm.  
+
+Pytu decides to use successive approximations to estimate the first value.  They summarize their guesses in a table. As before, we round to one decimal place.
+\begin{center}
+    \begin{tabular}{c|c|c | c|c|c }
+        $R$ & .3 & .4 & .35 & .38 & .39   \\ \hline
+        $a(R)$ & 6.4 & 9.3 & 7.9 & 8.7 & 9.0 \\ \hline
+        vs.\ 9& low & high & low & low & good 
+    \end{tabular}
+\end{center}
+The air velocity is 9 m/s when Pytu's windpipe is at radius around .39 cm.  It turns out the other time the air velocity is 9 m/s is around .77 cm radius windpipe.
+That is, $$a(.39) \approx 9 \text{ and } a(.77) \approx 9$$
+
+\subsection*{Connecting Function Notation to the Graph}
+
+To check their answers, Pytu draws the graph.
+\begin{center}
+\begin{tikzpicture}[xscale=8, yscale=0.35]
+  % Gridlines matching axis tick marks
+  \foreach \x in {.1, .2, .3, .4, .5, .6, .7, .8, .9} {
+    \draw[gray!40, very thin] (\x, 0) -- (\x, 14);
+  }
+  \foreach \y in {2, 4, 6, 8, 10, 12} {
+    \draw[gray!40, very thin] (0, \y) -- (0.9, \y);
+  }
+  
+  % Axes
+  \draw[->, thick] (0,0) -- (1.0,0) node[right] {$R$ (cm)};
+  \draw[->, thick] (0,0) -- (0,14.5) node[above] {$A$ (m/s)};
+  
+  % x-axis ticks and labels
+  \foreach \x in {.1, .2, .3, .4, .5, .6, .7, .8, .9} {
+    \draw (\x, 0.15) -- (\x, -0.15) node[below, font=\small] {$\x$};
+  }
+  
+  % y-axis ticks and labels
+  \foreach \y in {2, 4, 6, 8, 10, 12} {
+    \draw (0.015, \y) -- (-0.015, \y) node[left, font=\small] {$\y$};
+  }
+  
+  % Plot the cubic curve: a(R) = 3.7556R + 89.8519R^2 - 103.1R^3
+  \draw[blue, very thick, domain=0:0.9, samples=100] 
+    plot (\x, {3.7556*(\x) + 89.8519*(\x)^2 - 103.1*(\x)^3});
+    
+  % All 10 points from the table (R = 0 to 0.9)
+  \fill[red] (0, 0) circle[x radius=0.01, y radius=0.23] 
+    node[below left, black, font=\footnotesize] {$(0, 0)$};
+  \fill[red] (.1, 1.17) circle[x radius=0.01, y radius=0.23] 
+    node[right, black, font=\footnotesize] {$(.1, 1.2)$};
+  \fill[red] (.2, 3.52) circle[x radius=0.01, y radius=0.23] 
+    node[above left, black, font=\footnotesize] {$(.2, 3.5)$};
+  \fill[red] (.3, 6.43) circle[x radius=0.01, y radius=0.23] 
+    node[above left, black, font=\footnotesize] {$(.3, 6.4)$};
+  \fill[red] (.4, 9.28) circle[x radius=0.01, y radius=0.23] 
+    node[above left, black, font=\footnotesize] {$(.4, 9.3)$};
+  \fill[red] (.5, 11.45) circle[x radius=0.01, y radius=0.23] 
+    node[above left, black, font=\footnotesize] {$(.5, 11.5)$};
+  \fill[red] (.6, 12.33) circle[x radius=0.01, y radius=0.23] 
+    node[above, black, font=\footnotesize] {$(.6, 12.3)$};
+  \fill[red] (.7, 11.29) circle[x radius=0.01, y radius=0.23] 
+    node[above right, black, font=\footnotesize] {$(.7, 11.3)$};
+  \fill[red] (.8, 7.72) circle[x radius=0.01, y radius=0.23] 
+    node[above right, black, font=\footnotesize] {$(.8, 7.7)$};
+  \fill[red] (.9, 1.0) circle[x radius=0.01, y radius=0.23] 
+    node[above right, black, font=\footnotesize] {$(.9, 1.0)$};
+\end{tikzpicture}
+\end{center}
+
+To see where $a(R) = 9$, we can add a horizontal line at height 9 and read the corresponding $R$ values.  
+\begin{center}
+\begin{tikzpicture}[xscale=8, yscale=0.35]
+  % Gridlines matching axis tick marks
+  \foreach \x in {0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9} {
+    \draw[gray!40, very thin] (\x, 0) -- (\x, 14);
+  }
+  \foreach \y in {2, 4, 6, 8, 10, 12} {
+    \draw[gray!40, very thin] (0, \y) -- (0.9, \y);
+  }
+  
+  % Axes
+  \draw[->, thick] (0,0) -- (1.0,0) node[right] {$R$ (cm)};
+  \draw[->, thick] (0,0) -- (0,14.5) node[above] {$A$ (m/s)};
+  
+  % x-axis ticks and labels
+  \foreach \x in {.1, .2, .3, .4, .5, .6, .7, .8, .9} {
+    \draw (\x, 0.15) -- (\x, -0.15) node[below, font=\small] {$\x$};
+  }
+  
+  % y-axis ticks and labels
+  \foreach \y in {2, 4, 6, 8, 10, 12} {
+    \draw (0.015, \y) -- (-0.015, \y) node[left, font=\small] {$\y$};
+  }
+  
+  % Plot the cubic curve: a(R) = 3.7556R + 89.8519R^2 - 103.1R^3
+  \draw[blue, very thick, domain=0:0.9, samples=100] 
+    plot (\x, {3.7556*(\x) + 89.8519*(\x)^2 - 103.1*(\x)^3});
+    
+  % Horizontal dashed red line at A = 9 from the A-axis to the second intersection
+  \draw[red, dashed, thick] (0, 9) -- (0.7723, 9);
+  
+  % Vertical dashed red lines with arrows ending on the R-axis
+  \draw[->, red, dashed, thick] (0.3894, 9) -- (0.3894, 0);
+  \draw[->, red, dashed, thick] (0.7723, 9) -- (0.7723, 0);
+\end{tikzpicture}
+\end{center}
+
+From the graph, it seems that the points $(.39,9)$ and $(.77,9)$ are on the graph, which confirms that $a(.39) \approx 9$ and $a(.77) \approx 9$.  In terms of the story, the air velocity is 9 m/s when Pytu's windpipe is at .39 cm (very closed) or at .77 cm (a little closed).
+
+We can also see in the graph that the largest air velocity occurs at or near the point $(.6,12.3)$. That means $a(.6) = 12.3$.  You can use successive approximation to confirm that the peak air velocity of about 12.3 m/s occurs when the radius of Pytu's windpipe about .60 cm, so this guess is correct. 
+
+In precalculus courses, you often see functions named $f$ because the word function begins with the letter f.  In this notation:
+$$y = f(x) \text{ if and only if } (x, y) \text{ is on the graph of } f$$
+
+\subsection*{The Big Picture}
+
+In the cough example and throughout this textbook, we have graphed functions on a \textbf{realistic domain}.  That's the set of values of the independent variable (or input values of the function) where the story makes sense.  For the coughing example, the realistic domain was $0 \le R \le .9$.  The domain is always an interval of values.
+
+To really understand graph families and the graphs of functions, we often want to consider a larger \textbf{domain}, the set of all values where the rule for the function makes sense.  For the coughing example (and many examples), this larger domain is the set of all real (decimal) numbers, which is denoted $\mathbb{R}$.
+
+For example, while a negative radius makes no sense at all in the story, the rule works for negative numbers. To understand what happens, let's look at $R=-.3$.  According to the rule for the function $a$ we get
+$$a(-.3)= 3.7556(-.3) + 89.8519(-.3)^2 - 103.1(-.3)^3$$
+$$= 3.7556\times (-.3) + 89.8519\times (-.3) \land 2 - 103.1 \times (-.3) \land 3 = 9.743691\ldots \approx 9.7 \text{ m/s}$$
+When $R = -.6$, we get
+$$a(-.6)= 3.7556(-.6) + 89.8519(-.6)^2 - 103.1(-.6)^3$$
+$$= 3.7556\times (-.6) + 89.8519\times (-.6) \land 2 - 103.1 \times (-.6) \land 3 = 52.362924\ldots \approx 52.4 \text{ m/s}$$
+Notice that we entered the input values of -.3 and -.6 in parentheses.  That is something we'll always do when the input is negative. Depending on your calculator, those parentheses might not be necessary (but they never hurt).
+
+Similarly, while a radius larger than .9 cm is impossible in the story, the rule works for larger numbers.  To understand what happens, let's look at $R = 1.2$.  According to the rule for the function $a$ we get
+$$a(1.2)= 3.7556(1.2) + 89.8519(1.2)^2 - 103.1(1.2)^3$$
+$$= 3.7556\times 1.2 + 89.8519\times 1.2 \land 2 - 103.1 \times 1.2 \land 3 = -44.263344 \ldots \approx -44.3 \text{ m/s}$$
+Of course, a negative velocity is also impossible in the story.
+
+While we cannot graph the function on the entire domain because it's infinite, we can look at the function in several different windows.
+
+The first graph shows the function for $-.6 \le R \le 1.2$. The corresponding values of $A$ are $a(-.6) \approx 52.4$ and $a(1.2) \approx -44.3$ so we scaled the $A$-axis from -60 to 60. The red highlighted section corresponds to the realistic domain.
+
+\begin{center}
+\begin{tikzpicture}[x=4.8cm, y=0.6cm]
+  % Gridlines: R from -0.6 to 1.2 (step 0.1), A from -60 to 60 (step 10 -> y in [-6, 6] by 1)
+  \foreach \x in {-0.6, -0.5, -0.4, -0.3, -0.2, -0.1, 0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0, 1.1, 1.2} {
+    \draw[gray!20, very thin] (\x, -6) -- (\x, 6);
+  }
+  \foreach \y in {-6, -5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5, 6} {
+    \draw[gray!35, very thin] (-0.6, \y) -- (1.2, \y);
+  }
+
+  % Axes
+  \draw[->, thick] (-0.6, 0) -- (1.32, 0) node[right] {$R$ (cm)};
+  \draw[->, thick] (0, -6) -- (0, 6.5) node[above] {$A$ (m/s)};
+
+  % R-axis ticks every 0.1 (including -.5 and .5); labels without -.5 or .5
+  \foreach \x in {-0.6, -0.5, -0.4, -0.3, -0.2, -0.1, 0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0, 1.1, 1.2} {
+    \draw (\x, 0.12) -- (\x, -0.12);
+  }
+  \foreach \x/\xlabel in {
+    -0.6/-.6, -0.4/-.4, -0.2/-.2, 0.2/.2, 0.4/.4, 0.6/.6, 0.8/.8, 1.0/1.0, 1.2/1.2
+  } {
+    \draw (\x, 0.18) -- (\x, -0.18) node[below, font=\scriptsize] {$\xlabel$};
+  }
+
+  % A-axis ticks and labels every 10 from -60 to 60 (plotted as y = A/10 in steps of 1)
+  \foreach \y/\ylabel in {
+    -6/-60, -5/-50, -4/-40, -3/-30, -2/-20, -1/-10, 1/10, 2/20, 3/30, 4/40, 5/50, 6/60
+  } {
+    \draw (0.015, \y) -- (-0.015, \y) node[left, font=\tiny] {$\ylabel$};
+  }
+
+  % Full cubic curve on [-0.6, 1.2]: y = (3.7556R + 89.8519R^2 - 103.1R^3)/10
+  \draw[blue, thick, domain=-0.6:1.2, samples=250]
+    plot (\x, {(3.7556*(\x) + 89.8519*(\x)^2 - 103.1*(\x)^3)/10});
+
+  % First-quadrant portion (R >= 0, A >= 0, from R = 0 to root near R = 0.911467) in thicker red
+  \draw[red, ultra thick, domain=0:0.911467, samples=120]
+    plot (\x, {(3.7556*(\x) + 89.8519*(\x)^2 - 103.1*(\x)^3)/10});
+\end{tikzpicture}
+\end{center}
+
+The second graph zooms out to show the function for $-1.5\le R \le 2$.  The values of $A$ correspond to $a(-1.5) \approx 544$ and $a(2) \approx -458$ so we scaled the $A$-axis from -500 to 600.
+
+\begin{center}
+\begin{tikzpicture}[x=2.6cm, y=0.75cm]
+  % Gridlines: R from -1.5 to 2.0 (step 0.1), A from -500 to 600 (step 100 -> y in [-5, 6])
+  \foreach \x in {-1.5, -1.4, -1.3, -1.2, -1.1, -1.0, -0.9, -0.8, -0.7, -0.6, -0.5, -0.4, -0.3, -0.2, -0.1, 0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8, 1.9, 2.0} {
+    \draw[gray!20, very thin] (\x, -5) -- (\x, 6);
+  }
+  \foreach \y in {-5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5, 6} {
+    \draw[gray!40, very thin] (-1.5, \y) -- (2.0, \y);
+  }
+
+  % Axes
+  \draw[->, thick] (-1.5, 0) -- (2.15, 0) node[right] {$R$ (cm)};
+  \draw[->, thick] (0, -5) -- (0, 6.4) node[above] {$A$ (m/s)};
+
+  % R-axis ticks every 0.1; labels at -.5, .5, and integers
+  \foreach \x in {-1.5, -1.4, -1.3, -1.2, -1.1, -1.0, -0.9, -0.8, -0.7, -0.6, -0.5, -0.4, -0.3, -0.2, -0.1, 0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8, 1.9, 2.0} {
+    \draw (\x, 0.08) -- (\x, -0.08);
+  }
+  \foreach \x/\xlabel in {
+    -1.5/-1.5, -1.0/-1.0, -0.5/-.5, 0.5/.5, 1.0/1.0, 1.5/1.5, 2.0/2.0
+  } {
+    \draw (\x, 0.13) -- (\x, -0.13) node[below, font=\small] {$\xlabel$};
+  }
+
+  % A-axis ticks and labels every 100 (plotted in units of 100: y = A/100)
+  \foreach \y/\ylabel in {
+    -5/-500, -4/-400, -3/-300, -2/-200, -1/-100, 1/100, 2/200, 3/300, 4/400, 5/500, 6/600
+  } {
+    \draw (0.02, \y) -- (-0.02, \y) node[left, font=\small] {$\ylabel$};
+  }
+
+  % Full cubic curve: y = (3.7556R + 89.8519R^2 - 103.1R^3)/100
+  \draw[blue, thick, domain=-1.5:2.0, samples=250]
+    plot (\x, {(3.7556*(\x) + 89.8519*(\x)^2 - 103.1*(\x)^3)/100});
+
+  % First-quadrant portion (R >= 0, A >= 0, from R = 0 to root near R = 0.911467) in thicker red
+  \draw[red, ultra thick, domain=0:0.911467, samples=120]
+    plot (\x, {(3.7556*(\x) + 89.8519*(\x)^2 - 103.1*(\x)^3)/100});
+\end{tikzpicture}
+\end{center}
+
+The last graph is zoomed way out to show the function for $-5 \le R \le 5$.  The values of $A$ correspond to $a(-5) \approx 15115$ and $a(5) \approx -10622$ so we scaled the $A$-axis from -12000 to 16000. At this scale, we can hardly see that the small (red) piece of the graph corresponding to the realistic domain is above the $R$-axis.
+
+\begin{center}
+\begin{tikzpicture}[x=0.85cm, y=0.5cm]
+  % Clip to plot area so cubic tails stay cleanly bounded
+  \clip (-5.6, -6.9) rectangle (6.2, 8.9);
+
+  % Gridlines: R from -5 to 5 (step 1), A from -12000 to 16000 (step 2000 -> y in [-6, 8] by 1)
+  \foreach \x in {-5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5} {
+    \draw[gray!20, very thin] (\x, -6) -- (\x, 8);
+  }
+  \foreach \y in {-6, -5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5, 6, 7, 8} {
+    \draw[gray!35, very thin] (-5, \y) -- (5, \y);
+  }
+
+  % Axes
+  \draw[->, thick] (-5, 0) -- (5.6, 0) node[right, font=\small] {$R$ (cm)};
+  \draw[->, thick] (0, -6) -- (0, 8.6) node[above, font=\small] {$A$ (m/s)};
+
+  % R-axis ticks and labels every 1
+  \foreach \x in {-5, -4, -3, -2, -1, 1, 2, 3, 4, 5} {
+    \draw (\x, 0.18) -- (\x, -0.18) node[below, font=\footnotesize] {$\x$};
+  }
+
+  % A-axis ticks and labels every 2000 (y = A/2000 in steps of 1)
+  \foreach \y/\ylabel in {
+    -6/-12000, -5/-10000, -4/-8000, -3/-6000, -2/-4000, -1/-2000,
+    1/2000, 2/4000, 3/6000, 4/8000, 5/10000, 6/12000, 7/14000, 8/16000
+  } {
+    \draw (0.12, \y) -- (-0.12, \y) node[left, font=\footnotesize] {$\ylabel$};
+  }
+
+  % Full cubic curve on [-5, 5] (scaled so 1 unit in y = 2000 m/s)
+  \draw[blue, thick, domain=-5:5, samples=250]
+    plot (\x, {(3.7556*(\x) + 89.8519*(\x)^2 - 103.1*(\x)^3)/2000});
+
+  % First-quadrant portion (R >= 0, A >= 0, from R = 0 to root near R = 0.911467) in thicker red
+  \draw[red, ultra thick, domain=0:0.911467, samples=100]
+    plot (\x, {(3.7556*(\x) + 89.8519*(\x)^2 - 103.1*(\x)^3)/2000});
+\end{tikzpicture}
+\end{center}
+
+\input{GoDoWS}
+
+\noindent \textbf{Do you know \ldots}
+
+\begin{itemize}
+\item How to pronounce $f(T)$?
+\item How to write information in a story using function notation and, vice versa, how to interpret information in function notation in terms of the story?
+\item How to represent that a point is on the graph of a function using function notation and, vice versa, how to use information given in function notation to find points on the graph of the function?
+\item What the distinction is between evaluating a function and solving a function equation?
+\item What the realistic domain of a function is and what the domain of a function is?
+\item How to use graphing technology to zoom in and out on a graph?
+\end{itemize}
+ \input{NotSure} 
+
+\subsection*{Exercises}
+
+\begin{enumerate} 
+
+\item % workbook
+Samir is studying how student use of a lounge depends on the number of events hosted each month. Hosting a few events brings students to the lounge, but too many events is overwhelming and students go elsewhere. He calculates $S$, the average number of students per day using the lounge when there are $E$ organized events that week.  He names the function as $s$ so that $S=s(E)$ is a function of $E$. Based on a few weeks of data, he models the usage with the equation
+  $$s(E) = .073E^3 - 2.12E^2 + 13.91E + 16.1$$
+
+\begin{enumerate}
+    \item Evaluate $s(0)$ and explain what it means in the story.
+    \item According to this model, at 7 events per week, lounge usage averages about 34.629 students per day.  Express this statement in function notation. 
+    \item Evaluate $s(14)$ and explain why that does not make sense in the story.
+    \item Graph the function over a realistic domain.  Use graphing technology or make a table including the values $E=0,1,2,3, \ldots, 13, 14$.
+    \item What does $s(E) = 20$ mean in the story?
+    \item Use your graph to estimate when $s(E) = 20$.  Hint: there are 2 solutions.
+    \item Based on your graph, what is the maximum use of the lounge and what number of organized events per week lead to maximum use?  Round your answers to the nearest integer (whole number).
+    \item If you're using graphing technology, zoom out to show the function over the interval $-5 < E < 25$. What is a good scale for the $S$-axis to see the points where $E=-5$ and $E=25$ on your graph?  Use nice round numbers.
+\end{enumerate}
+
+\item % workbook
+Taylor tests a commuter electric kick-scooter between classes and campus stops at different steady speeds. Cruising a bit swifter saves travel time, but going at higher speeds takes extra power, cutting into how far a single charge will go.  If she writes
+$$D = \text{ single-charge riding distance (in km) } \sim \text{ dep}$$
+$$S = \text{speed of kick-scooter (in km/hr) } \sim \text{ indep}$$
+and $D=d(S)$, then a reasonable model is 
+$$d(S) = -.00145S^4 + .0319S^3 + 12.8$$
+over the realistic domain of $8 \le S \le 22$.
+\begin{enumerate}
+  \item Evaluate $d(15)$ and explain what it means in the story.
+  \item Use function notation to describe that if Taylor rides at 12 km/hr, then her single-charge riding distance will be about 37.9 kilometers.
+  \item What speed would Taylor need to go to insure a single-charge riding distance of 45 kilometers and rephrase this question using function notation.  Use successive approximation.
+  \item Draw a graph over the realistic domain and confirm your answer to the previous part.  Then zoom out to see the big picture.
+\end{enumerate}
+
+\item Chae-Won just moved into a new apartment and the landlord said she could paint an accent wall, but only if she hired a professional painter to do it.  The painter's price includes a set up of \$110 (to cover transportation and standard supplies like drop cloths, brushes, and a small ladder) plus \$2.50 per square foot based on the area of the accent wall. Aha!  Chae-Won realizes that the painter is using a linear function. She names the variables
+$$W = \text{ area of accent wall (in squarefeet) } \sim \text{dep} $$
+$$P = \text{ painter's price (in \$) } \sim \text{indep}$$
+and writes $P=p(W)$
+
+\begin{enumerate}
+    \item What would the price be if Chae-Won wants to paint a large living room accent wall of that's 8 feet tall and 26 feet long?  Hint: that's 208 square feet.  Write your answer using function notation.
+    \item Write a formula for $p(W)$.  
+    \item Evaluate $p(120)$ and explain what it means in the story. Assume the hallway in Chae-Won's apartment is 120 square feet.
+    \item Solve the equation $p(W) = 300$ and explain what it means in the story.  Note: you should be able to solve exactly because the equation is linear. (Section 3.1)
+    \item Make a list of some points on the graph of $P=p(W)$ that we've found in this exercise and draw the graph.
+\end{enumerate}
+
+\item Layton works at the botanical garden. As soon as it warmed up this spring, he scooped out a bucketful (40 pounds) on Cladophora  (blanket weed) from a pond.  He read online that during the first couple of weeks in spring Cladophora grows in mass by about $15\%$ per day, which means the mass grows exponentially. He names the variables
+$$M = \text{ mass of Cladophora (in pounds) } \sim \text{ dep}$$
+$$D = \text{ time (in days) since Layton scooped out the Cladophora} \sim \text{ indep}$$
+and writes $M = m(D)$.
+ 
+\begin{enumerate}
+  \item How many pounds of Cladophora would there be if Layton had waited 3 days before cleaning the pond? Express your answer using function notation.
+  \item Write a formula for $m(D)$.
+  \item Evaluate $m(1)$ and explain what it means in the story.
+  \item Evaluate $m(7)$ and explain what it means in the story.
+  \item Solve the equation $m(D) = 250$ using the log-divides formula (Section 3.4) and explain what it means in the story.  
+  \item At 250 pounds the pond would reach a capacity where the growth stops being exponential.  What does that say about the realistic domain of the function $m$? Your answer should be an inequality using $D$.
+\end{enumerate}
+
+\item Remember Pytu? The equation $$a(R) = 3.7556R + 89.8519R^2 - 103.1R^3$$ shows how the air velocity $A=a(R)$, measured in meters per second, is a function of the radius of their windpipe, $R$ cm.
+\begin{enumerate}
+    \item Use successive approximation starting with $R=.7$ and $R=.8$ to solve $a(R) = 9$.  Confirm $R \approx .77$, and include some in-between points. 
+    \item Use successive approximation, starting with $R=.5$ and $R= .6$, to find the maximum value of $a(R)$ in the realistic domain.  Hint: it's about .60. Check points on either side to be sure.
+\end{enumerate}
+
+\item In a chemistry kinetics experiment studying the decomposition of hydrogen peroxide under fixed conditions, the initial reaction rate depends on the concentration of iodide ion. Let $I$ be the iodide ion concentration measured in $\text{mol/L}$ and let $R = r(I)$ be the initial reaction rate measured in in $\text{mol/(L}\cdot\text{min)}$. Then we can model reaction rates by the equation
+$$r(I) = 0.85I^{1.6}$$
+with realistic domain $0.1 \le I \le 2.5$. 
+\begin{enumerate}
+  \item Evaluate $r(0.5)$ and $r(2.0)$, and explain what each means in the story.
+  \item Explain why inputs like $I = -0.5$ do not make sense in the story.
+  \item Explain what $r(I) = 1.5$ means in the story, and use a graph or successive approximation to estimate the solution.
+  \item Graph $R = r(I)$ over the realistic domain. Then zoom out to view the function over $0 \le I \le 4$ and choose an appropriate vertical scale.
+\end{enumerate}
+
+\end{enumerate}
+
+\bigskip
+
+\noindent \textbf{When you're done \ldots}
+
+\begin{itemize}
+\item Don't forget to check your answers with those in the back of the textbook. 
+\item Not sure if your answers are close enough? Compare with a classmate or ask the instructor.  
+\item Getting the wrong answers or stuck on a problem?  Re-read the section and try the problem again.   If you're still stuck, work with a classmate or go to your instructor's office hours.
+\item It's normal to find some parts of some problems difficult, but if all the problems are giving you grief, be sure to talk with your instructor or advisor about it.  They might be able to suggest strategies or support services that can help you succeed.
+\item Make a list of key ideas or processes to remember from the section.  The ``Do you know?'' questions can be a good starting point.
+\end{itemize}
+
+
+

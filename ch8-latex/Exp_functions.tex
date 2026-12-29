@@ -1,0 +1,424 @@
+
+\section{Exponential functions with base $e$} 
+
+\subsection*{Seltzer loses its fizz}
+Tallulah opens a fresh can of seltzer to drink while she works at her desk. Seltzer (or sparkling water) is carbonated water, water infused with pressurized carbon dioxide (carbonated) which causes bubbles, .  Seltzer starts out fizzy where Tallulah can feel the bubbles on her tongue as she drinks.  But the moment she opens the can, the dissolved carbon dioxide begins to escape from the seltzer into the air.  If she takes too long to drink the seltzer, the drink turns flat-- no bubbly taste at all, which Talluhah finds undrinkable.
+
+\subsection*{An exponential equation with $e$}
+Because the rate at which carbon dioxide escapes depends on how much is left in the drink, Tallulah models this decrease in fizziness with the equation:
+$$c(t) = 100e^{-.025T}$$
+where $C=c(T)$ is the remaining carbonation (as a percentage of the carbonation of a fresh can).
+after $T$ minutes.
+
+You might notice the letter $e$ in the equation. In calculus and many of the sciences, exponential equations are mainly written with base $e$. Don't let it throw you off: $e \approx 2.71828$ is a just special constant much like $\pi \approx 3.14159$. 
+
+Most scientific calculators can evaluate powers of $e$ using a sequence of keys. The first key is 
+$$\fbox{\texttt{INV}} \text{ or } \fbox{\texttt{2nd}}$$  The second key is 
+$$\fbox{\texttt{LN}} \text{ or } \fbox{\texttt{ln}}$$
+
+For example, Tallulah can find the percentage of carbonation that remains after 5 minutes by evaluating
+$$c(5) = 100e^{-.025(5)}
+= 100 * \fbox{\texttt{INV}} \fbox{\texttt{LN}} (-.025*5) = 88.2496902585\ldots \approx 88 \%$$
+After 5 minutes, about 88\% of the carbonation remains.
+
+Tallulah makes a table showing the remaining carbonation at different times.
+\begin{center}
+  \begin{tabular}{c|c|c|c|c|c|c|c|c}
+    $T$ & 0 & 5 & 10 & 20 & 30 & 45 & 60 &90\\
+    \hline
+    $C=c(T)$ & 100 & 88 & 78 & 61 & 47 & 32 & 22 & 11 \\
+  \end{tabular}
+\end{center}
+
+Next, she draws the graph.
+
+\begin{center}
+  \begin{tikzpicture}[x=0.12cm, y=0.055cm]
+    % Grid lines (every 5 on T up to 90, every 10 on C from 10 to 100)
+    \foreach \t in {5,10,15,20,25,30,35,40,45,50,55,60,65,70,75,80,85,90} {
+      \draw[gray!20] (\t,0) -- (\t,105);
+    }
+    \foreach \c in {10,20,30,40,50,60,70,80,90,100} {
+      \draw[gray!20] (0,\c) -- (92,\c);
+    }
+
+    % Axes (no units on labels)
+    \draw[->, thick] (0,0) -- (94,0) node[right] {$T$};
+    \draw[->, thick] (0,0) -- (0,108) node[above] {$C$};
+
+    % Horizontal ticks every 5 up to 90 (no label for 0)
+    \foreach \t in {5,10,15,20,25,30,35,40,45,50,55,60,65,70,75,80,85,90} {
+      \draw (\t,0) -- (\t,-2.5);
+    }
+    \foreach \t in {10,20,30,40,50,60,70,80,90} {
+      \node[below, font=\scriptsize] at (\t,-2.5) {\t};
+    }
+
+    % Vertical ticks every 10% (no 0%)
+    \foreach \c in {10,20,30,40,50,60,70,80,90,100} {
+      \draw (0,\c) -- (-1.8,\c) node[left, font=\scriptsize] {\c\%};
+    }
+
+    % Exponential decay curve in blue
+    \draw[blue, very thick, smooth, samples=80, domain=0:90]
+      plot (\x, {100*exp(-0.025*\x)});
+
+    % Table points (only) marked with red dots and coordinate labels
+    \fill[red] (0,100) circle (2.2pt) node[above right, font=\scriptsize] {$(0,100)$};
+    \fill[red] (5,88)  circle (2.2pt) node[above right, font=\scriptsize] {$(5,88)$};
+    \fill[red] (10,78) circle (2.2pt) node[above right, font=\scriptsize] {$(10,78)$};
+    \fill[red] (20,61) circle (2.2pt) node[above right, font=\scriptsize] {$(20,61)$};
+    \fill[red] (30,47) circle (2.2pt) node[above right, font=\scriptsize] {$(30,47)$};
+    \fill[red] (45,32) circle (2.2pt) node[above right, font=\scriptsize] {$(45,32)$};
+    \fill[red] (60,22) circle (2.2pt) node[above right, font=\scriptsize] {$(60,22)$};
+    \fill[red] (90,11) circle (2.2pt) node[above right, font=\scriptsize] {$(90,11)$};
+  \end{tikzpicture}
+\end{center}
+
+\subsection*{Solving exponential equations involving $e$}
+Tallulah wonders when her seltzer will hit $50\%$ of its original fizz. That is, she wants to solve the equation $$c(T) = 50$$
+
+Let's start with successive approximation. We know that the points $(20,61)$ and $(30,47)$ are on the graph.  That means $c(20)=61$ and $c(30)=47$, so the answer must be between 20 and 30 minutes.  We make a table to summarize our guesses.
+\begin{center}
+    \begin{tabular}{c|c|c|c|c|c}
+        $T$ & 20 & 30 & 25 & 27 & 28\\ \hline
+        $C$ & 61 & 47 & 54 & 51 & 50\\ \hline
+        vs. 50  & high & low & high & high & good 
+    \end{tabular}
+\end{center}
+Tallulah observes that the carbonation $c(T) \approx 50$ after around $T \approx 28$ minutes. That means half the original carbonation will be gone by then.  We can also check on the graph that $c(T) \approx 50$ at some time between 25 and 30 minutes.
+
+We can solve this equation exactly. First, we have
+$$c(T)= 50$$
+Using the equation, we get 
+$$100e^{-.025T}=50$$
+Dividing each side by 100 we get 
+$$e^{-.025T}=\frac{50}{100}=.5$$
+
+One way Tallulah knows how to solve this equation is to use the log-divides formula (from Section 3.4) but it's a huge mess:
+$$-.025T = \frac{\log(.5)}{\log(e)} = \fbox{LOG}(.5) \div \fbox{LOG}(\fbox{INV}\fbox{LN}(1))=-.6931471806\ldots$$ 
+
+``Since base $e$ is used throughout calculus and the sciences,'' Tallulah thinks ``there must be a simpler way to solve exponential equations involving $e$.'' Indeed, there is a special formula for solving exponential equations involving $e$:
+
+ \bigskip
+ \framebox{
+ \begin{minipage}[c]{.85\textwidth}  
+~ \bigskip \\  \textsc{Natural Log Formula:} \quad
+The equation $e^Y = v$  has solution $Y = \ln(v)$
+\bigskip
+\end{minipage}
+}
+\bigskip
+
+Instead of that mess from before, Tallulah solves $$e^{-.025T}=.5$$ using the Natural Log Formula. That is,
+$$-.025T = \ln(.5) = \fbox{LN}(.5) = -0.6931471806\ldots$$
+as before (but with way fewer keystrokes!)
+
+Finally, she divides by -.025 to get
+$$T = \frac{-.6931471806\ldots}{-.025} = -.6931471806\ldots \div -.025 = 27.7258872224 \approx 28$$
+
+Notice that we can do this last part from  $e^{-.025T}=.5$
+without reentering numbers in our calculator by calculating
+$$T = \frac{
+\ln(5)}{-.025} = \fbox{LN}(.5) \div -.025 = 27.7258872224 \approx 28$$
+
+\subsection*{The constant $e$ and the natural logarithm}
+
+In case you're curious, the base $e$ is used in calculus because the graph of the function $f(x)=e^x$ has a special property compared to all other exponential functions: on the graph of $y=e^x$ near the point $(0,1)$, the slope (or rate of change) of $f$ is equal to 1.
+
+To understand what this statement means, we can compare the graphs of $y = 1.06^x$, $y = 2^x$, $y = e^x$, and $y = 3^x$ on the same axes.  We label each graph with the slope (or rate of change) near the point $P=(0,1)$.
+
+\begin{center}
+  \begin{tikzpicture}[x=1.85cm, y=1.85cm]
+    % Grid lines (x every 0.2 from -1 to 1; y every 0.25 from 0.25 to 3)
+    \foreach \x in {-1,-0.8,-0.6,-0.4,-0.2,0.2,0.4,0.6,0.8,1} {
+      \draw[gray!20] (\x,0) -- (\x,3.1);
+    }
+    \foreach \y in {0.25,0.5,0.75,1,1.25,1.5,1.75,2,2.25,2.5,2.75,3} {
+      \draw[gray!20] (-1.05,\y) -- (1.05,\y);
+    }
+
+    % Axes
+    \draw[->, thick] (-1.08,0) -- (1.15,0) node[right, font=\small] {$x$};
+    \draw[->, thick] (0,0) -- (0,3.25) node[above, font=\small] {$y$};
+
+    % X-axis ticks every 0.2 from -1 to 1, labeled only at -1 and 1
+    \foreach \x in {-1,-0.8,-0.6,-0.4,-0.2,0.2,0.4,0.6,0.8,1} {
+      \draw (\x,0) -- (\x,-0.07);
+    }
+    \node[below, font=\footnotesize] at (-1,-0.07) {$-1$};
+    \node[below, font=\footnotesize] at (1,-0.07) {$1$};
+
+    % Y-axis ticks every 0.25 up to 3, labeled only at 1, 2, 3
+    \foreach \y in {0.25,0.5,0.75,1,1.25,1.5,1.75,2,2.25,2.5,2.75,3} {
+      \draw (0,\y) -- (-0.04,\y);
+    }
+    \foreach \y in {1,2,3} {
+      \node[left, font=\footnotesize] at (-0.04,\y) {\y};
+    }
+
+    % Curves y = b^x on [-1, 1]
+    \draw[black, thick, smooth, samples=50, domain=-1:1]
+      plot (\x, {1.06^\x});
+    \draw[teal, thick, smooth, samples=50, domain=-1:1]
+      plot (\x, {2^\x});
+    \draw[blue, very thick, smooth, samples=60, domain=-1:1]
+      plot (\x, {exp(\x)});
+    \draw[purple, thick, smooth, samples=50, domain=-1:1]
+      plot (\x, {3^\x});
+
+    % Point P at (0,1) labeled in red
+    \fill[red] (0,1) circle (2.5pt);
+    \node[above left, font=\footnotesize, red] at (0,1) {$P$};
+
+    % Curve labels (no leading 0s on decimals)
+    \node[right, font=\footnotesize, purple] at (1.03, 3.00) {$y=3^x$ (slope at $P \approx 1.10$)};
+    \node[right, font=\footnotesize, blue]   at (1.03, 2.72) {$y=e^x$ (slope at $P = 1$)};
+    \node[right, font=\footnotesize, teal]   at (1.03, 2.00) {$y=2^x$ (slope at $P \approx .69$)};
+    \node[right, font=\footnotesize, black]  at (1.03, 1.06) {$y=1.06^x$ (slope at $P \approx .06$)};
+  \end{tikzpicture}
+\end{center}
+
+Next, to understand the natural logarithm, $\ln$, it is helpful to see examples:
+$$\ln(e) = 1, \text{ } \ln(e^2) = 2, \text{ and }\ln(e^3) = 3$$
+So, $\ln$ is exponent on $e$.  We say that the natural logarithm $\ln$ is the logarithm base $e$.
+
+These calculations might remind you of the common logarithm $\log$ where
+$$\log(10)=1, \text{ }\log(10^2) = 2, \text{ and }
+\log(10^3)=3$$
+So, $\log$ is exponent on $10$.  We say that the (common) logarithm $\log$ is the logarithm base $10$. 
+
+But, wait!  There's more.  There are other base logarithms.  For example, computer science uses $\lg$ which is the logarithm base 2, meaning it is the exponent on 2.  For example,
+$$\lg(2)=1, \text{ }\lg(2^2) = 2, \text{ and }
+\lg(2^3)=3$$  But, for our purposes, $\log$ and $\ln$ are plenty!
+
+\subsection*{Growth factors and base $e$}
+
+Back to Tallulah and her seltzer.  What is the growth factor (technically, the decay factor) for the carbonation of Tallulah's seltzer?  The equation can be rewritten:
+$$c(T) = 100e^{-.025T} = 100 (e^{-.025})^T = 100 (0.975309912\ldots)^T \approx 100(.9753)^T$$ 
+
+
+That is, the growth (decay) factor is $$g = e^{-.025} \approx .9753$$ We can solve to get the growth rate $r = 1-g = 1-.9753 = .0247$ that corresponds to a decrease of $.0247*100\% = 2.47\%$ per minute.  
+
+Any exponential equation can be written both ways -- with the growth factor as the base (as we did earlier in the textbook) or with $e$ as the base (as we see in this section).  For Tallulah's seltzer the two forms of the equation are
+$$c(T) = 100e^{-.025T} \quad \longleftrightarrow \quad  c(T) = 100(.9753)^T$$
+This correspondence works in general.
+
+ \bigskip
+ \framebox{
+ \begin{minipage}[c]{.85\textwidth}  
+~ \bigskip \\  \textsc{Exponential Base Change Formula:} \quad
+$$f(x) = a \cdot e^{kx} \quad \longleftrightarrow \quad f(x) = a \cdot g^x$$
+where $g = e^k$ or, equivalently, $k = \ln(g)$. 
+\bigskip
+\end{minipage}
+}
+\bigskip
+
+We can use this correspondence to write any exponential equation using $e$.  For example, wildlife biologists were tracking the population of white-tailed deer (in Section 8.2 exercises).  In one area, they found the equation was $$d(Y) = 80(1.11)^Y$$
+where $D=d(Y)$ was the deer population after $Y$ years.  
+
+To write this equation using $e$, we use the Exponential Base Change Formula to get $$k = \ln (1.11) =  \fbox{LN} (1.11) = .1043600153\ldots \approx .1043$$
+Thus, we can write $$d(Y) = 80 e^{.1043Y}$$
+
+ \input{GoDoWS}
+
+\noindent \textbf{Do you know \ldots}
+
+\begin{itemize}
+\item What the decimal approximation of the number $e$ to one decimal place is?
+\item How to evaluate an exponential function that involves $e$?
+\item How to use successive approximation to solve an exponential equation involving $e$?
+\item How to use the Natural Log Formula (and $\ln$) to solve an exponential equation involving $e$?
+\item How to write an exponential equation using a growth factor $g$ (like 1.06) as an exponential equation involving $e$, and vice versa, using the Exponential Base Change Formula?
+\item How to tell whether an exponential function is increasing or decreasing, from equations using either the growth factor $g$ or the number $e$ as the base?
+ \input{NotSure} 
+\end{itemize}
+
+\subsection*{Exercises}
+
+\begin{enumerate}
+% --- WB 1: Exponential decay with e (Kiln moisture) ---
+\item In ceramics class, Mandawuy is making a small mug out of clay.  After he creates the shape, he sets the mug aside to air dry before it goes into the kiln, a very hot oven.  (If the clay in the mug were wet when it went into the kiln, the heat would turn any water in the clay to steam and the mug would explode, or at least crack badly.) The remaining water $W=w(H)$ (in grams) in the clay in Mandawuy's mug after $H$ hours of air drying is modeled by the function $$w(H) = 73e^{-0.168H}$$ and the graph  is drawn below.
+
+\begin{center}
+  \begin{tikzpicture}[x=0.52cm, y=0.52cm]
+    % Fake coords: xp = H/2 (0 to 12 -> H = 0 to 24), yp = W/10 (0 to 8 -> W = 0 to 80)
+    \foreach \xp in {1,2,3,4,5,6,7,8,9,10,11,12} {
+      \draw[gray!20] (\xp,0) -- (\xp,8.2);
+    }
+    \foreach \yp in {1,2,3,4,5,6,7,8} {
+      \draw[gray!20] (0,\yp) -- (12.4,\yp);
+    }
+
+    % Axes
+    \draw[->, thick] (0,0) -- (12.8,0) node[right, font=\small] {$H$};
+    \draw[->, thick] (0,0) -- (0,8.6) node[above, font=\small] {$W$};
+
+    % Horizontal ticks and labels: 2, 4, ..., 24 (no 0 or 1)
+    \foreach \xp/\hval in {
+      1/2, 2/4, 3/6, 4/8, 5/10, 6/12,
+      7/14, 8/16, 9/18, 10/20, 11/22, 12/24
+    } {
+      \draw (\xp,0) -- (\xp,-0.16) node[below, font=\scriptsize] {\hval};
+    }
+
+    % Vertical ticks and labels: 10 to 80 by 10s (no 0 or 1)
+    \foreach \yp/\wval in {
+      1/10, 2/20, 3/30, 4/40, 5/50, 6/60, 7/70, 8/80
+    } {
+      \draw (0,\yp) -- (-0.16,\yp) node[left, font=\scriptsize] {\wval};
+    }
+
+    % W(2*xp) = 73*exp(-0.336*xp); in yp units: 7.3*exp(-0.336*xp)
+    \draw[blue, very thick, smooth, samples=80, domain=0:12]
+      plot (\x, {7.3*exp(-0.336*\x)});
+  \end{tikzpicture}
+\end{center}
+
+
+\begin{enumerate}
+  \item Evaluate $W(0)$ and $W(6)$, including units, and explain what they mean in the story.
+  \item The mug can safely go into the kiln when there's less than 2 grams of water left in the clay.  Use successive approximations to estimate when that happens to the nearest tenth of an hour.  
+  \item Now set up and solve an equation, using the Natural Log Formula, to determine when there's less than 2 grams of water left in the clay.
+\end{enumerate}
+
+% --- WB 2: Exponential growth with e (Micro-grid sensors) ---
+\item Utility providers typically bring new smart grid sensor online gradually, beginning with a small number and letting it expand exponentially. The number of sensors $S = s(M)$ after $M$ months is given by the equation
+$$s(M) = 250e^{0.16M}$$ Here is the graph.
+\begin{center}
+  \begin{tikzpicture}[x=0.75cm, y=0.65cm]
+    % Grid lines: M = 1..12 (step 1), S = 200..2000 (step 200 -> y = 1..10)
+    \foreach \x in {1,2,...,12} {
+      \draw[gray!20] (\x,0) -- (\x,10.3);
+    }
+    \foreach \y in {1,2,...,10} {
+      \draw[gray!20] (0,\y) -- (12.5,\y);
+    }
+
+    % Axes
+    \draw[->, thick] (0,0) -- (12.8,0) node[right, font=\small] {$M$};
+    \draw[->, thick] (0,0) -- (0,10.6) node[above, font=\small] {$S$};
+
+    % Horizontal ticks and labels (1 to 12 by 1)
+    \foreach \x in {1,2,...,12} {
+      \draw (\x,0) -- (\x,-0.15) node[below, font=\footnotesize] {\x};
+    }
+
+    % Vertical ticks and labels (200 to 2000 by 200; y = S/200)
+    \foreach \y/\sval in {1/200, 2/400, 3/600, 4/800, 5/1000, 6/1200, 7/1400, 8/1600, 9/1800, 10/2000} {
+      \draw (0,\y) -- (-0.15,\y) node[left, font=\footnotesize] {\sval};
+    }
+
+    % Curve: S = s(M) = 250*exp(0.16*M); y = S/200 -> 1.25*exp(0.16*x)
+    \draw[blue, very thick, smooth, samples=100, domain=0:12]
+      plot (\x, {1.25*exp(0.16*\x)});
+  \end{tikzpicture}
+\end{center}
+
+\begin{enumerate}
+  \item Evaluate $s(0)$, $s(6)$, and $s(12)$ and explain what they mean in the story. Don't forget the units.
+  \item The implementation is half done when there have been 850 sensors online.  Use successive approximations to estimate when the network reaches $850$ sensors to the nearest tenth of a month.
+  \item Solve $250e^{0.16m} = 850$ for $m$ using the Natural Log Formula.
+\end{enumerate}
+
+% --- WB 3: going e to g
+\item
+\begin{enumerate}
+  \item The area $A = a(T)$ (in square inches (in$^2$)) of an ice-fishing hole $T$ hours after it was cut is described by the function $a(T) = 50e^{0.06T}$.  Is the area increasing or decreasing?  Use the Exponential Base Change Formula to rewrite the equation using the growth factor $g$ as the base.  Then check both equations as $T=0$ and $T=4$ to confirm that you get (approximately) the same answer.
+
+  \item The number of skin cells $C = c(H)$ (in thousands of cells) left in a dish without nutrients after $H$ hours is described by the function
+  $c(H) = 900e^{-0.025H}$. Is the number of skin cells increasing or decreasing? Use the Exponential Base Change Formula to rewrite the equation using the growth factor $g$ as the base.  Then check both equations as $H=0$ and $H=6$ to confirm that you get (approximately) the same answer.
+\end{enumerate}
+
+% --- WB 4: going g to e
+\item 
+\begin{enumerate}
+    \item The volume $V = v(M)$ (in milliliters (mL)) of seasoned broth (stock) in a chef's pot after $M$ minutes of boiling is described by the function $v(M) = 800(0.9967)^M$. Is the volumne increasing or decreasing? Use the Exponential Base Change Formula to rewrite the equation using $e$ as the base.  Then check both equations as $M=0$ and $M=30$ to confirm that you get (approximately) the same answer.
+    \item The height $H=h(D)$ (in millimeters (mm)) of grass on a golf putting green $D$ days after it was cut is described by the function $h(D) = 3.5(1.12)^D$. Is the height increasing or decreasing? Use the Exponential Base Change Formula to rewrite the equation using $e$ as the base.  Then check both equations as $D=0$ and $D=5$ to confirm that you get (approximately) the same answer.
+\end{enumerate}
+
+\item Tallulah considers seltzer \textbf{flat} (not bubbly enough to drink) when carbonation drops below 25\%.  Recall that carbonation $C=c(T)$ after $T$ minutes is given by the equation $$c(T) = 100e^-.025T$$
+\begin{enumerate}
+    \item Use successive approximations to estimate when Tallulah's seltzer will be flat to the nearest minute.  Hint: look at the graph to get a good first guess.
+    \item Solve the equation exactly using $\ln$.
+    \item Previously, we found that the half-life of carbonation was approximately 28 minutes. That is, carbonation reduced by half (from 100\% to 50\%) in about 28 minutes.  Note that the seltzer is flat when carbonation reduces by half again (from 50\% to 25\%).  Explain why that takes another 28 minutes and use this fact to check your earlier answers. 
+\end{enumerate}
+
+\item The balance $B = b(Y)$ (in dollars) of a small savings account $Y$ years after a $\$450$ deposit is described by the function $b(Y) = 450(1.055)^Y$. Is the balance increasing or decreasing? Use the Exponential Base Change Formula to rewrite the equation using $e$ as the base. Then check both equations at $Y = 0$ and $Y = 10$ to confirm that you get (approximately) the same answer.
+
+\item The usable charge $Q = q(H)$ (in watt-hours, $\text{Wh}$) of a remote weather station's backup battery $H$ hours after solar charging stops is described by the function $q(H) = 120e^{-0.045H}$. Is the charge increasing or decreasing? Use the Exponential Base Change Formula to rewrite the equation using the growth factor $g$ as the base. Then check both equations at $H = 0$ and $H = 8$ to confirm that you get (approximately) the same answer.
+
+\item The volume $V = v(H)$ (in milliliters, $\text{mL}$) of a fed sourdough starter $H$ hours after mixing is described by the function $v(H) = 150(1.18)^H$. Is the volume increasing or decreasing? Use the Exponential Base Change Formula to rewrite the equation using $e$ as the base. Then check both equations at $H = 0$ and $H = 3$ to confirm that you get (approximately) the same answer.
+
+\item The attendance $B=b(T)$ (people) at a ballpark $T$ minutes after 6:00 PM is described by the function $$b(T) = \frac{24000}{1 + 11e^{-0.14T}}$$
+The graph is drawn below.
+\begin{center}
+  \begin{tikzpicture}[x=1.25cm, y=0.72cm]
+    % Scaled coords: x_p = T/10 (0 to 6 -> T = 0 to 60), y_p = B/5000 (0 to 6 -> B = 0 to 30000)
+    % Minor grid lines at every tick mark: every 5 min (0.5 in x_p) and every 2500 (0.5 in y_p)
+    \foreach \xp in {0.5,1.5,2.5,3.5,4.5,5.5} {
+      \draw[gray!12] (\xp,0) -- (\xp,6.0);
+    }
+    \foreach \yp in {0.5,1.5,2.5,3.5,4.5,5.5} {
+      \draw[gray!12] (0,\yp) -- (6.0,\yp);
+    }
+
+    % Major grid lines every 10 min (1.0 in x_p) and every 5000 (1.0 in y_p)
+    \foreach \xp in {1,2,3,4,5,6} {
+      \draw[gray!30] (\xp,0) -- (\xp,6.0);
+    }
+    \foreach \yp in {1,2,3,4,5,6} {
+      \draw[gray!30] (0,\yp) -- (6.0,\yp);
+    }
+
+    \draw[->, thick] (0,0) -- (6.3,0) node[right, font=\small] {$T$};
+    \draw[->, thick] (0,0) -- (0,6.3) node[above, font=\small] {$B$};
+
+    % T-axis ticks every 5 minutes (0.5 in x_p)
+    \foreach \xp in {0.5, 1.5, 2.5, 3.5, 4.5, 5.5} {
+      \draw (\xp,0) -- (\xp,-0.08);
+    }
+    % T-axis labels every 10 minutes
+    \foreach \xp/\Tval in {1/10, 2/20, 3/30, 4/40, 5/50, 6/60} {
+      \draw (\xp,0) -- (\xp,-0.14) node[below, font=\footnotesize] {\Tval};
+    }
+
+    % B-axis ticks every 2500 (0.5 in y_p)
+    \foreach \yp in {0.5, 1.5, 2.5, 3.5, 4.5, 5.5} {
+      \draw (0,\yp) -- (-0.08,\yp);
+    }
+    % B-axis labels every 5000
+    \foreach \yp/\Bval in {1/5000, 2/10000, 3/15000, 4/20000, 5/25000, 6/30000} {
+      \draw (0,\yp) -- (-0.12,\yp) node[left, font=\footnotesize] {\Bval};
+    }
+
+    % b(10*x_p)/5000 = 4.8 / (1 + 11*exp(-1.4*x_p))
+    \draw[blue, very thick, smooth, samples=80, domain=0:6]
+      plot (\x, {4.8/(1 + 11*exp(-1.4*\x))});
+  \end{tikzpicture}
+\end{center}
+
+
+\begin{enumerate}
+  \item How many people were at the ballpark at 6:00 PM?  At 6:20 PM?  At 6:40 PM?
+  \item Use the graph to estimate when attendance reached $15000$ people.
+  \item What is the likely capacity of the ballpark?
+\end{enumerate}
+
+\end{enumerate}
+
+\bigskip
+
+\noindent \textbf{When you're done \ldots}
+
+\begin{itemize}
+\item Don't forget to check your answers with those in the back of the textbook. 
+\item Not sure if your answers are close enough? Compare with a classmate or ask the instructor.  
+\item Getting the wrong answers or stuck on a problem?  Re-read the section and try the problem again.   If you're still stuck, work with a classmate or go to your instructor's office hours.
+\item It's normal to find some parts of some problems difficult, but if all the problems are giving you grief, be sure to talk with your instructor or advisor about it.  They might be able to suggest strategies or support services that can help you succeed.
+\item Make a list of key ideas or processes to remember from the section.  The ``Do you know?'' questions can be a good starting point.
+\end{itemize}
+
+
+
