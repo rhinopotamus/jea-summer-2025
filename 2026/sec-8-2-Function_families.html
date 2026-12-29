@@ -1,0 +1,1415 @@
+<!DOCTYPE html>
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette: blues                        *-->
+<!--******************************************-->
+<head xmlns:og="http://ogp.me/ns#" xmlns:book="https://ogp.me/ns/book#">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Graphs of families of functions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="_static/pretext/fonts/material-symbols-outlined.css">
+<link href="_static/pretext/css/theme.css" rel="stylesheet" type="text/css">
+<style>
+@counter-style ptx-marker-1 { system: extends upper-alpha; prefix: ''; suffix: '. '; }
+@counter-style ptx-marker-2 { system: extends lower-alpha; prefix: '('; suffix: ') '; }
+@counter-style ptx-marker-3 { system: extends lower-roman; prefix: ''; suffix: '. '; }
+@counter-style ptx-marker-4 { system: extends decimal; prefix: ''; suffix: '. '; }
+</style>
+<script type="module">import { startMathJax } from './_static/pretext/js/dist/mathjax_startup.js';
+startMathJax({
+hasWebworkReps: false,
+hasSage: false,
+isReact: false,
+htmlPresentation: false,
+lang: "en-US",
+});
+</script><script defer data-pretext-mathjax="true" onerror="this.dataset.loadFailed = 'true';" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script><meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:type" content="book">
+<meta name="twitter:title" content="Just Enough Algebra: 2026 Edition">
+<meta property="og:title" content="Just Enough Algebra: 2026 Edition">
+<meta property="book:title" content="Just Enough Algebra: 2026 Edition">
+<meta name="twitter:description" content="Just Enough Algebra: With common sense and some algebra you can understand the world better than you can with common sense alone.">
+<meta property="og:description" content="Just Enough Algebra: With common sense and some algebra you can understand the world better than you can with common sense alone.">
+<meta name="twitter:card" content="summary">
+<script src="_static/pretext/js/jquery.min.js"></script><script src="_static/pretext/js/dist/pretext-core.js?v=2.60"></script><script src="_static/pretext/js/dist/pretext-read-aloud.js?v=2.60"></script><!--** eBookConfig configures Runestone components to run      **-->
+<!--** locally in the reader's browser                         **-->
+<!--** No external communication:                              **-->
+<!--**     log level is 0, Runestone Services are disabled     **-->
+<script type="text/javascript">
+eBookConfig = {};
+eBookConfig.useRunestoneServices = false;
+eBookConfig.host = 'http://127.0.0.1:8000';
+eBookConfig.course = 'PTX_Course_Title_Here';
+eBookConfig.basecourse = 'PTX_Base_Course';
+eBookConfig.isLoggedIn = false;
+eBookConfig.email = '';
+eBookConfig.logLevel = 0;
+eBookConfig.username = '';
+eBookConfig.enableScratchAC = false;
+eBookConfig.runestone_version = '8.4.8';
+</script>
+<!--*** Runestone Services ***-->
+<script src="_static/prefix-runtime.192da8b8aa8af17e.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.e435badf01969432.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.7bf230f34dbe9689.css">
+<script src="_static/pretext/js/dist/lti_iframe_resizer.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
+</script>
+</head>
+<body id="justenoughalgebra" class="pretext book ignore-math">
+<a class="assistive" href="#ptx-content">Skip to main content</a><header id="ptx-masthead" class="ptx-masthead" role="banner"><div class="ptx-banner">
+<span id="logo-link" class="logo-link"><img src="external/book-open-solid.png" alt="Logo image"></span><div class="title-container">
+<div class="heading ptx-banner-heading"><a href="just-enough-algebra.html"><span class="title">Just Enough Algebra</span> <span class="subtitle">2026 Edition</span></a></div>
+<p class="byline">Suzanne Dorée, Spencer Bagley</p>
+</div>
+</div></header><nav id="ptx-navbar" class="ptx-navbar navbar"><div class="ptx-navbar-contents">
+<button id="ptx-toc-toggle" type="button" aria-controls="ptx-sidebar" class="toc-toggle button" title="Contents"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d2;</span><span class="name">Contents</span></button><div class="ptx-search-box">
+<div class="ptx-search-widget"><button id="ptx-search-button" type="button" class="ptx-search-button button" title="Search Book"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe8b6;</span><span class="name">Search Book</span></button></div>
+<dialog id="ptx-search-dialog" class="ptx-dialog ptx-search-dialog"><div class="ptx-search-dialog-controls">
+<input aria-label="Search term" id="ptx-search-terms" class="ptx-search-terms" type="text" name="terms" placeholder="Search terms"><button aria-label="Close" id="ptx-search-close" class="ptx-search-close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div id="ptx-search-status" class="ptx-search-status" aria-live="polite" aria-atomic="true"></div>
+<h2 class="heading ptx-search-results-heading">Search Results: </h2>
+<div id="ptx-search-empty" class="ptx-search-empty"><span>No results.</span></div>
+<ol id="ptx-search-results" class="ptx-search-results"></ol></dialog>
+</div>
+<span class="nav-other-controls"><button id="ptx-read-aloud-button" class="ptx-read-aloud-button button" title="Read aloud" aria-expanded="false"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf1bc;</span><span class="name">Read aloud</span></button><div id="ptx-read-aloud-player" class="ptx-read-aloud-player" hidden="hidden" role="group" aria-label="Read aloud">
+<button id="ptx-read-aloud-prev" class="button" title="Previous sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe045;</span></button><button id="ptx-read-aloud-toggle" class="ptx-read-aloud-toggle button" title="Play"><span class="ptx-read-aloud-icon-play"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></span><span class="ptx-read-aloud-icon-pause"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe034;</span></span></button><button id="ptx-read-aloud-next" class="button" title="Next sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe044;</span></button><a id="ptx-read-aloud-continue" class="ptx-read-aloud-continue button" hidden="hidden">Continue<span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></a><button id="ptx-read-aloud-settings-button" class="ptx-read-aloud-settings-button button" title="Reading settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe429;</span></button>
+</div>
+<dialog class="ptx-dialog ptx-read-aloud-settings-popup" id="ptx-read-aloud-settings-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Read aloud settings</h2>
+<button class="ptx-read-aloud-settings-close-button button" id="ptx-read-aloud-settings-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label for="ptx-read-aloud-voice"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe91f;</span><span>Voice</span></label><select id="ptx-read-aloud-voice"></select><label class="ptx-readability-slider-label" for="ptx-read-aloud-rate"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe9e4;</span><span>Reading speed</span><output id="ptx-read-aloud-rate-value" for="ptx-read-aloud-rate">1×</output></label><input type="range" id="ptx-read-aloud-rate" min="0.5" max="2" step="0.1" value="1"><label for="ptx-read-aloud-asides"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d7;</span><span>Collapsed content</span></label><select id="ptx-read-aloud-asides"><option value="skip">Announce, do not read</option>
+<option value="read">Read automatically</option></select><label for="ptx-read-aloud-autoscroll"><input type="checkbox" id="ptx-read-aloud-autoscroll" checked><span>Follow along (auto-scroll)</span></label><label for="ptx-read-aloud-autocontinue"><input type="checkbox" id="ptx-read-aloud-autocontinue"><span>Continue to the next page automatically</span></label>
+</div></dialog><button id="ptx-readability-options-button" class="ptx-readability-options-button button" title="Readability settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf6f1;</span><span class="name">Readability settings</span></button><dialog class="ptx-dialog ptx-readability-options-popup" id="ptx-readability-options-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Readability settings</h2>
+<button class="ptx-readability-options-close-button button" id="ptx-readability-options-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-line-height"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe240;</span><span>Line height</span><output id="ptx-readability-line-height-value" for="ptx-readability-line-height">1.35</output></label><input type="range" id="ptx-readability-line-height" min="1.10" max="3" step="0.05" value="1.35">
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-font-size"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe245;</span><span>Content font size</span><output id="ptx-readability-font-size-value" for="ptx-readability-font-size">100%</output></label><input type="range" id="ptx-readability-font-size" min="0.8" max="1.5" step="0.05" value="1">
+</div>
+<fieldset class="ptx-readability-options-group ptx-readability-options-group-theme">
+<legend>Theme</legend>
+<label for="ptx-readability-theme-system"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-system" value="system"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe1ab;</span><span>System</span></label><label for="ptx-readability-theme-light"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-light" value="light"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe518;</span><span>Light</span></label><label for="ptx-readability-theme-dark"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-dark" value="dark"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe51c;</span><span>Dark</span></label>
+</fieldset>
+<fieldset class="ptx-readability-options-group">
+<legend>Assistive technologies</legend>
+<label for="ptx-readability-accessible-permalinks"><input type="checkbox" id="ptx-readability-accessible-permalinks"><span>🔗</span><span>Expose permalinks</span></label>
+</fieldset>
+<div class="ptx-readability-options-group"><button type="button" class="ptx-readability-reset-button button" id="ptx-readability-reset-button"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf053;</span><span class="name">Reset All</span></button></div></dialog></span><span class="treebuttons"><a class="previous-button button" href="sec-8-1-Function_notation.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="up-button button" href="ch-8-Functions_and_graphs.html" title="Up"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Up</span></a><a class="next-button button" href="sec-8-3-Describing_graphs_functions.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a></span>
+</div></nav><div id="latex-macros" class="hidden-content process-math" style="display:none"><span class="process-math">\(\require{cancel}\newcommand{\N}{\mathbb N} \newcommand{\Z}{\mathbb Z} \newcommand{\Q}{\mathbb Q} \newcommand{\R}{\mathbb R}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\definecolor{fillinmathshade}{gray}{0.9}
+\newcommand{\fillinmath}[1]{\mathchoice{\colorbox{fillinmathshade}{$\displaystyle     \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\textstyle        \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptstyle      \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptscriptstyle\phantom{\,#1\,}$}}}
+\newcommand{\sfrac}[2]{{#1}/{#2}}
+\)</span></div>
+<div class="ptx-page">
+<div id="ptx-sidebar" role="complementary" class="ptx-sidebar"><nav id="ptx-toc" tabindex="-1" aria-label="Contents" class="ptx-toc depth2 focused" data-preexpanded-levels="0" data-max-levels="2"><ul class="structural toc-item-list contains-active">
+<li class="toc-item toc-frontmatter">
+<div class="toc-title-box"><a href="frontmatter.html" class="internal"><span class="title">Front Matter</span></a></div>
+<ul id="ptx-toc-group-frontmatter" class="structural toc-item-list">
+<li class="toc-item toc-colophon"><div class="toc-title-box"><a href="frontmatter-4.html" class="internal"><span class="title">Colophon</span></a></div></li>
+<li class="toc-item toc-acknowledgement"><div class="toc-title-box"><a href="frontmatter-5.html" class="internal"><span class="title">Acknowledgements</span></a></div></li>
+<li class="toc-item toc-preface"><div class="toc-title-box"><a href="preface-why-this-book-web.html" class="internal"><span class="title">Why <em class="emphasis">Just Enough Algebra</em>?</span></a></div></li>
+<li class="toc-item toc-preface"><div class="toc-title-box"><a href="preface-for-students-web.html" class="internal"><span class="title">Students! Read this!</span></a></div></li>
+<li class="toc-item toc-preface"><div class="toc-title-box"><a href="preface-for-instructors-web.html" class="internal"><span class="title">Instructors! Read this!</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-0-Prelude.html" class="internal"><span class="codenumber">0</span> <span class="title">Prelude</span></a></div>
+<ul id="ptx-toc-group-ch-0-Prelude" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="ch-0-Prelude-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-0-1-Approximation_and_rounding.html" class="internal"><span class="codenumber">0.1</span> <span class="title">Prelude: Approximation &amp; rounding</span></a></div>
+<ul id="ptx-toc-group-sec-0-1-Approximation_and_rounding" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-0-1-Approximation_and_rounding.html#sec-0-1-Approximation_and_rounding-3" class="internal"><span class="title">Do you know …</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-0-1-Approximation_and_rounding.html#ex-0-1-Approximation_and_rounding" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-0-2-Arithmetic_operations.html" class="internal"><span class="codenumber">0.2</span> <span class="title">Prelude: Arithmetic operations</span></a></div>
+<ul id="ptx-toc-group-sec-0-2-Arithmetic_operations" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-0-2-Arithmetic_operations.html#sec-0-2-Arithmetic_operations-3" class="internal"><span class="title">Do you know …</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-0-2-Arithmetic_operations.html#ex-0-2-Arithmetic_operations" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-0-3-Percentages.html" class="internal"><span class="codenumber">0.3</span> <span class="title">Prelude: Percentages</span></a></div>
+<ul id="ptx-toc-group-sec-0-3-Percentages" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-0-3-Percentages.html#sec-0-3-Percentages-3" class="internal"><span class="title">Do you know …</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-0-3-Percentages.html#ex-0-3-Percentages" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-0-4-Order_of_operations.html" class="internal"><span class="codenumber">0.4</span> <span class="title">Prelude: Order of operations</span></a></div>
+<ul id="ptx-toc-group-sec-0-4-Order_of_operations" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-0-4-Order_of_operations.html#sec-0-4-Order_of_operations-3" class="internal"><span class="title">Do you know …</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-0-4-Order_of_operations.html#ex-0-4-Order_of_operations" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-0-5-Fractions.html" class="internal"><span class="codenumber">0.5</span> <span class="title">Prelude: Fractions</span></a></div>
+<ul id="ptx-toc-group-sec-0-5-Fractions" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-0-5-Fractions.html#sec-0-5-Fractions-3" class="internal"><span class="title">Do you know …</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-0-5-Fractions.html#ex-0-5-Fractions" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-0-6-Powers_and_roots.html" class="internal"><span class="codenumber">0.6</span> <span class="title">Prelude: Powers and roots</span></a></div>
+<ul id="ptx-toc-group-sec-0-6-Powers_and_roots" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-0-6-Powers_and_roots.html#sec-0-6-Powers_and_roots-3" class="internal"><span class="title">Do you know …</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-0-6-Powers_and_roots.html#ex-0-6-Powers_and_roots" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-0-7-Algebraic_notation.html" class="internal"><span class="codenumber">0.7</span> <span class="title">Prelude: Algebraic notation</span></a></div>
+<ul id="ptx-toc-group-sec-0-7-Algebraic_notation" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-0-7-Algebraic_notation.html#sec-0-7-Algebraic_notation-3" class="internal"><span class="title">Do you know …</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-0-7-Algebraic_notation.html#ex-0-7-Algebraic_notation" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-0-8-Scientific_notation.html" class="internal"><span class="codenumber">0.8</span> <span class="title">Prelude: Scientific notation</span></a></div>
+<ul id="ptx-toc-group-sec-0-8-Scientific_notation" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-0-8-Scientific_notation.html#sec-0-8-Scientific_notation-3" class="internal"><span class="title">Do you know …</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-0-8-Scientific_notation.html#ex-0-8-Scientific_notation" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-0-9-Logarithms.html" class="internal"><span class="codenumber">0.9</span> <span class="title">Prelude: Logarithms</span></a></div>
+<ul id="ptx-toc-group-sec-0-9-Logarithms" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-0-9-Logarithms.html#sec-0-9-Logarithms-3" class="internal"><span class="title">Do you know …</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-0-9-Logarithms.html#ex-0-9-Logarithms" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-1-Variables.html" class="internal"><span class="codenumber">1</span> <span class="title">Variables</span></a></div>
+<ul id="ptx-toc-group-ch-1-Variables" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="ch-1-Variables-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-1-1-Variables_and_functions.html" class="internal"><span class="codenumber">1.1</span> <span class="title">Variables and functions</span></a></div>
+<ul id="ptx-toc-group-sec-1-1-Variables_and_functions" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-1-1-Variables_and_functions.html#ss-1-1-gasoline" class="internal"><span class="title">The changing cost of gasoline</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-1-1-Variables_and_functions.html#ss-1-1-variables" class="internal"><span class="title">Naming variables</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-1-1-Variables_and_functions.html#ss-1-1-dependence" class="internal"><span class="title">Independent and dependent variables</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-1-1-Variables_and_functions.html#ss-1-1-domain" class="internal"><span class="title">Domain</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-1-1-Variables_and_functions.html#ss-1-1-constants" class="internal"><span class="title">Constants</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-1-1-Variables_and_functions.html#ss-1-1-percents" class="internal"><span class="title">Percents</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-1-1-Variables_and_functions.html#sec-1-1-Variables_and_functions-9" class="internal"><span class="title">Do you know …</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-1-1-Variables_and_functions.html#ex-1-1-Variables_and_functions" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-1-2-Tables_and_graphs.html" class="internal"><span class="codenumber">1.2</span> <span class="title">Tables and graphs</span></a></div>
+<ul id="ptx-toc-group-sec-1-2-Tables_and_graphs" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-1-2-Tables_and_graphs.html#ss-1-2-smoking-rates" class="internal"><span class="title">Smoking rates</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-1-2-Tables_and_graphs.html#ss-1-2-labeling-variables" class="internal"><span class="title">Labeling variables in a table</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-1-2-Tables_and_graphs.html#ss-1-2-graphs" class="internal"><span class="title">Graphs</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-1-2-Tables_and_graphs.html#ss-1-2-scaling" class="internal"><span class="title">Scaling</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-1-2-Tables_and_graphs.html#ss-1-2-plotting-points" class="internal"><span class="title">Plotting points</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-1-2-Tables_and_graphs.html#sec-1-2-Tables_and_graphs-8" class="internal"><span class="title">Do you know …</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-1-2-Tables_and_graphs.html#ex-1-2-Tables_and_graphs" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-1-3-Rate_of_change.html" class="internal"><span class="codenumber">1.3</span> <span class="title">Rate of change</span></a></div>
+<ul id="ptx-toc-group-sec-1-3-Rate_of_change" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-1-3-Rate_of_change.html#ss-1-3-diver" class="internal"><span class="title">The speed of a diver</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-1-3-Rate_of_change.html#ss-1-3-different-speeds" class="internal"><span class="title">Different speeds at different times</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-1-3-Rate_of_change.html#ss-1-3-even-more-diver" class="internal"><span class="title">Even more speeds for the diver</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-1-3-Rate_of_change.html#ss-1-3-roc-graphs" class="internal"><span class="title">Rate of change on graphs</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-1-3-Rate_of_change.html#ss-1-3-inc-dec" class="internal"><span class="title">Increasing and decreasing</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-1-3-Rate_of_change.html#sec-1-3-Rate_of_change-8" class="internal"><span class="title">Do you know …</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-1-3-Rate_of_change.html#ex-1-3-Rate_of_change" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-1-4-Units.html" class="internal"><span class="codenumber">1.4</span> <span class="title">Units</span></a></div>
+<ul id="ptx-toc-group-sec-1-4-Units" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-1-4-Units.html#ss-1-4-ucfs" class="internal"><span class="title">Unit conversion fractions</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="sec-1-4-Units.html#ss-1-4-decimal-parts" class="internal"><span class="title">Converting decimal parts of quantities</span></a></div>
+<ul id="ptx-toc-group-ss-1-4-decimal-parts" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-1-4-Units.html#ss-1-4-units-rounding" class="internal"><span class="title">Aside: Rounding</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-1-4-Units.html#ss-1-4-compound-units" class="internal"><span class="title">Converting more complicated units</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-1-4-Units.html#sec-1-4-Units-6" class="internal"><span class="title">Do you know …</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-1-4-Units.html#ex-1-4-Units" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-1-5-Metric_system_and_scientific_notation.html" class="internal"><span class="codenumber">1.5</span> <span class="title">Metric prefixes and scientific notation</span></a></div>
+<ul id="ptx-toc-group-sec-1-5-Metric_system_and_scientific_notation" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-1-5-Metric_system_and_scientific_notation.html#ss-1-5-tara-files" class="internal"><span class="title">Tara’s files</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-1-5-Metric_system_and_scientific_notation.html#ss-1-5-download-photos" class="internal"><span class="title">Downloading photos</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-1-5-Metric_system_and_scientific_notation.html#ss-1-5-metric-system" class="internal"><span class="title">The metric system and powers of ten</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-1-5-Metric_system_and_scientific_notation.html#ss-1-5-tara-hair" class="internal"><span class="title">Very small things</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-1-5-Metric_system_and_scientific_notation.html#ss-1-5-small-numbers" class="internal"><span class="title">Very small numbers in scientific notation</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-1-5-Metric_system_and_scientific_notation.html#sec-1-5-Metric_system_and_scientific_notation-8" class="internal"><span class="title">Do you know …</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-1-5-Metric_system_and_scientific_notation.html#ex-1-5-Metric_system_and_scientific_notation" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-PE1A.html" class="internal"><span class="codenumber">1.6</span> <span class="title">Practice Exam 1A</span></a></div>
+<ul id="ptx-toc-group-sec-PE1A" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-PE1A.html#ws-PE1A" class="internal"><span class="codenumber">1.6</span> <span class="title">Exercises</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-PE1B.html" class="internal"><span class="codenumber">1.7</span> <span class="title">Practice Exam 1B</span></a></div>
+<ul id="ptx-toc-group-sec-PE1B" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-PE1B.html#ws-PE1B" class="internal"><span class="codenumber">1.7</span> <span class="title">Practice Exam 1B</span></a></div></li></ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-2-Equations.html" class="internal"><span class="codenumber">2</span> <span class="title">Equations</span></a></div>
+<ul id="ptx-toc-group-ch-2-Equations" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="ch-2-Equations-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-2-1-First_look_linear.html" class="internal"><span class="codenumber">2.1</span> <span class="title">A first look at linear equations</span></a></div>
+<ul id="ptx-toc-group-sec-2-1-First_look_linear" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-2-1-First_look_linear.html#ss-2-1-calculating-costs" class="internal"><span class="title">Calculating what the plumber costs</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-2-1-First_look_linear.html#ss-2-1-generalizing" class="internal"><span class="title">Making our calculations more general</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-2-1-First_look_linear.html#ss-2-1-graphing-linear" class="internal"><span class="title">Graphing linear functions</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-2-1-First_look_linear.html#ss-2-1-linear-eq-template" class="internal"><span class="title">A template for linear equations</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-2-1-First_look_linear.html#sec-2-1-First_look_linear-7" class="internal"><span class="title">Do you know …</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-2-1-First_look_linear.html#ex-2-1-First_look_linear" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-2-2-First_look_exponential.html" class="internal"><span class="codenumber">2.2</span> <span class="title">A first look at exponential equations</span></a></div>
+<ul id="ptx-toc-group-sec-2-2-First_look_exponential" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-2-2-First_look_exponential.html#ss-2-2-raises" class="internal"><span class="title">Percents of different wholes</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-2-2-First_look_exponential.html#ss-2-2-one-step" class="internal"><span class="title">A one-step process for finding percent change</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-2-2-First_look_exponential.html#ss-2-2-growth-rate-and-factor" class="internal"><span class="title">Growth rate and growth factor</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-2-2-First_look_exponential.html#ss-2-2-powers" class="internal"><span class="title">Using exponents to find multiple increases at once</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-2-2-First_look_exponential.html#ss-2-2-equation" class="internal"><span class="title">Generalizing to an equation</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-2-2-First_look_exponential.html#ss-2-2-exp-eqn-template" class="internal"><span class="title">A template for exponential equations</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-2-2-First_look_exponential.html#sec-2-2-First_look_exponential-9" class="internal"><span class="title">Do you know …</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-2-2-First_look_exponential.html#ex-2-2-First_look_exponentialEX" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-2-3-Using_equations.html" class="internal"><span class="codenumber">2.3</span> <span class="title">Using equations</span></a></div>
+<ul id="ptx-toc-group-sec-2-3-Using_equations" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-2-3-Using_equations.html#ss-2-3-braking-distance" class="internal"><span class="title">Braking distance</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-2-3-Using_equations.html#ss-2-3-reaction-time" class="internal"><span class="title">Adding in reaction time</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-2-3-Using_equations.html#ss-2-3-power-eqns" class="internal"><span class="title">New kinds of equations</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-2-3-Using_equations.html#sec-2-3-Using_equations-6" class="internal"><span class="title">Do you know …</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-2-3-Using_equations.html#ex-2-3-Using_equations" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-2-4-Approx_solutions.html" class="internal"><span class="codenumber">2.4</span> <span class="title">Approximating solutions of equations</span></a></div>
+<ul id="ptx-toc-group-sec-2-4-Approx_solutions" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-2-4-Approx_solutions.html#ss-2-4-india-1-6" class="internal"><span class="title">India at 1.6 billion</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-2-4-Approx_solutions.html#ss-2-4-good-enough" class="internal"><span class="title">Good enough answers</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-2-4-Approx_solutions.html#sec-2-4-Approx_solutions-5" class="internal"><span class="title">Do you know …</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-2-4-Approx_solutions.html#ex-2-4-Approx_solutions" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-2-5-Finance.html" class="internal"><span class="codenumber">2.5</span> <span class="title">Finance formulas</span></a></div>
+<ul id="ptx-toc-group-sec-2-5-Finance" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-2-5-Finance.html#ss-2-5-compound-interest" class="internal"><span class="title">Compound interest</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-2-5-Finance.html#ss-2-5-savings-accounts" class="internal"><span class="title">Savings accounts (or annuities)</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-2-5-Finance.html#ss-2-5-loan-payment" class="internal"><span class="title">Loan payments</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-2-5-Finance.html#sec-2-5-Finance-6" class="internal"><span class="title">Do you know …</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-2-5-Finance.html#ex-2-5-Finance" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-PE2A.html" class="internal"><span class="codenumber">2.6</span> <span class="title">Practice Exam 2A</span></a></div>
+<ul id="ptx-toc-group-sec-PE2A" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-PE2A.html#ws-PE2A" class="internal"><span class="codenumber">2.6</span> <span class="title">Practice Exam 2A</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-PE2B.html" class="internal"><span class="codenumber">2.7</span> <span class="title">Practice Exam 2B</span></a></div>
+<ul id="ptx-toc-group-sec-PE2B" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-PE2B.html#ws-PE2B" class="internal"><span class="codenumber">2.7</span> <span class="title">Practice Exam 2B</span></a></div></li></ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-3-Solving_equations.html" class="internal"><span class="codenumber">3</span> <span class="title">Solving equations</span></a></div>
+<ul id="ptx-toc-group-ch-3-Solving_equations" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="ch-3-Solving_equations-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-3-1-Solving_linear_equations.html" class="internal"><span class="codenumber">3.1</span> <span class="title">Solving linear equations</span></a></div>
+<ul id="ptx-toc-group-sec-3-1-Solving_linear_equations" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-3-1-Solving_linear_equations.html#ss-3-1-solving-plumber" class="internal"><span class="title">Figuring out the plumber’s time</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-3-1-Solving_linear_equations.html#ss-3-1-approx-soln" class="internal"><span class="title">Finding an approximate solution</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-3-1-Solving_linear_equations.html#ss-3-1-symbolic-soln" class="internal"><span class="title">Solving symbolically</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-3-1-Solving_linear_equations.html#ss-3-1-another-plumber" class="internal"><span class="title">Another plumber cost</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-3-1-Solving_linear_equations.html#sec-3-1-Solving_linear_equations-7" class="internal"><span class="title">Do you know …</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-3-1-Solving_linear_equations.html#ex-3-1-Solving_linear_equations" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-3-2-Solving_linear_inequalities.html" class="internal"><span class="codenumber">3.2</span> <span class="title">Solving linear inequalities</span></a></div>
+<ul id="ptx-toc-group-sec-3-2-Solving_linear_inequalities" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-3-2-Solving_linear_inequalities.html#ss-3-2-setup" class="internal"><span class="title">Baking brownies (and setting up inequalities)</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-3-2-Solving_linear_inequalities.html#ss-3-2-solving-ineq" class="internal"><span class="title">Solving inequalities</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-3-2-Solving_linear_inequalities.html#ss-3-2-caution" class="internal"><span class="title">Things to be careful about</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-3-2-Solving_linear_inequalities.html#ss-3-2-between" class="internal"><span class="title">Chains of inequalities</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-3-2-Solving_linear_inequalities.html#sec-3-2-Solving_linear_inequalities-7" class="internal"><span class="title">Do you know …</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-3-2-Solving_linear_inequalities.html#ex-3-2-Solving_linear_inequalities" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-3-3-Solving_power_equations.html" class="internal"><span class="codenumber">3.3</span> <span class="title">Solving power equations (and roots)</span></a></div>
+<ul id="ptx-toc-group-sec-3-3-Solving_power_equations" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-3-3-Solving_power_equations.html#ss-3-3-lemonade" class="internal"><span class="title">Lemonade</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-3-3-Solving_power_equations.html#ss-3-3-solving-power-symbolically" class="internal"><span class="title">Solving a power equation symbolically</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-3-3-Solving_power_equations.html#ss-3-3-lemon-zest" class="internal"><span class="title">Lemon zest (and another kind of root)</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-3-3-Solving_power_equations.html#ss-3-3-roots" class="internal"><span class="title">Roots, officially</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-3-3-Solving_power_equations.html#sec-3-3-Solving_power_equations-7" class="internal"><span class="title">Do you know …</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-3-3-Solving_power_equations.html#ex-3-3-Solving_power_equations" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-3-4-Solving_exponential_equations.html" class="internal"><span class="codenumber">3.4</span> <span class="title">Solving exponential equations (and logs)</span></a></div>
+<ul id="ptx-toc-group-sec-3-4-Solving_exponential_equations" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-3-4-Solving_exponential_equations.html#ss-3-4-healthcare" class="internal"><span class="title">Health care costs</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-3-4-Solving_exponential_equations.html#ss-3-4-solving-exp-symbolically" class="internal"><span class="title">Solving an exponential equation symbolically</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-3-4-Solving_exponential_equations.html#ss-3-4-another-example" class="internal"><span class="title">Another example</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-3-4-Solving_exponential_equations.html#ss-3-4-logs" class="internal"><span class="title">Logarithms</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-3-4-Solving_exponential_equations.html#sec-3-4-Solving_exponential_equations-7" class="internal"><span class="title">Do you know …</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-3-4-Solving_exponential_equations.html#ex-3-4-Solving_exponential_equations" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-3-5-Solving_quadratic_equations.html" class="internal"><span class="codenumber">3.5</span> <span class="title">Solving quadratic equations</span></a></div>
+<ul id="ptx-toc-group-sec-3-5-Solving_quadratic_equations" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-3-5-Solving_quadratic_equations.html#ss-3-5-juggling" class="internal"><span class="title">Juggling</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-3-5-Solving_quadratic_equations.html#ss-3-5-solving-quadratic" class="internal"><span class="title">Solving exactly</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-3-5-Solving_quadratic_equations.html#ss-3-5-quadratic-nonzero" class="internal"><span class="title">Things that don’t equal zero</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-3-5-Solving_quadratic_equations.html#ss-3-5-vertex" class="internal"><span class="title">Highest point</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-3-5-Solving_quadratic_equations.html#ss-3-5-parabola" class="internal"><span class="title">The graph of a quadratic function</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-3-5-Solving_quadratic_equations.html#sec-3-5-Solving_quadratic_equations-8" class="internal"><span class="title">Do you know …</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-3-5-Solving_quadratic_equations.html#ex-3-5-Solving_quadratic_equations" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-PE3A.html" class="internal"><span class="codenumber">3.6</span> <span class="title">Practice Exam 3A</span></a></div>
+<ul id="ptx-toc-group-sec-PE3A" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-PE3A.html#ws-PE3A" class="internal"><span class="codenumber">3.6</span> <span class="title">Practice Exam 3A</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-PE3B.html" class="internal"><span class="codenumber">3.7</span> <span class="title">Practice Exam 3B</span></a></div>
+<ul id="ptx-toc-group-sec-PE3B" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-PE3B.html#ws-PE3B" class="internal"><span class="codenumber">3.7</span> <span class="title">Practice Exam 3B</span></a></div></li></ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-4-Closer_look_linear.html" class="internal"><span class="codenumber">4</span> <span class="title">A closer look at linear equations</span></a></div>
+<ul id="ptx-toc-group-ch-4-Closer_look_linear" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="ch-4-Closer_look_linear-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-4-1-Modeling_linear_equations.html" class="internal"><span class="codenumber">4.1</span> <span class="title">Modeling with linear equations</span></a></div>
+<ul id="ptx-toc-group-sec-4-1-Modeling_linear_equations" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-4-1-Modeling_linear_equations.html#sec-4-1-affordable-housing" class="internal"><span class="title">Affordable housing</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-4-1-Modeling_linear_equations.html#sec-4-1-Modeling_linear_equations-4" class="internal"><span class="title">Do you know …</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-4-1-Modeling_linear_equations.html#ex-4-1-Modeling_linear_equations" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-4-2-Systems_linear_equations.html" class="internal"><span class="codenumber">4.2</span> <span class="title">Systems of linear equations</span></a></div>
+<ul id="ptx-toc-group-sec-4-2-Systems_linear_equations" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-4-2-Systems_linear_equations.html#sec-4-2-lock-machines" class="internal"><span class="title">Comparing two lock machines</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-4-2-Systems_linear_equations.html#ss-4-2-finding-differences" class="internal"><span class="title">Figuring out the differences</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-4-2-Systems_linear_equations.html#ss-4-2-solving-system-symbolically" class="internal"><span class="title">Solving symbolically</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-4-2-Systems_linear_equations.html#sec-4-2-Systems_linear_equations-6" class="internal"><span class="title">Do you know …</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-4-2-Systems_linear_equations.html#ex-4-2-Systems_linear_equations" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-4-3-Intercepts.html" class="internal"><span class="codenumber">4.3</span> <span class="title">Intercepts and direct proportionality</span></a></div>
+<ul id="ptx-toc-group-sec-4-3-Intercepts" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-4-3-Intercepts.html#ss-4-3-fixed" class="internal"><span class="title">Fixed amounts</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-4-3-Intercepts.html#ss-4-3-direct-prop" class="internal"><span class="title">Direct proportions</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-4-3-Intercepts.html#sec-4-3-Intercepts-5" class="internal"><span class="title">Do you know …</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-4-3-Intercepts.html#ex-4-3-Intercepts" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-4-4-Slopes.html" class="internal"><span class="codenumber">4.4</span> <span class="title">Slopes</span></a></div>
+<ul id="ptx-toc-group-sec-4-4-Slopes" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-4-4-Slopes.html#ss-4-4-paper" class="internal"><span class="title">Paper delivery prices</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-4-4-Slopes.html#ss-4-4-recycling-charge" class="internal"><span class="title">Recycling charge</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-4-4-Slopes.html#sec-4-4-Slopes-5" class="internal"><span class="title">Do you know …</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-4-4-Slopes.html#ex-4-4-Slopes" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-4-5-Fitting_lines_to_data.html" class="internal"><span class="codenumber">4.5</span> <span class="title">Fitting lines to data</span></a></div>
+<ul id="ptx-toc-group-sec-4-5-Fitting_lines_to_data" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-4-5-Fitting_lines_to_data.html#ss-4-5-road-salt-usage" class="internal"><span class="title">Road salt usage</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-4-5-Fitting_lines_to_data.html#ss-4-5-connect-the-dots" class="internal"><span class="title">Connect-the-dots model?</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-4-5-Fitting_lines_to_data.html#ss-4-5-lines-through-pairs" class="internal"><span class="title">Lines through pairs of points?</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-4-5-Fitting_lines_to_data.html#ss-4-5-best-fit" class="internal"><span class="title">Best fitting line</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-4-5-Fitting_lines_to_data.html#ss-4-5-outliers" class="internal"><span class="title">Outliers</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-4-5-Fitting_lines_to_data.html#sec-4-5-Fitting_lines_to_data-8" class="internal"><span class="title">Do you know …</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-4-5-Fitting_lines_to_data.html#ex-4-5-Fitting_lines_to_data" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-PE4A.html" class="internal"><span class="codenumber">4.6</span> <span class="title">Practice Exam 4A</span></a></div>
+<ul id="ptx-toc-group-sec-PE4A" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-PE4A.html#ws-PE4A" class="internal"><span class="codenumber">4.6</span> <span class="title">Practice Exam 4A</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-PE4B.html" class="internal"><span class="codenumber">4.7</span> <span class="title">Practice Exam 4B</span></a></div>
+<ul id="ptx-toc-group-sec-PE4B" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-PE4B.html#ws-PE4B" class="internal"><span class="codenumber">4.7</span> <span class="title">Practice Exam 4B</span></a></div></li></ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-5-Closer_look_exponential.html" class="internal"><span class="codenumber">5</span> <span class="title">A closer look at exponential equations</span></a></div>
+<ul id="ptx-toc-group-ch-5-Closer_look_exponential" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="ch-5-Closer_look_exponential-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-5-1-Modeling_exponential_equations.html" class="internal"><span class="codenumber">5.1</span> <span class="title">Modeling with exponential equations</span></a></div>
+<ul id="ptx-toc-group-sec-5-1-Modeling_exponential_equations" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-5-1-Modeling_exponential_equations.html#sec-5-1-Modeling_exponential_equations-3" class="internal"><span class="title"></span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-5-1-Modeling_exponential_equations.html#sec-5-1-Modeling_exponential_equations-4" class="internal"><span class="title">Do you know …</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-5-1-Modeling_exponential_equations.html#ex-5-1-Modeling_exponential_equations" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-5-2-Exp_growth_decay.html" class="internal"><span class="codenumber">5.2</span> <span class="title">Exponential growth and decay</span></a></div>
+<ul id="ptx-toc-group-sec-5-2-Exp_growth_decay" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-5-2-Exp_growth_decay.html#ss-5-2-caffeine" class="internal"><span class="title">Caffeine</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-5-2-Exp_growth_decay.html#ss-5-2-approximating-and-solving" class="internal"><span class="title">Solving (approximately and exactly)</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-5-2-Exp_growth_decay.html#ss-5-2-rate-of-change" class="internal"><span class="title">Rate of change</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-5-2-Exp_growth_decay.html#ss-5-2-half-life" class="internal"><span class="title">Half-life (and doubling time)</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-5-2-Exp_growth_decay.html#sec-5-2-Exp_growth_decay-7" class="internal"><span class="title">Do you know …</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-5-2-Exp_growth_decay.html#ex-5-2-Exp_growth_decay" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-5-3-Growth_factor.html" class="internal"><span class="codenumber">5.3</span> <span class="title">Growth factors</span></a></div>
+<ul id="ptx-toc-group-sec-5-3-Growth_factor" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-5-3-Growth_factor.html#ss-5-3-obesity" class="internal"><span class="title">Childhood obesity</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-5-3-Growth_factor.html#ss-5-3-growth-factor" class="internal"><span class="title">Finding the growth factor</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-5-3-Growth_factor.html#ss-5-3-checking-formula" class="internal"><span class="title">Checking our formula (and rounding)</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-5-3-Growth_factor.html#ss-5-3-percent-change" class="internal"><span class="title">Finding percent change from growth factor</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-5-3-Growth_factor.html#sec-5-3-Growth_factor-7" class="internal"><span class="title">Do you know …</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-5-3-Growth_factor.html#ex-5-3-Growth_factor" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-5-4-Linear_vs_exponential.html" class="internal"><span class="codenumber">5.4</span> <span class="title">Linear vs. exponential models</span></a></div>
+<ul id="ptx-toc-group-sec-5-4-Linear_vs_exponential" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-5-4-Linear_vs_exponential.html#ss-5-4-car-depreciation" class="internal"><span class="title">Car value depreciation</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-5-4-Linear_vs_exponential.html#ss-5-4-linear-model" class="internal"><span class="title">A linear model</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-5-4-Linear_vs_exponential.html#ss-5-4-exponential-model" class="internal"><span class="title">An exponential model</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-5-4-Linear_vs_exponential.html#ss-5-4-compare-models" class="internal"><span class="title">Comparing the linear model and the exponential model</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-5-4-Linear_vs_exponential.html#sec-5-4-Linear_vs_exponential-7" class="internal"><span class="title">Do you know …</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-5-4-Linear_vs_exponential.html#ex-5-4-Linear_vs_exponential" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-5-5-Logistic_growth.html" class="internal"><span class="codenumber">5.5</span> <span class="title">Logistic and other growth models</span></a></div>
+<ul id="ptx-toc-group-sec-5-5-Logistic_growth" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-5-5-Logistic_growth.html#ss-5-5-flu-outbreak" class="internal"><span class="title">Flu outbreak in the dorms</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-5-5-Logistic_growth.html#ss-5-5-exponential" class="internal"><span class="title">Exponential model</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-5-5-Logistic_growth.html#ss-5-4-saturation" class="internal"><span class="title">Saturation model</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-5-5-Logistic_growth.html#ss-5-5-logistic" class="internal"><span class="title">Logistic model</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-5-5-Logistic_growth.html#ss-5-5-comparing" class="internal"><span class="title">Comparing models</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-5-5-Logistic_growth.html#sec-5-5-Logistic_growth-8" class="internal"><span class="title">Do you know …</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-5-5-Logistic_growth.html#ex-5-5-Logistic_growth" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-PE5A.html" class="internal"><span class="codenumber">5.6</span> <span class="title">Practice Exam 5A</span></a></div>
+<ul id="ptx-toc-group-sec-PE5A" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-PE5A.html#ws-PE5A" class="internal"><span class="codenumber">5.6</span> <span class="title">Practice Exam 5A</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-PE5B.html" class="internal"><span class="codenumber">5.7</span> <span class="title">Practice Exam 5B</span></a></div>
+<ul id="ptx-toc-group-sec-PE5B" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-PE5B.html#ws-PE5B" class="internal"><span class="codenumber">5.7</span> <span class="title">Practice Exam 5B</span></a></div></li></ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-6-Interludes.html" class="internal"><span class="codenumber">6</span> <span class="title">Interludes</span></a></div>
+<ul id="ptx-toc-group-ch-6-Interludes" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="ch-6-Interludes-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-6-1-First_look_polynomials.html" class="internal"><span class="codenumber">6.1</span> <span class="title">Interlude: A first look at polynomial equations</span></a></div>
+<ul id="ptx-toc-group-sec-6-1-First_look_polynomials" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-6-1-First_look_polynomials.html#sec-6-1-First_look_polynomials-3" class="internal"><span class="title">Different sizes of blanket</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-6-1-First_look_polynomials.html#sec-6-1-First_look_polynomials-4" class="internal"><span class="title">Linear models for blanket dimensions</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-6-1-First_look_polynomials.html#sec-6-1-First_look_polynomials-5" class="internal"><span class="title">Equations for the width and length of blanket</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-6-1-First_look_polynomials.html#sec-6-1-First_look_polynomials-6" class="internal"><span class="title">The distributive property</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-6-1-First_look_polynomials.html#sec-6-1-First_look_polynomials-7" class="internal"><span class="title">Area of blanket</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-6-1-First_look_polynomials.html#sec-6-1-First_look_polynomials-8" class="internal"><span class="title">The FOIL property</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-6-1-First_look_polynomials.html#sec-6-1-First_look_polynomials-9" class="internal"><span class="title">A quadratic model</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-6-1-First_look_polynomials.html#sec-6-1-First_look_polynomials-10" class="internal"><span class="title">Fiberfill</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-6-1-First_look_polynomials.html#sec-6-1-First_look_polynomials-11" class="internal"><span class="title">Another quadratic model</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-6-1-First_look_polynomials.html#sec-6-1-First_look_polynomials-12" class="internal"><span class="title">Polynomial Equations</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-6-1-First_look_polynomials.html#sec-6-1-First_look_polynomials-13" class="internal"><span class="title">Do you know …</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-6-1-First_look_polynomials.html#ex-6-1-First_look_polynomials" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-6-2-First_look_right_triangles.html" class="internal"><span class="codenumber">6.2</span> <span class="title">Interlude: A first look at right triangles</span></a></div>
+<ul id="ptx-toc-group-sec-6-2-First_look_right_triangles" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-6-2-First_look_right_triangles.html#sec-6-2-First_look_right_triangles-2" class="internal"><span class="title">Sprinting across the soccer field</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-6-2-First_look_right_triangles.html#sec-6-2-First_look_right_triangles-3" class="internal"><span class="title">The Pythagorean Theorem</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-6-2-First_look_right_triangles.html#sec-6-2-First_look_right_triangles-4" class="internal"><span class="title">Hanging a wall banner</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-6-2-First_look_right_triangles.html#sec-6-2-First_look_right_triangles-5" class="internal"><span class="title">Why is the Pythagorean Theorem true?</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-6-2-First_look_right_triangles.html#sec-6-2-First_look_right_triangles-6" class="internal"><span class="title">Do you know …</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-6-2-First_look_right_triangles.html#ex-6-2-First_look_right_triangles" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-6-3-piecewise-linear.html" class="internal"><span class="codenumber">6.3</span> <span class="title">Interlude: Piecewise-linear functions</span></a></div>
+<ul id="ptx-toc-group-sec-6-3-piecewise-linear" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-6-3-piecewise-linear.html#sec-6-3-piecewise-linear-2" class="internal"><span class="title">Late parking ticket</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-6-3-piecewise-linear.html#sec-6-3-piecewise-linear-3" class="internal"><span class="title">Piecewise-linear functions and their graphs</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-6-3-piecewise-linear.html#sec-6-3-piecewise-linear-4" class="internal"><span class="title">Late rent</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-6-3-piecewise-linear.html#sec-6-3-piecewise-linear-5" class="internal"><span class="title">Do you know …</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-6-3-piecewise-linear.html#ex-6-3-Piecewise_linear" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-6-4-Point-slope_form.html" class="internal"><span class="codenumber">6.4</span> <span class="title">Interlude: Point-slope equation of a line</span></a></div>
+<ul id="ptx-toc-group-sec-6-4-Point-slope_form" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-6-4-Point-slope_form.html#sec-6-4-Point-slope_form-2" class="internal"><span class="title">Learning to make pasta</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-6-4-Point-slope_form.html#sec-6-4-Point-slope_form-3" class="internal"><span class="title">Point-slope and slope-intercept equations</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-6-4-Point-slope_form.html#sec-6-4-Point-slope_form-4" class="internal"><span class="title">Do you know …</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-6-4-Point-slope_form.html#ex-6-4-Point-slope_form" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-6-5-Linear_vs_exp_point-slope.html" class="internal"><span class="codenumber">6.5</span> <span class="title">Interlude: Linear vs. exponential models in point-slope form</span></a></div>
+<ul id="ptx-toc-group-sec-6-5-Linear_vs_exp_point-slope" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-6-5-Linear_vs_exp_point-slope.html#sec-6-5-Linear_vs_exp_point-slope-2" class="internal"><span class="title">Movie ticket prices</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-6-5-Linear_vs_exp_point-slope.html#sec-6-5-Linear_vs_exp_point-slope-3" class="internal"><span class="title">Linear model for movie ticket prices</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-6-5-Linear_vs_exp_point-slope.html#sec-6-5-Linear_vs_exp_point-slope-4" class="internal"><span class="title">Exponential model for ticket prices</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-6-5-Linear_vs_exp_point-slope.html#sec-6-5-Linear_vs_exp_point-slope-5" class="internal"><span class="title">Comparing linear vs. exponential</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-6-5-Linear_vs_exp_point-slope.html#sec-6-5-Linear_vs_exp_point-slope-6" class="internal"><span class="title">Do you know …</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-6-5-Linear_vs_exp_point-slope.html#ex-6-5-Linear_vs_exp_point-slope" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="ch-7-Trigonometry.html" class="internal"><span class="codenumber">7</span> <span class="title">Trigonometry</span></a></div>
+<ul id="ptx-toc-group-ch-7-Trigonometry" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="ch-7-Trigonometry-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-7-1-Angles.html" class="internal"><span class="codenumber">7.1</span> <span class="title">Angles</span></a></div>
+<ul id="ptx-toc-group-sec-7-1-Angles" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-7-1-Angles.html#ss-7-1-neighborhood-angles" class="internal"><span class="title">Neighborhood angles</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-7-1-Angles.html#ss-7-1-angles-in-triangles" class="internal"><span class="title">Angles in triangles</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-7-1-Angles.html#ss-7-1-special-triangle" class="internal"><span class="title">A special triangle</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-7-1-Angles.html#ss-7-1-std-pos" class="internal"><span class="title">Angles in standard position</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-7-1-Angles.html#ss-7-1-greek-letters" class="internal"><span class="title">Naming angles with Greek letters</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-7-1-Angles.html#sec-7-1-Angles-7" class="internal"><span class="title">Do you know …</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-7-1-Angles.html#ex-7-1-Angles" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-7-2-Right_triangle_trig.html" class="internal"><span class="codenumber">7.2</span> <span class="title">Right triangle trigonometry</span></a></div>
+<ul id="ptx-toc-group-sec-7-2-Right_triangle_trig" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-7-2-Right_triangle_trig.html#ss-7-2-robotic-arm" class="internal"><span class="title">Robotic arm</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-7-2-Right_triangle_trig.html#ss-7-2-trig-ratios" class="internal"><span class="title">Trigonometric ratios in a right triangle</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-7-2-Right_triangle_trig.html#ss-7-2-resetting-robotic-arm" class="internal"><span class="title">Resetting the robotic arm</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-7-2-Right_triangle_trig.html#ss-7-2-inverse-trig" class="internal"><span class="title">Inverse trigonometry in a right triangle</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-7-2-Right_triangle_trig.html#sec-7-2-Right_triangle_trig-6" class="internal"><span class="title">Do you know …</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-7-2-Right_triangle_trig.html#ex-7-2-Right_triangle_trig" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-7-3-Circle_trig.html" class="internal"><span class="codenumber">7.3</span> <span class="title">Circle trigonometry</span></a></div>
+<ul id="ptx-toc-group-sec-7-3-Circle_trig" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-7-3-Circle_trig.html#ss-7-3-ferris-wheel" class="internal"><span class="title">Riding a Ferris wheel</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-7-3-Circle_trig.html#ss-7-3-circle-defs" class="internal"><span class="title">Circle definitions of the trigonometric ratios</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-7-3-Circle_trig.html#sec-7-3-Circle_trig-4" class="internal"><span class="title">Do you know …</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-7-3-Circle_trig.html#ex-7-3-Circle_trig" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-7-4-Sine_models.html" class="internal"><span class="codenumber">7.4</span> <span class="title">Sine models</span></a></div>
+<ul id="ptx-toc-group-sec-7-4-Sine_models" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-7-4-Sine_models.html#ss-7-4-deep-breath" class="internal"><span class="title">Take a deep breath</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-7-4-Sine_models.html#ss-7-4-sine-model" class="internal"><span class="title">A sine model</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-7-4-Sine_models.html#ss-7-4-understanding-sine-model" class="internal"><span class="title">Understanding the sine model</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-7-4-Sine_models.html#sec-7-4-Sine_models-5" class="internal"><span class="title">Do you know …</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-7-4-Sine_models.html#ex-7-4-Sine_models" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter contains-active">
+<div class="toc-title-box"><a href="ch-8-Functions_and_graphs.html" class="internal"><span class="codenumber">8</span> <span class="title">Functions and graphs</span></a></div>
+<ul class="structural toc-item-list contains-active" id="ptx-toc-group-ch-8-Functions_and_graphs">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="ch-8-Functions_and_graphs-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-8-1-Function_notation.html" class="internal"><span class="codenumber">8.1</span> <span class="title">Function notation</span></a></div>
+<ul id="ptx-toc-group-sec-8-1-Function_notation" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-8-1-Function_notation.html#ss-8-1-coughing" class="internal"><span class="title">Coughing</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-8-1-Function_notation.html#ss-8-1-evaluating-vs-solving" class="internal"><span class="title">Evaluating a function vs. solving a function equation</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-8-1-Function_notation.html#ss-8-1-connecting-to-graph" class="internal"><span class="title">Connecting function notation to the graph</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-8-1-Function_notation.html#ss-8-1-big-picture" class="internal"><span class="title">The big picture</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-8-1-Function_notation.html#sec-8-1-Function_notation-6" class="internal"><span class="title">Do you know …</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-8-1-Function_notation.html#ex-8-1-Function_notation" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section contains-active">
+<div class="toc-title-box"><a href="sec-8-2-Function_families.html" class="internal"><span class="codenumber">8.2</span> <span class="title">Graphs of families of functions</span></a></div>
+<ul class="structural toc-item-list active" id="ptx-toc-group-sec-8-2-Function_families">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-8-2-Function_families.html#ss-8-2-cornhole" class="internal"><span class="title">Playing cornhole</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-8-2-Function_families.html#ss-8-2-constants" class="internal"><span class="title">Making sense of the constants</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-8-2-Function_families.html#ss-8-2-families" class="internal"><span class="title">The shape of a graph is determined by the function’s family</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-8-2-Function_families.html#ss-8-2-quadratics" class="internal"><span class="title">The quadratic function family</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-8-2-Function_families.html#ss-8-2-cubics" class="internal"><span class="title">The cubic function family</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-8-2-Function_families.html#sec-8-2-Function_families-7" class="internal"><span class="title">Do you know …</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-8-2-Function_families.html#ex-8-2-Function_families" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-8-3-Describing_graphs_functions.html" class="internal"><span class="codenumber">8.3</span> <span class="title">Describing graphs of functions</span></a></div>
+<ul id="ptx-toc-group-sec-8-3-Describing_graphs_functions" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-8-3-Describing_graphs_functions.html#ss-8-3-going-blond" class="internal"><span class="title">Going blond</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-8-3-Describing_graphs_functions.html#ss-8-3-graph-vocabulary" class="internal"><span class="title">Graph vocabulary</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-8-3-Describing_graphs_functions.html#sec-8-3-Describing_graphs_functions-4" class="internal"><span class="title">Do you know …</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-8-3-Describing_graphs_functions.html#ex-8-3-Describing_graphs_functions" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-8-4-Exp_functions.html" class="internal"><span class="codenumber">8.4</span> <span class="title">Exponential functions with base <span class="process-math">\(e\)</span></span></a></div>
+<ul id="ptx-toc-group-sec-8-4-Exp_functions" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-8-4-Exp_functions.html#ss-8-4-losing-fizz" class="internal"><span class="title">Seltzer loses its fizz</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-8-4-Exp_functions.html#ss-8-4-exp-with-e" class="internal"><span class="title">An exponential equation with <span class="process-math">\(e\)</span></span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-8-4-Exp_functions.html#ss-8-4-solving-e" class="internal"><span class="title">Solving exponential equations involving <span class="process-math">\(e\)</span></span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-8-4-Exp_functions.html#ss-8-4-e-and-ln" class="internal"><span class="title">The constant <span class="process-math">\(e\)</span> and the natural logarithm</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-8-4-Exp_functions.html#ss-8-4-gf-and-e" class="internal"><span class="title">Growth factors and base <span class="process-math">\(e\)</span></span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-8-4-Exp_functions.html#sec-8-4-Exp_functions-7" class="internal"><span class="title">Do you know …</span></a></div></li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-8-4-Exp_functions.html#ex-8-4-Exp_functions" class="internal"><span class="title">Exercises</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-backmatter">
+<div class="toc-title-box"><a href="backmatter.html" class="internal"><span class="title">Appendices</span></a></div>
+<ul id="ptx-toc-group-backmatter" class="structural toc-item-list">
+<li class="toc-item toc-appendix">
+<div class="toc-title-box"><a href="backmatter-2.html" class="internal"><span class="codenumber">A.</span> <span class="title">Practice Final Exams</span></a></div>
+<ul id="ptx-toc-group-backmatter-2" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-pfe1.html" class="internal"><span class="codenumber">A.1</span> <span class="title">Practice Final Exam 1</span></a></div>
+<ul id="ptx-toc-group-sec-pfe1" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-pfe1.html#ws-PE6A" class="internal"><span class="codenumber">A.1</span> <span class="title"></span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-pfe2.html" class="internal"><span class="codenumber">A.2</span> <span class="title">Practice Final Exam 2</span></a></div>
+<ul id="ptx-toc-group-sec-pfe2" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-pfe2.html#ws-PE6B" class="internal"><span class="codenumber">A.2</span> <span class="title"></span></a></div></li></ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-appendix">
+<div class="toc-title-box"><a href="app-templates-formulas.html" class="internal"><span class="codenumber">B.</span> <span class="title">Templates and Formulas</span></a></div>
+<ul id="ptx-toc-group-app-templates-formulas" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="app-templates-formulas-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-templates.html" class="internal"><span class="codenumber">B.1</span> <span class="title">Templates</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-formula-constants.html" class="internal"><span class="codenumber">B.2</span> <span class="title">Formulas used to find constants</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-formula-solve.html" class="internal"><span class="codenumber">B.3</span> <span class="title">Formulas used to solve specific types of equations</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-formula-finance.html" class="internal"><span class="codenumber">B.4</span> <span class="title">Formulas from finance</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul></nav></div>
+<main class="ptx-main"><div id="ptx-content" class="ptx-content">
+<section class="section" id="sec-8-2-Function_families">
+<h1 class="heading hide-type">
+<span class="type">Section</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">8.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Graphs of families of functions</span>
+</h1>
+<section class="subsection" id="ss-8-2-cornhole">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Playing cornhole</span>
+</h2>
+<div class="para" id="ss-8-2-cornhole-2">Up on the rooftop deck of The Blue Jay, a lively pub with string lights and lawn games, Gráinne and Dagan play cornhole. In the game of cornhole, players take turns pitching fabric beanbags toward an angled wooden board with a hole in it.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ss-8-2-cornhole-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="ss-8-2-cornhole-3">
+<div class="para">It’s Gráinne’s turn. The path of her beanbag follows the equation</div>
+<div class="displaymath process-math" id="ss-8-2-cornhole-3-1">
+\begin{equation*}
+h(D) = -0.07(D - 8.6)^{2} + 7.6
+\end{equation*}
+</div>
+<div class="para">where <span class="process-math">\(D\)</span> is the horizontal distance (in feet) from where Gráinne is standing and <span class="process-math">\(H=h(D)\)</span> is the vertical height of the beanbag (also in feet) as it flies towards Dagan’s board.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ss-8-2-cornhole-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="ss-8-2-cornhole-4">
+<div class="para">For example,</div>
+<div class="displaymath process-math" id="ss-8-2-cornhole-4-1">
+\begin{equation*}
+h(0)=-0.07(0-8.6)^{2}+7.6 =-0.07 \times (0-8.6) \land 2 + 7.6 =2.4228 \approx 2.4
+\end{equation*}
+</div>
+<div class="para">Since <span class="process-math">\(h(0) \approx 2.4\text{,}\)</span> Gráinne pitches the beanbag from a height of 2.4 feet. Note that</div>
+<div class="displaymath process-math" id="ss-8-2-cornhole-4-3">
+\begin{equation*}
+2.4228 \text{ feet }= 2.4228 \text{ feet}\times \frac{12 \text{ inches}}{1 \text{ foot}}= 2.4228 \times 12 = 29.07\ldots \approx 29 \text{ inches}
+\end{equation*}
+</div>
+<div class="para">is a reasonable height for her hand to start.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ss-8-2-cornhole-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="ss-8-2-cornhole-5">
+<div class="para">Let’s find a couple more values. We have</div>
+<div class="displaymath process-math" id="ss-8-2-cornhole-5-1">
+\begin{equation*}
+h(10)=-0.07(10-8.6)^{2}+7.6 =-0.07 \times (10-8.6) \land 2 + 7.6 =7.4628 \approx 7.5
+\end{equation*}
+</div>
+<div class="para">That means, when the beanbag is 10 feet away it’s at a height of 7.5 feet. Also</div>
+<div class="displaymath process-math" id="ss-8-2-cornhole-5-2">
+\begin{equation*}
+h(20)=-0.07(20-8.6)^{2}+7.6 =-0.07 \times (20-8.6) \land 2 + 7.6 =-1.4972 \approx -1.5
+\end{equation*}
+</div>
+<div class="para">Note that <span class="process-math">\(h(20)=-1.5\)</span> does not make sense in the story because we can’t have a negative height. That means her beanbag must land before it’s 20 feet away.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ss-8-2-cornhole-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="ss-8-2-cornhole-6">
+<div class="para">We have three points on the graph:</div>
+<div class="displaymath process-math" id="ss-8-2-cornhole-6-1">
+\begin{equation*}
+(0,2.4), (10,7.5), \text{ and }(20, -1.5)
+\end{equation*}
+</div>
+<div class="para">If you’re graphing by hand you’ll need additional points such as</div>
+<div class="displaymath process-math" id="ss-8-2-cornhole-6-2">
+\begin{equation*}
+(5,6.7) \text{ and }(15, 4.7)
+\end{equation*}
+</div>
+<div class="para">to see the shape of the curve.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ss-8-2-cornhole-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ss-8-2-cornhole-7">Let’s start with a graph from <span class="process-math">\(0 \le D \le 20\)</span> which we know is slightly wider than the actual realistic domain.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ss-8-2-cornhole-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="image-box" style="width: 100%; margin-left: 0%; margin-right: 0%;"><img src="generated/latex-image/tikz-8-2-cornhole-graph.svg" role="img" class="contained"></div>
+<div class="para" id="ss-8-2-cornhole-9">Gráinne’s beanbag lands on the cornhole board at 1 foot off the ground so we drew a horizontal line at <span class="process-math">\(H=1\)</span> foot. That’s where the realistic domain ends.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ss-8-2-cornhole-9" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ss-8-2-cornhole-10">We can use successive approximation (or graphing technology) to see that Gráinne’s beanbag hits the board at a distance of approximately 18.3 feet away. By the way, the bar distance for cornhole is usually much less than the competition distance of 27 feet to keep the game fun.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ss-8-2-cornhole-10" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ss-8-2-cornhole-11">Let’s zoom out on the graph to see more of the domain. As before, the red highlighted section corresponds to the realistic domain.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ss-8-2-cornhole-11" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="image-box" style="width: 100%; margin-left: 0%; margin-right: 0%;"><img src="generated/latex-image/tikz-8-2-cornhole-graph-2.svg" role="img" class="contained"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Subsection: Playing cornhole"><a tabindex="-1" href="#ss-8-2-cornhole" title="Copy heading and permalink for Subsection: Playing cornhole" aria-label="Copy heading and permalink for Subsection: Playing cornhole">🔗</a></div>
+</section>
+<section class="subsection" id="ss-8-2-constants">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Making sense of the constants</span>
+</h2>
+<div class="para" id="ss-8-2-constants-2">Now that we have the graph and some sample points, we are ready to explain what the different constants in the equation mean in the story and the graph. Notice that the high point on the graph looks like it occurs between <span class="process-math">\(D = 8\)</span> and <span class="process-math">\(D=9\)</span> feet away and at height between <span class="process-math">\(H = 7\)</span> and <span class="process-math">\(H=8\)</span> feet. It turns out that the highest point is exactly <span class="process-math">\((8.6,7.6)\text{.}\)</span> The constants 8.6 and 7.6 in the equation give us the D-coordinate and the H-coordinate of the maximum point on the graph.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ss-8-2-constants-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="image-box" style="width: 100%; margin-left: 0%; margin-right: 0%;"><img src="generated/latex-image/tikz-8-2-cornhole-vertex.svg" role="img" class="contained"></div>
+<div class="para logical" id="ss-8-2-constants-4">
+<div class="para">What does the constant -0.07 in the equation tell us? The negative sign has an important impact. The U-shape opens downward (like a frown). Let’s compare the graph of our function</div>
+<div class="displaymath process-math" id="ss-8-2-constants-4-1">
+\begin{equation*}
+h(D)=-0.07(D - 8.6)^{2} + 7.6
+\end{equation*}
+</div>
+<div class="para">to the graphs of two new closely-related functions</div>
+<div class="displaymath process-math" id="ss-8-2-constants-4-2">
+\begin{equation*}
+f(D) = -0.05(D - 8.6)^{2} + 7.6
+\end{equation*}
+</div>
+<div class="displaymath process-math" id="ss-8-2-constants-4-3">
+\begin{equation*}
+g(D) = -0.09(D - 8.6)^{2} + 7.6
+\end{equation*}
+</div>
+<div class="para">Notice that the only thing we changed in the first constant. In particular, all three graphs are U-shaped, opening down, and have maximum point of <span class="process-math">\((8.6,7.6)\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ss-8-2-constants-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="image-box" style="width: 100%; margin-left: 0%; margin-right: 0%;"><img src="generated/latex-image/ss-8-2-constants-5.svg" role="img" class="contained"></div>
+<div class="para" id="ss-8-2-constants-6">What’s different among the graphs is how wide the U-shape opens. The first constant in the equation influences that. We see the function with -0.09 has the narrowest graph, our function with -0.07 is the middle, and the function with -0.05 has the widest graph.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ss-8-2-constants-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="ss-8-2-constants-7">
+<div class="para">Lastly, we can use the distributive rule to show that</div>
+<div class="displaymath process-math" id="ss-8-2-constants-7-1">
+\begin{align*}
+h(D)&amp;= -0.07(D - 8.6)^{2} + 7.6\\
+&amp;= -0.07(D - 8.6)(D-8.6) + 7.6\\
+&amp;= -0.07(D^{2} - 8.6D -8.6D + 73.96) + 7.6\\
+&amp;= -0.07(D^{2} - 17.2D + 73.96) + 7.6\\
+&amp;= -0.07D^{2} + 1.204D - 5.1772 + 7.6\\
+&amp;= -0.07D^{2} + 1.204D + 2.4228
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ss-8-2-constants-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ss-8-2-constants-8">In this format, we see a familiar constant. The constant 2.4428 was the starting height of Gráinne’s beanbag.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ss-8-2-constants-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Subsection: Making sense of the constants"><a tabindex="-1" href="#ss-8-2-constants" title="Copy heading and permalink for Subsection: Making sense of the constants" aria-label="Copy heading and permalink for Subsection: Making sense of the constants">🔗</a></div>
+</section>
+<section class="subsection" id="ss-8-2-families">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">The shape of a graph is determined by the function’s family</span>
+</h2>
+<div class="para" id="ss-8-2-families-2">When we’re graphing functions by hand, we can plot lots of points. How do we know the shape of the curve connecting the points? Or, if you’re using graphing technology, how do you know how to set the viewing window to see all of the interesting features of the graph? It turns out that the shape depends on the function’s family.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ss-8-2-families-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ss-8-2-families-3">In this textbook, we have visited a variety of function families including constant, linear, quadratic, cubic (and other polynomials), exponential, saturation, logistic, and sine. Each family has its own shape graph.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ss-8-2-families-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ss-8-2-families-4">Let’s take a closer look at the quadratic and cubic function families. In the exercises, we explore other families.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ss-8-2-families-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Subsection: The shape of a graph is determined by the function’s family"><a tabindex="-1" href="#ss-8-2-families" title="Copy heading and permalink for Subsection: The shape of a graph is determined by the function’s family" aria-label="Copy heading and permalink for Subsection: The shape of a graph is determined by the function’s family">🔗</a></div>
+</section>
+<section class="subsection" id="ss-8-2-quadratics">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">The quadratic function family</span>
+</h2>
+<div class="para logical" id="ss-8-2-quadratics-2">
+<div class="para">The equation describing Gráinne’s pitch involves the square of the variable. Recall that</div>
+<div class="displaymath process-math" id="ss-8-2-quadratics-2-1">
+\begin{equation*}
+h(D) = -0.07(D - 8.6)^{2} + 7.6 = -0.07D^{2} + 1.204D + 2.4228
+\end{equation*}
+</div>
+<div class="para">The second format shows that the formula for the function <span class="process-math">\(h\)</span> is a quadratic equation.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ss-8-2-quadratics-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ss-8-2-quadratics-3">It turns out all functions in the quadratic family are U-shaped. No other wiggles or squiggles, just up then down (or vice versa). For example, in the cornhole game Gráinne’s beanbag followed a quadratic function. The graph looked like a downward U-shape (frown).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ss-8-2-quadratics-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ss-8-2-quadratics-4">Graphs of quadratic functions are called <em class="alert">parabolas</em>. They can also look like an upward U-shape (smile). Here are the graphs of four functions in the quadratic family. We use <span class="process-math">\(x\)</span> and <span class="process-math">\(y\)</span> as the variables because we don’t know what the actual story is.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ss-8-2-quadratics-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="image-box" style="width: 100%; margin-left: 0%; margin-right: 0%;"><img src="generated/latex-image/tikz-8-2-four-quadratics.svg" role="img" class="contained"></div>
+<div class="para logical" id="ss-8-2-quadratics-6">
+<div class="para">The equations are</div>
+<div class="displaymath process-math" id="ss-8-2-quadratics-6-1">
+\begin{align*}
+a(x)&amp;= 0.15(x+2)^{2} - 3 = 0.15x^{2} + 0.6x - 2.4\\
+b(x)&amp;= 0.12(x-1)^{2} + 3 = 0.12x^{2} - 0.24x + 3.12\\
+c(x)&amp;= -0.15(x-2)^{2} + 5 = -0.15x^{2} + 0.6x + 4.4\\
+d(x)&amp;= -0.12(x+1)^{2} - 5 = -0.12x^{2} - 0.24x - 5.12
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ss-8-2-quadratics-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ss-8-2-quadratics-7">We wrote each equation in two formats. The first shows where the max or min point is on the graph. The second shows the standard quadratic format where we can see the starting value (where the graph crosses the vertical axis).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ss-8-2-quadratics-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Subsection: The quadratic function family"><a tabindex="-1" href="#ss-8-2-quadratics" title="Copy heading and permalink for Subsection: The quadratic function family" aria-label="Copy heading and permalink for Subsection: The quadratic function family">🔗</a></div>
+</section>
+<section class="subsection" id="ss-8-2-cubics">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">The cubic function family</span>
+</h2>
+<div class="para logical" id="ss-8-2-cubics-2">
+<div class="para">Remember Pytu and his terrible cough? The function given by</div>
+<div class="displaymath process-math" id="ss-8-2-cubics-2-1">
+\begin{equation*}
+a(R) = 3.7556R + 89.8519R^{2} - 103.1R^{3}
+\end{equation*}
+</div>
+<div class="para">is in the <em class="alert">cubic</em> family because it is a polynomial equation with the highest power 3. All functions in the cubic family have graphs that look like stretched out S-shapes. Here are the graphs of four functions in the cubic family.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ss-8-2-cubics-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="image-box" style="width: 100%; margin-left: 0%; margin-right: 0%;"><img src="generated/latex-image/tikz-8-2-four-cubics.svg" role="img" class="contained"></div>
+<div class="para logical" id="ss-8-2-cubics-4">
+<div class="para">The equations are</div>
+<div class="displaymath process-math" id="ss-8-2-cubics-4-1">
+\begin{align*}
+f(x)&amp;= 0.075x^{3} + 0.51x^{2} + 0.867x\\
+g(x)&amp;= 0.075x^{3} - 0.923x^{2} + 3.782x - 1.969\\
+h(x)&amp;= 0.075x^{3} - 0.488x^{2} + 0.929x + 1.804\\
+k(x)&amp;= -0.075x^{3} - 0.158x^{2} + 0.368x + 1.417
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ss-8-2-cubics-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ss-8-2-cubics-5">Notice that the graph of <span class="process-math">\(k\)</span> has a similar shape to Pytu’s graph, it goes down, up, and then down again. That happens when the coefficient of <span class="process-math">\(x^{3}\)</span> is negative.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ss-8-2-cubics-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ss-8-2-cubics-6">The graphs of <span class="process-math">\(f\)</span> and <span class="process-math">\(h\)</span> are the opposite. They go up, down, and then up again. That happens when the coefficient of <span class="process-math">\(x^{3}\)</span> is positive. The graph of <span class="process-math">\(g\)</span> goes up, almost levels off, and then goes up again which can also happen when the coefficient of <span class="process-math">\(x^{3}\)</span> is positive. We didn’t show an example, but a cubic graph can also go down, almost level off, and then go down again which can happen when the coefficient of <span class="process-math">\(x^{3}\)</span> is negative.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ss-8-2-cubics-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="ss-8-2-cubics-7">We haven’t explained how we know where the valleys and hills in the graphs occur. That’s the sort of thing we’ll see in a calculus class! But it turns out that a cubic function can have at most one hill and one valley, as in our examples.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ss-8-2-cubics-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Subsection: The cubic function family"><a tabindex="-1" href="#ss-8-2-cubics" title="Copy heading and permalink for Subsection: The cubic function family" aria-label="Copy heading and permalink for Subsection: The cubic function family">🔗</a></div>
+</section>
+<section class="subsection" id="sec-8-2-Function_families-7">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Do you know …</span>
+</h2>
+<div class="para logical" id="sec-8-2-Function_families-7-2">
+<ol class="upper-alpha" style="list-style: ptx-marker-1;" id="sec-8-2-Function_families-7-2-1">
+<li id="sec-8-2-Function_families-7-2-1-1">
+<div class="para" id="sec-8-2-Function_families-7-2-1-1-1">What’s the shape for functions in each of the following families: constant functions, linear functions, quadratic functions, cubic functions, exponential functions, and sine functions?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-8-2-Function_families-7-2-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item A"><a tabindex="-1" href="#sec-8-2-Function_families-7-2-1-1" title="Copy heading and permalink for Item A" aria-label="Copy heading and permalink for Item A">🔗</a></div>
+</li>
+<li id="sec-8-2-Function_families-7-2-1-2">
+<div class="para" id="sec-8-2-Function_families-7-2-1-2-1">How to interpret constants from the equation in the graph and in the story?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-8-2-Function_families-7-2-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item B"><a tabindex="-1" href="#sec-8-2-Function_families-7-2-1-2" title="Copy heading and permalink for Item B" aria-label="Copy heading and permalink for Item B">🔗</a></div>
+</li>
+<li id="sec-8-2-Function_families-7-2-1-3">
+<div class="para" id="sec-8-2-Function_families-7-2-1-3-1">How to use graphing technology to compare generic graphs of functions (in the <span class="process-math">\(xy\)</span>-plane)?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-8-2-Function_families-7-2-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item C"><a tabindex="-1" href="#sec-8-2-Function_families-7-2-1-3" title="Copy heading and permalink for Item C" aria-label="Copy heading and permalink for Item C">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-8-2-Function_families-7-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-8-2-Function_families-7-3">
+<em class="alert">If you’re not sure, work the rest of the exercises and then return to these questions. Or, ask your instructor or a classmate for help.</em><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-8-2-Function_families-7-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Subsection: Do you know …"><a tabindex="-1" href="#sec-8-2-Function_families-7" title="Copy heading and permalink for Subsection: Do you know …" aria-label="Copy heading and permalink for Subsection: Do you know …">🔗</a></div>
+</section>
+<section class="exercises" id="ex-8-2-Function_families">
+<h2 class="heading hide-type">
+<span class="type">Exercises</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Exercises</span>
+</h2>
+<section class="introduction" id="ex-8-2-Function_families-2">
+<div class="para" id="ex-8-2-Function_families-2-1">Exercises 1-4 are available in a separate workbook format.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ex-8-2-Function_families-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div></section>
+<article class="exercise exercise-like" id="plumbers-function-families"><h3 class="heading"><span class="codenumber">1<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="introduction" id="plumbers-function-families-1">
+<div class="para" id="plumbers-function-families-1-1">I’m comparing the rate for plumbers using the variables <span class="process-math">\(T\)</span> for the time the plumber takes (in hours) and <span class="process-math">\(P\)</span> for the plumber’s total charge (in dollars) as a function of T. We have the following equations:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#plumbers-function-families-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="tabular-box natural-width"><table class="tabular">
+<tr>
+<td class="l m b0 r0 l0 t0 lines">James <span class="process-math">\(a(T) =50+120T\)</span>
+</td>
+<td class="l m b0 r0 l0 t0 lines">Mario <span class="process-math">\(r(T) = 90T\)</span>
+</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines">Jo <span class="process-math">\(j(T) = 45+55T\)</span>
+</td>
+<td class="l m b0 r0 l0 t0 lines">Luigi <span class="process-math">\(g(T) = 150\)</span>
+</td>
+</tr>
+</table></div>
+<div class="para" id="plumbers-function-families-1-3">Each of these functions is a <em class="alert">linear function</em>. Luigi’s function is a special case called a <em class="alert">constant function</em>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#plumbers-function-families-1-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="plumbers-function-families-1-4" class="aside aside-like born-hidden-knowl"><summary class="knowl__link"><h4 class="heading"><span class="type">Aside</span></h4></summary>
+<aside class="aside aside-like knowl__content">
+<div class="para" id="plumbers-function-families-1-4-1">Story also appears in Section 2.1 and Section 4.1<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#plumbers-function-families-1-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</aside></details>
+</div>
+<article class="task exercise-like" id="plumbers-function-families-2"><h4 class="heading"><span class="codenumber">(a)</span></h4>
+<div class="para" id="plumbers-function-families-2-1">Evaluate each function at <span class="process-math">\(T=0,3,6\)</span> and display your results in a table. Gosh, I hope the plumber doesn’t take 6 hours!!<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#plumbers-function-families-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 1.a"><a tabindex="-1" href="#plumbers-function-families-2" title="Copy heading and permalink for Task 1.a" aria-label="Copy heading and permalink for Task 1.a">🔗</a></div>
+</article>
+<article class="task exercise-like" id="plumbers-function-families-3"><h4 class="heading"><span class="codenumber">(b)</span></h4>
+<div class="para" id="plumbers-function-families-3-1">Draw all four graphs of the same set of axes for the domain <span class="process-math">\(0&lt;T&lt;6\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#plumbers-function-families-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 1.b"><a tabindex="-1" href="#plumbers-function-families-3" title="Copy heading and permalink for Task 1.b" aria-label="Copy heading and permalink for Task 1.b">🔗</a></div>
+</article>
+<article class="task exercise-like" id="plumbers-function-families-4"><h4 class="heading"><span class="codenumber">(c)</span></h4>
+<div class="para" id="plumbers-function-families-4-1">All of these linear equations fit the format <span class="process-math">\(f(T) = b + mT\text{.}\)</span> Find the values of <span class="process-math">\(b\)</span> and <span class="process-math">\(m\)</span> in each equation. Hint: if it’s missing, it’s 0.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#plumbers-function-families-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 1.c"><a tabindex="-1" href="#plumbers-function-families-4" title="Copy heading and permalink for Task 1.c" aria-label="Copy heading and permalink for Task 1.c">🔗</a></div>
+</article>
+<article class="task exercise-like" id="plumbers-function-families-5"><h4 class="heading"><span class="codenumber">(d)</span></h4>
+<div class="para" id="plumbers-function-families-5-1">Explain the impact of the constant <span class="process-math">\(b\)</span> on the graph. Hint: what is it called?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#plumbers-function-families-5-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 1.d"><a tabindex="-1" href="#plumbers-function-families-5" title="Copy heading and permalink for Task 1.d" aria-label="Copy heading and permalink for Task 1.d">🔗</a></div>
+</article>
+<article class="task exercise-like" id="plumbers-function-families-6"><h4 class="heading"><span class="codenumber">(e)</span></h4>
+<div class="para" id="plumbers-function-families-6-1">Explain the impact of the constant <span class="process-math">\(m\)</span> on the graph. Hint: what is it called?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#plumbers-function-families-6-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 1.e"><a tabindex="-1" href="#plumbers-function-families-6" title="Copy heading and permalink for Task 1.e" aria-label="Copy heading and permalink for Task 1.e">🔗</a></div>
+</article>
+<article class="task exercise-like" id="plumbers-function-families-7"><h4 class="heading"><span class="codenumber">(f)</span></h4>
+<div class="para" id="plumbers-function-families-7-1">Add the graph of <span class="process-math">\(f(T) = 200-15T\)</span> even though that wouldn’t be the pricing function for a plumber. What do you see when <span class="process-math">\(m\)</span> is negative?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#plumbers-function-families-7-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 1.f"><a tabindex="-1" href="#plumbers-function-families-7" title="Copy heading and permalink for Task 1.f" aria-label="Copy heading and permalink for Task 1.f">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Exercise 1"><a tabindex="-1" href="#plumbers-function-families" title="Copy heading and permalink for Exercise 1" aria-label="Copy heading and permalink for Exercise 1">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="deer-function-families"><h3 class="heading"><span class="codenumber">2<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="introduction" id="deer-function-families-1">
+<div class="para" id="deer-function-families-1-1">Wildlife biologists monitor populations of white-tailed deer because their browsing shapes forest regrowth, and high numbers can affect tick-borne disease and road collisions. Biologists track deer population <span class="process-math">\(D\)</span> (in deer) over time <span class="process-math">\(Y\)</span> (in years) across four locations:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#deer-function-families-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="tabular-box natural-width"><table class="tabular">
+<tr>
+<td class="l m b0 r0 l0 t0 lines">
+<em class="alert">Area A:</em> <span class="process-math">\(a(Y) = 180(0.95)^{Y}\)</span>
+</td>
+<td class="l m b0 r0 l0 t0 lines">
+<em class="alert">Area C:</em> <span class="process-math">\(c(Y) = 220(0.84)^{Y}\)</span>
+</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines">
+<em class="alert">Area B:</em> <span class="process-math">\(b(Y) = 150(1.03)^{Y}\)</span>
+</td>
+<td class="l m b0 r0 l0 t0 lines">
+<em class="alert">Area D:</em> <span class="process-math">\(d(Y) = 80(1.11)^{Y}\)</span>
+</td>
+</tr>
+</table></div>
+<div class="para" id="deer-function-families-1-3">Each of these populations is being modeled by an <em class="alert">exponential function</em>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#deer-function-families-1-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<div class="para logical" id="deer-function-families-2">
+<ol class="decimal" id="deer-function-families-2-1"></ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#deer-function-families-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Exercise 2"><a tabindex="-1" href="#deer-function-families" title="Copy heading and permalink for Exercise 2" aria-label="Copy heading and permalink for Exercise 2">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="tea-function-families"><h3 class="heading"><span class="codenumber">3<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="introduction" id="tea-function-families-1">
+<div class="para" id="tea-function-families-1-1">Udo loves relaxing with a cup of tea. He tracks the temperatures <span class="process-math">\(L\)</span> (in <span class="process-math">\(^{\circ}\text{F}\)</span>) of liquids in four scenarios over time <span class="process-math">\(M\)</span> (in minutes).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#tea-function-families-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="tabular-box natural-width"><table class="tabular">
+<tr>
+<td class="l m b0 r0 l0 t0 lines">
+<em class="alert">Liquid A:</em> <span class="process-math">\(a(M) = 210-140(.88)^{M}\)</span>
+</td>
+<td class="l m b0 r0 l0 t0 lines">
+<em class="alert">Liquid C:</em> <span class="process-math">\(c(M) = 25+140(.87)^{M}\)</span>
+</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l0 t0 lines">
+<em class="alert">Liquid B:</em> <span class="process-math">\(b(M) = 70+130(.92)^{M}\)</span>
+</td>
+<td class="l m b0 r0 l0 t0 lines">
+<em class="alert">Liquid D:</em> <span class="process-math">\(d(M) = 85-45(.91)^{M}\)</span>
+</td>
+</tr>
+</table></div>
+<div class="para" id="tea-function-families-1-3">Each of these temperatures is being modeled by an <em class="alert">saturation function</em> which is a type of <em class="alert">exponential function</em>. It might be helpful to know that on the Farhenheit temperature scale that water freezes at 32<span class="process-math">\(^{\circ}\)</span>F, water boils at 212<span class="process-math">\(^{\circ}\)</span>F, room temperature is 68-72<span class="process-math">\(^{\circ}\)</span>F, and a hot summer day is 80-100<span class="process-math">\(^{\circ}\)</span>F.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#tea-function-families-1-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<article class="task exercise-like" id="tea-function-families-2"><h4 class="heading"><span class="codenumber">(a)</span></h4>
+<div class="para" id="tea-function-families-2-1">Evaluate <span class="process-math">\(T=a(M)\text{,}\)</span> <span class="process-math">\(T=b(M)\text{,}\)</span> <span class="process-math">\(T=c(M)\text{,}\)</span> and <span class="process-math">\(T=d(M)\)</span> at <span class="process-math">\(M = 0, 4, 8\)</span> and display your answers in a table.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#tea-function-families-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 3.a"><a tabindex="-1" href="#tea-function-families-2" title="Copy heading and permalink for Task 3.a" aria-label="Copy heading and permalink for Task 3.a">🔗</a></div>
+</article>
+<article class="task exercise-like" id="tea-function-families-3"><h4 class="heading"><span class="codenumber">(b)</span></h4>
+<div class="para" id="tea-function-families-3-1">What were the initial temperatures of each liquid?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#tea-function-families-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 3.b"><a tabindex="-1" href="#tea-function-families-3" title="Copy heading and permalink for Task 3.b" aria-label="Copy heading and permalink for Task 3.b">🔗</a></div>
+</article>
+<article class="task exercise-like" id="tea-function-families-4"><h4 class="heading"><span class="codenumber">(c)</span></h4>
+<div class="para" id="tea-function-families-4-1">Which sample had the highest temperature after <span class="process-math">\(8\)</span> minutes and which had the lowest?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#tea-function-families-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 3.c"><a tabindex="-1" href="#tea-function-families-4" title="Copy heading and permalink for Task 3.c" aria-label="Copy heading and permalink for Task 3.c">🔗</a></div>
+</article>
+<article class="task exercise-like" id="tea-function-families-5"><h4 class="heading"><span class="codenumber">(d)</span></h4>
+<div class="para" id="tea-function-families-5-1">Graph all four functions on the same set of axes over the realistic domain of <span class="process-math">\(0 \le M \le 10\text{,}\)</span> choosing a vertical scale for <span class="process-math">\(T\)</span> that fits all four graphs cleanly.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#tea-function-families-5-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 3.d"><a tabindex="-1" href="#tea-function-families-5" title="Copy heading and permalink for Task 3.d" aria-label="Copy heading and permalink for Task 3.d">🔗</a></div>
+</article>
+<article class="task exercise-like" id="tea-function-families-6"><h4 class="heading"><span class="codenumber">(e)</span></h4>
+<div class="para" id="tea-function-families-6-1">Based on the graph, which liquid might be a glass of iced tea that Udo left sitting out on the patio in the summer?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#tea-function-families-6-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 3.e"><a tabindex="-1" href="#tea-function-families-6" title="Copy heading and permalink for Task 3.e" aria-label="Copy heading and permalink for Task 3.e">🔗</a></div>
+</article>
+<article class="task exercise-like" id="tea-function-families-7"><h4 class="heading"><span class="codenumber">(f)</span></h4>
+<div class="para" id="tea-function-families-7-1">Which liquid might be a mug of hot tea the Udo accidentally left out in the car during winter?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#tea-function-families-7-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 3.f"><a tabindex="-1" href="#tea-function-families-7" title="Copy heading and permalink for Task 3.f" aria-label="Copy heading and permalink for Task 3.f">🔗</a></div>
+</article>
+<article class="task exercise-like" id="tea-function-families-8"><h4 class="heading"><span class="codenumber">(g)</span></h4>
+<div class="para" id="tea-function-families-8-1">Which liquid might be in Udo’s electric kettle heating to a boil?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#tea-function-families-8-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 3.g"><a tabindex="-1" href="#tea-function-families-8" title="Copy heading and permalink for Task 3.g" aria-label="Copy heading and permalink for Task 3.g">🔗</a></div>
+</article>
+<article class="task exercise-like" id="tea-function-families-9"><h4 class="heading"><span class="codenumber">(h)</span></h4>
+<div class="para" id="tea-function-families-9-1">Which liquid might be mug of hot tea Udo left on the counter?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#tea-function-families-9-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 3.h"><a tabindex="-1" href="#tea-function-families-9" title="Copy heading and permalink for Task 3.h" aria-label="Copy heading and permalink for Task 3.h">🔗</a></div>
+</article>
+<article class="task exercise-like" id="tea-function-families-10"><h4 class="heading"><span class="codenumber">(i)</span></h4>
+<div class="para" id="tea-function-families-10-1">Each of these temperature equations can be written in the form <span class="process-math">\(T = b+ag^{M}\)</span> for some constants <span class="process-math">\(a\text{,}\)</span> <span class="process-math">\(b\text{,}\)</span> and <span class="process-math">\(g\)</span> where, as usual, <span class="process-math">\(g\)</span> is the growth factor. Determine the value of <span class="process-math">\(b\)</span> in each story and say what it represents in that story. Don’t forget the units.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#tea-function-families-10-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 3.i"><a tabindex="-1" href="#tea-function-families-10" title="Copy heading and permalink for Task 3.i" aria-label="Copy heading and permalink for Task 3.i">🔗</a></div>
+</article>
+<article class="task exercise-like" id="tea-function-families-11"><h4 class="heading"><span class="codenumber">(j)</span></h4>
+<div class="para" id="tea-function-families-11-1">What does the sign (positive or negative) of the constant <span class="process-math">\(a\)</span> tell you about the liquid?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#tea-function-families-11-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 3.j"><a tabindex="-1" href="#tea-function-families-11" title="Copy heading and permalink for Task 3.j" aria-label="Copy heading and permalink for Task 3.j">🔗</a></div>
+</article>
+<article class="task exercise-like" id="tea-function-families-12"><h4 class="heading"><span class="codenumber">(k)</span></h4>
+<div class="para" id="tea-function-families-12-1">Now graph all functions for <span class="process-math">\(-10 \le m \le 20\)</span> using the vertical scale <span class="process-math">\(0 \le T \le 230\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#tea-function-families-12-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 3.k"><a tabindex="-1" href="#tea-function-families-12" title="Copy heading and permalink for Task 3.k" aria-label="Copy heading and permalink for Task 3.k">🔗</a></div>
+</article>
+<article class="task exercise-like" id="tea-function-families-13"><h4 class="heading"><span class="codenumber">(l)</span></h4>
+<div class="para" id="tea-function-families-13-1">How can you see the value of <span class="process-math">\(b\)</span> in the graph?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#tea-function-families-13-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 3.l"><a tabindex="-1" href="#tea-function-families-13" title="Copy heading and permalink for Task 3.l" aria-label="Copy heading and permalink for Task 3.l">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Exercise 3"><a tabindex="-1" href="#tea-function-families" title="Copy heading and permalink for Exercise 3" aria-label="Copy heading and permalink for Exercise 3">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="daylight-function-families"><h3 class="heading"><span class="codenumber">4<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="introduction" id="daylight-function-families-1">
+<div class="para logical" id="daylight-function-families-1-1">
+<div class="para">Solana is modeling how daylight hours vary across the year depending on latitude and hemisphere. She measures daily hours of sunlight <span class="process-math">\(S\)</span> as a function of <span class="process-math">\(N\text{,}\)</span> the number of days since January 1, across four cities in North and South America.</div>
+<ul class="disc" id="daylight-function-families-1-1-3"></ul>
+<div class="para">The input of each sine function is in degrees.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#daylight-function-families-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<article class="task exercise-like" id="daylight-function-families-2"><h4 class="heading"><span class="codenumber">(a)</span></h4>
+<div class="para" id="daylight-function-families-2-1">Evaluate <span class="process-math">\(S=m(N)\text{,}\)</span> <span class="process-math">\(S=x(N)\text{,}\)</span> <span class="process-math">\(S=q(N)\text{,}\)</span> and <span class="process-math">\(S=b(N)\)</span> on January 1 (<span class="process-math">\(N = 0\)</span>), March 22 (<span class="process-math">\(N = 81\)</span>), June 21 (<span class="process-math">\(N = 172\)</span>), and December 21 (<span class="process-math">\(N = 355\)</span>). Make a table for the values.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#daylight-function-families-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 4.a"><a tabindex="-1" href="#daylight-function-families-2" title="Copy heading and permalink for Task 4.a" aria-label="Copy heading and permalink for Task 4.a">🔗</a></div>
+</article>
+<article class="task exercise-like" id="daylight-function-families-3"><h4 class="heading"><span class="codenumber">(b)</span></h4>
+<div class="para" id="daylight-function-families-3-1">Which city has the most hours of sunlight near June 21 and which has the most hours of sunlight near December 21? How does that connect to the location of each city? (It’s okay to look at a map.)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#daylight-function-families-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 4.b"><a tabindex="-1" href="#daylight-function-families-3" title="Copy heading and permalink for Task 4.b" aria-label="Copy heading and permalink for Task 4.b">🔗</a></div>
+</article>
+<article class="task exercise-like" id="daylight-function-families-4"><h4 class="heading"><span class="codenumber">(c)</span></h4>
+<div class="para" id="daylight-function-families-4-1">Graph all four functions on the same set of axes for <span class="process-math">\(0 \le N \le 365\text{,}\)</span> choosing a vertical scale for <span class="process-math">\(S\)</span> that clearly shows all four curves.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#daylight-function-families-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 4.c"><a tabindex="-1" href="#daylight-function-families-4" title="Copy heading and permalink for Task 4.c" aria-label="Copy heading and permalink for Task 4.c">🔗</a></div>
+</article>
+<article class="task exercise-like" id="daylight-function-families-5"><h4 class="heading"><span class="codenumber">(d)</span></h4>
+<div class="para" id="daylight-function-families-5-1">Each of these functions can be written in the form <span class="process-math">\(S = a \sin(0.986(N - 81)) + b\text{.}\)</span> Identify the values of the constant <span class="process-math">\(a\)</span> in each equation and how you can see the effect of the value of <span class="process-math">\(a\)</span> on the graph. What is this constant called? Hint: not sure? Look back at Section 6.4.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#daylight-function-families-5-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 4.d"><a tabindex="-1" href="#daylight-function-families-5" title="Copy heading and permalink for Task 4.d" aria-label="Copy heading and permalink for Task 4.d">🔗</a></div>
+</article>
+<article class="task exercise-like" id="daylight-function-families-6"><h4 class="heading"><span class="codenumber">(e)</span></h4>
+<div class="para" id="daylight-function-families-6-1">Identify the values of the constant <span class="process-math">\(b\)</span> in each equation and how you can see the effect of the value of <span class="process-math">\(b\)</span> on the graph. What is this constant called?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#daylight-function-families-6-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 4.e"><a tabindex="-1" href="#daylight-function-families-6" title="Copy heading and permalink for Task 4.e" aria-label="Copy heading and permalink for Task 4.e">🔗</a></div>
+</article>
+<article class="task exercise-like" id="daylight-function-families-7"><h4 class="heading"><span class="codenumber">(f)</span></h4>
+<div class="para" id="daylight-function-families-7-1">All of these models have the same period. What is the period, and how can you confirm using the equation?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#daylight-function-families-7-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 4.f"><a tabindex="-1" href="#daylight-function-families-7" title="Copy heading and permalink for Task 4.f" aria-label="Copy heading and permalink for Task 4.f">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Exercise 4"><a tabindex="-1" href="#daylight-function-families" title="Copy heading and permalink for Exercise 4" aria-label="Copy heading and permalink for Exercise 4">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="cornhole-function-families"><h3 class="heading"><span class="codenumber">5<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="introduction" id="cornhole-function-families-1">
+<div class="para logical" id="cornhole-function-families-1-1">
+<div class="para">Remember Gráinne and Dagan? They were playing cornhole at the Blue Jay. Suppose Dagan’s pitch is modeled by</div>
+<div class="displaymath process-math" id="cornhole-function-families-1-1-1">
+\begin{equation*}
+f(D) = -0.0825D^{2} + 1.4246D + 2.75
+\end{equation*}
+</div>
+<div class="para">where <span class="process-math">\(D\)</span> is horizontal distance (in feet) and <span class="process-math">\(H=f(D)\)</span> is height above the ground (in feet).</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#cornhole-function-families-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<article class="task exercise-like" id="cornhole-function-families-2"><h4 class="heading"><span class="codenumber">(a)</span></h4>
+<div class="para" id="cornhole-function-families-2-1">Make a table showing the values of <span class="process-math">\(f(D)\)</span> for D = <span class="process-math">\(0,2, 4,6,8,10,12,16,18\)</span> and 20. (Note: 20 is past the realistic domain.)<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#cornhole-function-families-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 5.a"><a tabindex="-1" href="#cornhole-function-families-2" title="Copy heading and permalink for Task 5.a" aria-label="Copy heading and permalink for Task 5.a">🔗</a></div>
+</article>
+<article class="task exercise-like" id="cornhole-function-families-3"><h4 class="heading"><span class="codenumber">(b)</span></h4>
+<div class="para" id="cornhole-function-families-3-1">What is the starting height of Dagan’s pitch? Report your answer in feet and also convert to inches.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#cornhole-function-families-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 5.b"><a tabindex="-1" href="#cornhole-function-families-3" title="Copy heading and permalink for Task 5.b" aria-label="Copy heading and permalink for Task 5.b">🔗</a></div>
+</article>
+<article class="task exercise-like" id="cornhole-function-families-4"><h4 class="heading"><span class="codenumber">(c)</span></h4>
+<div class="para" id="cornhole-function-families-4-1">Graph <span class="process-math">\(H=f(D)\)</span> over the domain <span class="process-math">\(0 \le D \le 20\)</span> using a vertical scale for <span class="process-math">\(H\)</span> that shows the maximum height.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#cornhole-function-families-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 5.c"><a tabindex="-1" href="#cornhole-function-families-4" title="Copy heading and permalink for Task 5.c" aria-label="Copy heading and permalink for Task 5.c">🔗</a></div>
+</article>
+<article class="task exercise-like" id="cornhole-function-families-5"><h4 class="heading"><span class="codenumber">(d)</span></h4>
+<div class="para" id="cornhole-function-families-5-1">Approximate the distance at which Dagan’s beanbag hits the board which is 1 foot off the ground.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#cornhole-function-families-5-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 5.d"><a tabindex="-1" href="#cornhole-function-families-5" title="Copy heading and permalink for Task 5.d" aria-label="Copy heading and permalink for Task 5.d">🔗</a></div>
+</article>
+<article class="task exercise-like" id="cornhole-function-families-6"><h4 class="heading"><span class="codenumber">(e)</span></h4>
+<div class="para" id="cornhole-function-families-6-1">Use your graph to approximate the maximum height of the beanbag and the distance from Dagan where that occurs. Compare that to the actual point from the equation.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#cornhole-function-families-6-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 5.e"><a tabindex="-1" href="#cornhole-function-families-6" title="Copy heading and permalink for Task 5.e" aria-label="Copy heading and permalink for Task 5.e">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Exercise 5"><a tabindex="-1" href="#cornhole-function-families" title="Copy heading and permalink for Exercise 5" aria-label="Copy heading and permalink for Exercise 5">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="study-time-function-families"><h3 class="heading"><span class="codenumber">6<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="introduction" id="study-time-function-families-1">
+<div class="para" id="study-time-function-families-1-1">Ming is curious about when his best study times are throughout the day. Every hour from 8 AM to 1 AM he completes an online cognitive test scored from 0-100. He repeats this over several days and records the average score at each time.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#study-time-function-families-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="tabular-box natural-width"><table class="tabular">
+<tr>
+<td class="l m b1 r1 l0 t0 lines"><em class="alert">Time</em></td>
+<td class="c m b1 r1 l0 t0 lines"><span class="process-math">\(8\text{ AM}\)</span></td>
+<td class="c m b1 r1 l0 t0 lines"><span class="process-math">\(9\text{ AM}\)</span></td>
+<td class="c m b1 r1 l0 t0 lines"><span class="process-math">\(10\text{ AM}\)</span></td>
+<td class="c m b1 r1 l0 t0 lines"><span class="process-math">\(11\text{ AM}\)</span></td>
+<td class="c m b1 r1 l0 t0 lines"><span class="process-math">\(12\text{ PM}\)</span></td>
+<td class="c m b1 r1 l0 t0 lines"><span class="process-math">\(1\text{ PM}\)</span></td>
+<td class="c m b1 r1 l0 t0 lines"><span class="process-math">\(2\text{ PM}\)</span></td>
+<td class="c m b1 r1 l0 t0 lines"><span class="process-math">\(3\text{ PM}\)</span></td>
+<td class="c m b1 r0 l0 t0 lines"><span class="process-math">\(4\text{ PM}\)</span></td>
+</tr>
+<tr>
+<td class="l m b1 r1 l0 t0 lines"><em class="alert"><span class="process-math">\(H\)</span></em></td>
+<td class="c m b1 r1 l0 t0 lines"><span class="process-math">\(0\)</span></td>
+<td class="c m b1 r1 l0 t0 lines"><span class="process-math">\(1\)</span></td>
+<td class="c m b1 r1 l0 t0 lines"><span class="process-math">\(2\)</span></td>
+<td class="c m b1 r1 l0 t0 lines"><span class="process-math">\(3\)</span></td>
+<td class="c m b1 r1 l0 t0 lines"><span class="process-math">\(4\)</span></td>
+<td class="c m b1 r1 l0 t0 lines"><span class="process-math">\(5\)</span></td>
+<td class="c m b1 r1 l0 t0 lines"><span class="process-math">\(6\)</span></td>
+<td class="c m b1 r1 l0 t0 lines"><span class="process-math">\(7\)</span></td>
+<td class="c m b1 r0 l0 t0 lines"><span class="process-math">\(8\)</span></td>
+</tr>
+<tr>
+<td class="l m b0 r1 l0 t0 lines"><em class="alert"><span class="process-math">\(S\)</span></em></td>
+<td class="c m b0 r1 l0 t0 lines"><span class="process-math">\(55\)</span></td>
+<td class="c m b0 r1 l0 t0 lines"><span class="process-math">\(64\)</span></td>
+<td class="c m b0 r1 l0 t0 lines"><span class="process-math">\(72\)</span></td>
+<td class="c m b0 r1 l0 t0 lines"><span class="process-math">\(77\)</span></td>
+<td class="c m b0 r1 l0 t0 lines"><span class="process-math">\(76\)</span></td>
+<td class="c m b0 r1 l0 t0 lines"><span class="process-math">\(70\)</span></td>
+<td class="c m b0 r1 l0 t0 lines"><span class="process-math">\(64\)</span></td>
+<td class="c m b0 r1 l0 t0 lines"><span class="process-math">\(62\)</span></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\(65\)</span></td>
+</tr>
+</table></div>
+<div class="tabular-box natural-width"><table class="tabular">
+<tr>
+<td class="l m b1 r1 l0 t0 lines"><em class="alert">Time</em></td>
+<td class="c m b1 r1 l0 t0 lines"><span class="process-math">\(5\text{ PM}\)</span></td>
+<td class="c m b1 r1 l0 t0 lines"><span class="process-math">\(6\text{ PM}\)</span></td>
+<td class="c m b1 r1 l0 t0 lines"><span class="process-math">\(7\text{ PM}\)</span></td>
+<td class="c m b1 r1 l0 t0 lines"><span class="process-math">\(8\text{ PM}\)</span></td>
+<td class="c m b1 r1 l0 t0 lines"><span class="process-math">\(9\text{ PM}\)</span></td>
+<td class="c m b1 r1 l0 t0 lines"><span class="process-math">\(10\text{ PM}\)</span></td>
+<td class="c m b1 r1 l0 t0 lines"><span class="process-math">\(11\text{ PM}\)</span></td>
+<td class="c m b1 r1 l0 t0 lines"><span class="process-math">\(12\text{ AM}\)</span></td>
+<td class="c m b1 r0 l0 t0 lines"><span class="process-math">\(1\text{ AM}\)</span></td>
+</tr>
+<tr>
+<td class="l m b1 r1 l0 t0 lines"><em class="alert"><span class="process-math">\(H\)</span></em></td>
+<td class="c m b1 r1 l0 t0 lines"><span class="process-math">\(9\)</span></td>
+<td class="c m b1 r1 l0 t0 lines"><span class="process-math">\(10\)</span></td>
+<td class="c m b1 r1 l0 t0 lines"><span class="process-math">\(11\)</span></td>
+<td class="c m b1 r1 l0 t0 lines"><span class="process-math">\(12\)</span></td>
+<td class="c m b1 r1 l0 t0 lines"><span class="process-math">\(13\)</span></td>
+<td class="c m b1 r1 l0 t0 lines"><span class="process-math">\(14\)</span></td>
+<td class="c m b1 r1 l0 t0 lines"><span class="process-math">\(15\)</span></td>
+<td class="c m b1 r1 l0 t0 lines"><span class="process-math">\(16\)</span></td>
+<td class="c m b1 r0 l0 t0 lines"><span class="process-math">\(17\)</span></td>
+</tr>
+<tr>
+<td class="l m b0 r1 l0 t0 lines"><em class="alert"><span class="process-math">\(S\)</span></em></td>
+<td class="c m b0 r1 l0 t0 lines"><span class="process-math">\(70\)</span></td>
+<td class="c m b0 r1 l0 t0 lines"><span class="process-math">\(74\)</span></td>
+<td class="c m b0 r1 l0 t0 lines"><span class="process-math">\(73\)</span></td>
+<td class="c m b0 r1 l0 t0 lines"><span class="process-math">\(67\)</span></td>
+<td class="c m b0 r1 l0 t0 lines"><span class="process-math">\(58\)</span></td>
+<td class="c m b0 r1 l0 t0 lines"><span class="process-math">\(49\)</span></td>
+<td class="c m b0 r1 l0 t0 lines"><span class="process-math">\(41\)</span></td>
+<td class="c m b0 r1 l0 t0 lines"><span class="process-math">\(34\)</span></td>
+<td class="c m b0 r0 l0 t0 lines"><span class="process-math">\(28\)</span></td>
+</tr>
+</table></div>
+<div class="para logical" id="study-time-function-families-1-4">
+<div class="para">Here <span class="process-math">\(S\)</span> is Ming’s average score at <span class="process-math">\(H\)</span> hours after 8 AM. Ming compares five different polynomial models for the data.</div>
+<ul class="disc" id="study-time-function-families-1-4-3"></ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#study-time-function-families-1-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<article class="task exercise-like" id="study-time-function-families-2"><h4 class="heading"><span class="codenumber">(a)</span></h4>
+<div class="para" id="study-time-function-families-2-1">According to the data, when are Ming’s best study times? That is, when are his cognitive scores the highest?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#study-time-function-families-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 6.a"><a tabindex="-1" href="#study-time-function-families-2" title="Copy heading and permalink for Task 6.a" aria-label="Copy heading and permalink for Task 6.a">🔗</a></div>
+</article>
+<article class="task exercise-like" id="study-time-function-families-3"><h4 class="heading"><span class="codenumber">(b)</span></h4>
+<div class="para" id="study-time-function-families-3-1">Evaluate <span class="process-math">\(q(H)\text{,}\)</span> <span class="process-math">\(c(H)\text{,}\)</span> <span class="process-math">\(t(H)\text{,}\)</span> <span class="process-math">\(f(H)\text{,}\)</span> and <span class="process-math">\(p(H)\)</span> at <span class="process-math">\(H = 0, 8\)</span> and <span class="process-math">\(17\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#study-time-function-families-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 6.b"><a tabindex="-1" href="#study-time-function-families-3" title="Copy heading and permalink for Task 6.b" aria-label="Copy heading and permalink for Task 6.b">🔗</a></div>
+</article>
+<article class="task exercise-like" id="study-time-function-families-4"><h4 class="heading"><span class="codenumber">(c)</span></h4>
+<div class="para" id="study-time-function-families-4-1">Compare those predictions to the recorded scores.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#study-time-function-families-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 6.c"><a tabindex="-1" href="#study-time-function-families-4" title="Copy heading and permalink for Task 6.c" aria-label="Copy heading and permalink for Task 6.c">🔗</a></div>
+</article>
+<article class="task exercise-like" id="study-time-function-families-5"><h4 class="heading"><span class="codenumber">(d)</span></h4>
+<div class="para" id="study-time-function-families-5-1">Graph the models along with the plotted data points over the realistic domain <span class="process-math">\(0 \le H \le 17\)</span> (with a vertical scale that fits the data cleanly).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#study-time-function-families-5-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 6.d"><a tabindex="-1" href="#study-time-function-families-5" title="Copy heading and permalink for Task 6.d" aria-label="Copy heading and permalink for Task 6.d">🔗</a></div>
+</article>
+<article class="task exercise-like" id="study-time-function-families-6"><h4 class="heading"><span class="codenumber">(e)</span></h4>
+<div class="para" id="study-time-function-families-6-1">What does each model predict for Ming’s best study times?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#study-time-function-families-6-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 6.e"><a tabindex="-1" href="#study-time-function-families-6" title="Copy heading and permalink for Task 6.e" aria-label="Copy heading and permalink for Task 6.e">🔗</a></div>
+</article>
+<article class="task exercise-like" id="study-time-function-families-7"><h4 class="heading"><span class="codenumber">(f)</span></h4>
+<div class="para" id="study-time-function-families-7-1">Which model best captures Ming’s afternoon slump?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#study-time-function-families-7-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 6.f"><a tabindex="-1" href="#study-time-function-families-7" title="Copy heading and permalink for Task 6.f" aria-label="Copy heading and permalink for Task 6.f">🔗</a></div>
+</article>
+<article class="task exercise-like" id="study-time-function-families-8"><h4 class="heading"><span class="codenumber">(g)</span></h4>
+<div class="para" id="study-time-function-families-8-1">Now graph the models over a wider window such as <span class="process-math">\(-6 \le H \le 23\)</span> with a vertical scale like <span class="process-math">\(-300 \le S \le 160\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#study-time-function-families-8-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 6.g"><a tabindex="-1" href="#study-time-function-families-8" title="Copy heading and permalink for Task 6.g" aria-label="Copy heading and permalink for Task 6.g">🔗</a></div>
+</article>
+<article class="task exercise-like" id="study-time-function-families-9"><h4 class="heading"><span class="codenumber">(h)</span></h4>
+<div class="para" id="study-time-function-families-9-1">Discuss why would it be unrealistic in this story to use any of these polynomial equations to predict alertness scores far outside <span class="process-math">\(0 \le H \le 17\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#study-time-function-families-9-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 6.h"><a tabindex="-1" href="#study-time-function-families-9" title="Copy heading and permalink for Task 6.h" aria-label="Copy heading and permalink for Task 6.h">🔗</a></div>
+</article>
+<article class="task exercise-like" id="study-time-function-families-10"><h4 class="heading"><span class="codenumber">(i)</span></h4>
+<div class="para" id="study-time-function-families-10-1">If we wanted to model Ming’s cognitive scores over the course of a month, what sort of functions might be involved?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#study-time-function-families-10-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 6.i"><a tabindex="-1" href="#study-time-function-families-10" title="Copy heading and permalink for Task 6.i" aria-label="Copy heading and permalink for Task 6.i">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Exercise 6"><a tabindex="-1" href="#study-time-function-families" title="Copy heading and permalink for Exercise 6" aria-label="Copy heading and permalink for Exercise 6">🔗</a></div>
+</article>
+<article class="exercise exercise-like" id="prepaid-cards-function-families"><h3 class="heading"><span class="codenumber">7<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3>
+<div class="introduction" id="prepaid-cards-function-families-1">
+<div class="para logical" id="prepaid-cards-function-families-1-1">
+<div class="para">Foung just hates carrying cash and when he uses his credit card he loses track of his budget. His solution? Start each semester with prepaid cards for things he buys regularly. He estimates what his weekly spending will be on each card and writes linear equations to estimate the balance, <span class="process-math">\(B\)</span> (in dollars) as a function of the week <span class="process-math">\(W\text{.}\)</span>
+</div>
+<ul class="disc" id="prepaid-cards-function-families-1-1-3"></ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prepaid-cards-function-families-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<article class="task exercise-like" id="prepaid-cards-function-families-2"><h4 class="heading"><span class="codenumber">(a)</span></h4>
+<div class="para" id="prepaid-cards-function-families-2-1">What is the initial value Foung puts on each card?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prepaid-cards-function-families-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 7.a"><a tabindex="-1" href="#prepaid-cards-function-families-2" title="Copy heading and permalink for Task 7.a" aria-label="Copy heading and permalink for Task 7.a">🔗</a></div>
+</article>
+<article class="task exercise-like" id="prepaid-cards-function-families-3"><h4 class="heading"><span class="codenumber">(b)</span></h4>
+<div class="para" id="prepaid-cards-function-families-3-1">How much does Foung estimate he spends each week on parking, coffee, snacks, and the express bus?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prepaid-cards-function-families-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 7.b"><a tabindex="-1" href="#prepaid-cards-function-families-3" title="Copy heading and permalink for Task 7.b" aria-label="Copy heading and permalink for Task 7.b">🔗</a></div>
+</article>
+<article class="task exercise-like" id="prepaid-cards-function-families-4"><h4 class="heading"><span class="codenumber">(c)</span></h4>
+<div class="para" id="prepaid-cards-function-families-4-1">Graph all four functions on the same set of axes over the domain <span class="process-math">\(0 &lt; W &lt; 16\)</span> (because there are approximately 16 weeks in the semester).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prepaid-cards-function-families-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 7.c"><a tabindex="-1" href="#prepaid-cards-function-families-4" title="Copy heading and permalink for Task 7.c" aria-label="Copy heading and permalink for Task 7.c">🔗</a></div>
+</article>
+<article class="task exercise-like" id="prepaid-cards-function-families-5"><h4 class="heading"><span class="codenumber">(d)</span></h4>
+<div class="para" id="prepaid-cards-function-families-5-1">Which card runs out of money first and which has the most left at the end of the term?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prepaid-cards-function-families-5-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 7.d"><a tabindex="-1" href="#prepaid-cards-function-families-5" title="Copy heading and permalink for Task 7.d" aria-label="Copy heading and permalink for Task 7.d">🔗</a></div>
+</article>
+<article class="task exercise-like" id="prepaid-cards-function-families-6"><h4 class="heading"><span class="codenumber">(e)</span></h4>
+<div class="para" id="prepaid-cards-function-families-6-1">Explain how the slope of the lines influences the graph.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prepaid-cards-function-families-6-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 7.e"><a tabindex="-1" href="#prepaid-cards-function-families-6" title="Copy heading and permalink for Task 7.e" aria-label="Copy heading and permalink for Task 7.e">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Exercise 7"><a tabindex="-1" href="#prepaid-cards-function-families" title="Copy heading and permalink for Exercise 7" aria-label="Copy heading and permalink for Exercise 7">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Exercises: Exercises"><a tabindex="-1" href="#ex-8-2-Function_families" title="Copy heading and permalink for Exercises: Exercises" aria-label="Copy heading and permalink for Exercises: Exercises">🔗</a></div>
+</section><div class="autopermalink" aria-hidden="true" data-description="Section 8.2: Graphs of families of functions"><a tabindex="-1" href="#sec-8-2-Function_families" title="Copy heading and permalink for Section 8.2: Graphs of families of functions" aria-label="Copy heading and permalink for Section 8.2: Graphs of families of functions">🔗</a></div>
+</section>
+</div>
+<div id="ptx-content-footer" class="ptx-content-footer">
+<a class="previous-button button" href="sec-8-1-Function_notation.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="top-button button" href="#" title="Top"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Top</span></a><a class="next-button button" href="sec-8-3-Describing_graphs_functions.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a>
+</div></main>
+</div>
+<div id="ptx-page-footer" class="ptx-page-footer">
+<a class="pretext-link" href="https://pretextbook.org" title="PreTeXt"><div class="logo"><svg xmlns="http://www.w3.org/2000/svg" height="100%" viewBox="338 3000 8772 6866" role="img"><title>PreTeXt logo</title><g style="stroke-width:.025in; stroke:currentColor; fill:none"><polyline points="472,3590 472,9732 " style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round; "></polyline><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,9448 A 4660 4660  0  0  1  8598  9259"></path><path style="stroke-width:174;stroke-linecap:butt;" d="M 4488,9685 A 4228 4228  0  0  0   472  9732"></path><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,3590 A 4241 4241  0  0  1  8598  3496"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,3496  A 4241 4241  0  0  1  4724  3590"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,9259  A 4507 4507  0  0  1  4724  9448"></path><polyline points="5385,4299 4062,8125" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8598,3496 8598,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="850,3496 850,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="4960,9685 4488,9685" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="3070,4582 1889,6141 3070,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="6418,4582 7600,6141 6418,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8976,3590 8976,9732" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><path style="stroke-width:174;stroke-linecap:butt;" d="M 4960,9685 A 4228 4228  0  0  1  8976  9732"></path></g></svg></div></a><a class="runestone-link" href="https://runestone.academy" title="Runestone Academy"><img class="logo" alt="Runestone Academy logo" src="data:image/png;base64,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"></a><a class="mathjax-link" href="https://www.mathjax.org" title="MathJax"><img class="logo" alt="MathJax logo" src="data:image/png;base64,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"></a>
+</div>
+</body>
+</html>
