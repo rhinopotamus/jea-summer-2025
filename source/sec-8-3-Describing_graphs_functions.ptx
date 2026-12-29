@@ -1,0 +1,854 @@
+<section>
+    <title>Describing graphs of functions</title>
+
+    <!--% There was a similar story with brewing coffee.-->
+    <subsection>
+        <title>Going blond</title>
+
+        <p>
+            One rainy afternoon, Altin decided to dye his hair blond. He set a timer as soon as he applied the dye. To get blond, the dye needed to <q>lift</q> his natural color (medium brown) and then <q>deposit</q> a golden tone. He tracked the color on a tone balance scale with zero representing a neutral tone, negative values representing cooler (washed out) tones, and positive values representing warmer tones, like the golden-blond he's hoping for. He used a scale from -10 to 10.
+        </p>
+
+        <p>
+            Altin noted that the tone of his hair color <m>C</m> is a function of time (<m>M</m> minutes) and writes <m>C = f(M)</m>. He was going to use <m>C = c(m)</m> but upper case and lower case Cs look too similar. At the start his hair color is slightly warm but, almost immediately, the color lifting begins and these chemical reasons push the tone below neutral. After a few minutes, the golden pigment begins to develop and lock in so Altin's hair color grows warmer and warmer. As the time nears the 30-minute mark, the color process levels off with a lovely warm tone.
+        </p>
+
+        <p>
+            Altin draws a graph of how his hair color is changing throughout this process and labels some key points.
+        </p>
+
+        <blockquote>
+            <image>
+                <latex-image>[xscale=0.28, yscale=0.45]
+  % Gridlines every 1 unit along M (0 to 30) and t(M) (-4 to 8)
+  \foreach \x in {0, 1, ..., 30} {
+    \draw[gray!15, very thin] (\x, -4) -- (\x, 8);
+  }
+  \foreach \y in {-4, -3, ..., 8} {
+    \draw[gray!15, very thin] (0, \y) -- (30, \y);
+  }
+
+  % Unlabeled dashed asymptote line at 7.5
+  \draw[dashed, gray!70] (0, 7.5) -- (30, 7.5);
+
+  % Axes
+  \draw[-&gt;, thick] (-0.8, 0) -- (31.2, 0) node[right] {$M$};
+  \draw[-&gt;, thick] (0, -4.6) -- (0, 8.6) node[above] {$C$};
+
+  % Tick marks every 1 unit along M (labels every 5 units to prevent crowding)
+  \foreach \x in {1, 2, ..., 30} {
+    \draw (\x, 0.18) -- (\x, -0.18);
+  }
+  \foreach \x in {5, 10, 15, 20, 25, 30} {
+    \node[below, font=\scriptsize] at (\x, -0.18) {\x};
+  }
+
+  % Tick marks and labels every 1 unit along t(M) (-4 to 8, skipping 0)
+  \foreach \y in {-4, -3, -2, -1, 1, 2, 3, 4, 5, 6, 7, 8} {
+    \draw (0.18, \y) -- (-0.18, \y) node[left, font=\scriptsize] {\y};
+  }
+
+  % Curve C=f(M)
+  \draw[blue!75!black, thick, domain=0:30, smooth, variable=\x]
+    plot (\x, {2.0 + 5.5*(1 - exp(-0.14*\x)) - 18.0*(exp(-0.22*\x) - exp(-0.65*\x))});
+
+  % Bright red dots (same size) and labels:
+  % P = t-intercept (label right of t-axis), Q = first M-intercept, R = min,
+  % S = second M-intercept, T = point at M=30 (label right below point)
+  \fill[red] (0, 2.000) circle (3.6pt) node[right, font=\scriptsize, xshift=3pt] {$P$};
+  \fill[red] (0.337, 0) circle (3.6pt) node[above right, font=\scriptsize, xshift=1pt, yshift=1pt] {$Q$};
+  \fill[red] (2.040, -3.345) circle (3.6pt) node[below, font=\scriptsize, yshift=-2pt] {$R$};
+  \fill[red] (5.426, 0) circle (3.6pt) node[above, font=\scriptsize, yshift=2pt] {$S$};
+  \fill[red] (30, 7.393) circle (3.6pt) node[below, font=\scriptsize, yshift=-2pt] {$T$};
+                </latex-image>
+            </image>
+        </blockquote>
+    </subsection>
+
+    <subsection>
+        <title>Graph Vocabulary</title>
+
+        <p>
+            Let's describe what's happening at each of the points Altin labeled on the graph and what's happening in between those points. We will have to guess values from the graph, so all the coordinates are actually approximate.
+        </p>
+
+        <p>
+            We'll use some <alert>standard graph vocabulary</alert>:
+            <ul>
+                <li>
+                    <p>
+                        The <alert> <m>y</m>-intercept</alert> (or <alert>vertical intercept</alert>) of the graph is the point where the graph crosses the vertical axis (classically called the <m>y</m>-axis). The point has first coordinate equal to 0. Sometimes people call the second coordinate the <m>y</m>-intercept (because we know the first coordinate is 0).
+                    </p>
+                </li>
+
+                <li>
+                    <p>
+                        The <alert> <m>x</m>-intercepts</alert> (or <alert>horizontal intercept</alert>) of the graph are the points where the graph crosses the horizontal axis (classically called the <m>x</m>-axis). These points have second coordinate equal to 0. Sometimes people call the first coordinate the <m>x</m>-intercept (because we know the second coordinate is 0).
+                    </p>
+                </li>
+            </ul>
+        </p>
+
+        <p>
+            In Altin's graph, the <m>y</m>-intercept is labeled P. It looks like P = <m>(0,2)</m> and so <m>f(0)=2</m>. The <m>x</m>-intercepts are labeled Q and S. It looks like Q = <m>(.5,0)</m> and S =<m>(5.5,0)</m> so <m>f(.5)=0</m> and <m>f(5.5)=0</m>. We might casually say the graph has <m>y</m>-intercept 2 and <m>x</m>-intercepts .5 and 5.5.
+        </p>
+
+        <p>
+            Here's some more graph vocabulary.
+            <ul>
+                <li>
+                    <p>
+                        A function is <alert>positive</alert> if the values are positive. On the graph, these points have a positive second coordinate, so they are above the horizontal axis.
+                    </p>
+                </li>
+
+                <li>
+                    <p>
+                        A function is <alert>negative</alert> if the values are negative. On the graph, these points have a negative second coordinate, so they are below the horizontal axis.
+                    </p>
+                </li>
+            </ul>
+        </p>
+
+        <p>
+            In Altin's graph, the function is positive from point P to point Q, which is from 0 to .5 minutes (or 0 to 30 seconds). We write <m>f(M) &gt;0</m> when <m>0 &lt;M&lt;.5</m>. For example, it looks like the point <m>(0,2)</m> is on the graph, so <m>f(0) =2&gt;0</m>. It also looks like the point <m>(.25,1.5)</m> is on the graph, so <m>f(.25)= 1.5 &gt;0</m>.
+        </p>
+
+        <p>
+            The function is also positive from point S to point T, which is from 5.5 to 30 minutes. We write <m>f(M) &gt;0</m> when <m>5.5&lt;M&lt;30</m>. Those are the times when Altin's hair color is warm. For example, it looks like the point <m>(10, 4.1)</m> is on the graph, so <m>f(10)=4.1&gt;0</m>. It also looks like the point <m>(20,7)</m> is on the graph, so <m>f(20) = 7 &gt; 0</m>.
+        </p>
+
+        <p>
+            On the other hand, the function is negative from point Q to point S, which is from .5 to 5.5 minutes. We write <m>f(M) &lt;0</m> when <m>.5 &lt; M &lt; 5.5</m>. For example, it looks like the point <m>(1,-1.8)</m> is on the graph, so <m>f(1) \approx -1.8&lt;0</m>. It also looks like the point <m>(3,-3)</m> is on the graph, so <m>f(3)=-3 &lt;0</m>.
+        </p>
+
+        <p>
+            We also have graph vocabulary to describe how Altin's hair color is changing.
+            <ul>
+                <li>
+                    <p>
+                        A function is <alert>increasing</alert> at a point if nearby larger values of the independent variable correspond to larger values of the dependent variable. On the graph, the curve goes uphill (as we look from left to right on the graph).
+                    </p>
+                </li>
+
+                <li>
+                    <p>
+                        A function is <alert>decreasing</alert> at a point if nearby larger values of the independent variable correspond to smaller values of the dependent variable. On the graph, the curve goes downhill (as we look from left to right on the graph.)
+                    </p>
+                </li>
+
+                <li>
+                    <p>
+                        A function is at a <alert>local maximum point</alert> if nearby points have smaller values of the dependent variable and it's at a <alert>local minimum point</alert> if nearby points have larger values of the dependent variable. On the graph, a local maximum point is at the top of a hill and a local minimum point is at the bottom of a valley.
+                    </p>
+                </li>
+            </ul>
+        </p>
+
+        <p>
+            In Altin's graph, the function is decreasing from point P to point R. It looks like R = <m>(2,-3.3)</m>. We say <m>f</m> is decreasing for <m>0 &lt; M &lt;2</m>. This interval is the time where the dye is <q>lifting</q> the color from Altin's hair.
+        </p>
+
+        <p>
+            The function is increasing from the point R to point T. We say <m>f</m> is increasing for <m>2 &lt; M &lt; 30</m>. This interval is the time where the dye is <q>depositing</q> the color into Altin's hair.
+        </p>
+
+        <p>
+            The point R = <m>(2,-3.3)</m> is a local minimum point. That means <m>f(2) = -3.3</m>. Notice the nearby points seem to have larger values. It's hard to see, but perhaps <m>f(2.5)=-3.2</m> and <m>f(1.5) = -3.2</m>. Yes, -3.2 is less negative, so it's slightly larger than -3.3.
+        </p>
+
+        <p>
+            In this example, the coolest Altin's hair color ever gets is -3.3 on the color tone scale. In other examples, there could be further away points with even lower values, but that doesn't happen in this example.
+        </p>
+
+        <p>
+            One last term describes how Altin's hair color levels off.
+            <ul>
+                <li>
+                    <p>
+                        A function has a <alert>horizontal asymptote</alert> if the function is essentially constant for all very large positive values (or very large negative values) of the independent variable. On the graph, the points almost fall on a horizontal line.
+                    </p>
+                </li>
+            </ul>
+        </p>
+
+        <p>
+            In Altin's graph, the color levels off at about 7.5 on the color scale for large values of time, perhaps starting at <m>M=30</m> minutes. In the graph he drew a dashed horizontal line (<m>C=7.5)</m> to show the horizontal asymptote. By the way, asymptote is pronounced <q>as-im-tote</q>. In reality, Altin followed the directions on the box of dye and washed his hair at 30 minutes which stopped the process altogether.
+        </p>
+        <!--$$ SU HERE IS THE MODEL THEY USED -->
+        <!--t(M) = 2.0 + 5.5\left(1 &#x2D; e^{&#x2D;0.14M}\right) &#x2D; %18.0\left(e^{&#x2D;0.22M} &#x2D; e^{&#x2D;0.65M}\right)-->
+        <!--$$-->
+        <p>
+            <TODO type="unknown-macro"> <!--todo: unknown macro "\input"--> <c>\input</c> </TODO>
+        </p>
+
+        <p>
+            <alert>Do you know <ellipsis/> </alert>
+            <ul>
+                <li>
+                    <p>
+                        What the <m>y</m>-intercept and <m>x</m>-intercept of the graph of a function are?
+                    </p>
+                </li>
+
+                <li>
+                    <p>
+                        How to describe a function as positive or negative and how to read where that happens from the graph?
+                    </p>
+                </li>
+
+                <li>
+                    <p>
+                        How to describe a function as increasing or decreasing and how to read where that happens from the graph?
+                    </p>
+                </li>
+
+                <li>
+                    <p>
+                        How to estimate the local maximum or minimum points on the graph of a function?
+                    </p>
+                </li>
+
+                <li>
+                    <p>
+                        Why the graph of a function has a horizontal asymptote and how to indicate it on a graph? <TODO type="unknown-macro"> <!--todo: unknown macro "\input"--> <c>\input</c> </TODO>
+                    </p>
+                </li>
+            </ul>
+        </p>
+    </subsection>
+
+    <subsection>
+        <title>Exercises</title>
+
+        <p>
+            <ol>
+                <li>
+                    <p>
+                        <!--workbook-->Ming is curious about when his best study times are throughout the day. Every hour from 8 AM to 1 AM he completes an online cognitive test scored from 0-100. He repeats this over several days and records the average score at each time. He makes a graph of <m>S=s(H)</m>, his average score at <m>H</m> hours after 8 AM. The graph is essentially putting a smooth curve through the points Ming observed.
+                    </p>
+
+                    <p>
+                        <em>Story also appears in 8.2.</em>
+                    </p>
+
+                    <blockquote>
+                        <image>
+                            <latex-image>
+  \draw[gray!30] (1.0,0) -- (1.0,8.0);
+  \draw[gray!30] (2.0,0) -- (2.0,8.0);
+  \draw[gray!30] (3.0,0) -- (3.0,8.0);
+  \draw[gray!30] (4.0,0) -- (4.0,8.0);
+  \draw[gray!30] (5.0,0) -- (5.0,8.0);
+  \draw[gray!30] (6.0,0) -- (6.0,8.0);
+  \draw[gray!30] (7.0,0) -- (7.0,8.0);
+  \draw[gray!30] (8.0,0) -- (8.0,8.0);
+  \draw[gray!30] (9.0,0) -- (9.0,8.0);
+  \draw[gray!30] (0,1.0) -- (9.0,1.0);
+  \draw[gray!30] (0,2.0) -- (9.0,2.0);
+  \draw[gray!30] (0,3.0) -- (9.0,3.0);
+  \draw[gray!30] (0,4.0) -- (9.0,4.0);
+  \draw[gray!30] (0,5.0) -- (9.0,5.0);
+  \draw[gray!30] (0,6.0) -- (9.0,6.0);
+  \draw[gray!30] (0,7.0) -- (9.0,7.0);
+  \draw[gray!30] (0,8.0) -- (9.0,8.0);
+  \draw[-&gt;] (0,0) -- (9.4,0) node[right] {$H$};
+  \draw[-&gt;] (0,0) -- (0,8.5) node[above] {$S$};
+  \draw (0.0,0.08) -- (0.0,-0.08) node[below] {0};
+  \draw (1.0,0.08) -- (1.0,-0.08) node[below] {2};
+  \draw (2.0,0.08) -- (2.0,-0.08) node[below] {4};
+  \draw (3.0,0.08) -- (3.0,-0.08) node[below] {6};
+  \draw (4.0,0.08) -- (4.0,-0.08) node[below] {8};
+  \draw (5.0,0.08) -- (5.0,-0.08) node[below] {10};
+  \draw (6.0,0.08) -- (6.0,-0.08) node[below] {12};
+  \draw (7.0,0.08) -- (7.0,-0.08) node[below] {14};
+  \draw (8.0,0.08) -- (8.0,-0.08) node[below] {16};
+  \draw (9.0,0.08) -- (9.0,-0.08) node[below] {18};
+  \draw (0.08,0.0) -- (-0.08,0.0) node[left] {0};
+  \draw (0.08,1.0) -- (-0.08,1.0) node[left] {10};
+  \draw (0.08,2.0) -- (-0.08,2.0) node[left] {20};
+  \draw (0.08,3.0) -- (-0.08,3.0) node[left] {30};
+  \draw (0.08,4.0) -- (-0.08,4.0) node[left] {40};
+  \draw (0.08,5.0) -- (-0.08,5.0) node[left] {50};
+  \draw (0.08,6.0) -- (-0.08,6.0) node[left] {60};
+  \draw (0.08,7.0) -- (-0.08,7.0) node[left] {70};
+  \draw (0.08,8.0) -- (-0.08,8.0) node[left] {80};
+  \draw[thick, blue, smooth] plot coordinates {(0.00,5.39) (0.17,5.75) (0.33,6.12) (0.50,6.47) (0.67,6.79) (0.83,7.08) (1.00,7.31) (1.17,7.50) (1.33,7.62) (1.50,7.68) (1.67,7.67) (1.83,7.61) (2.00,7.50) (2.17,7.34) (2.33,7.16) (2.50,6.97) (2.67,6.78) (2.83,6.61) (3.00,6.46) (3.17,6.35) (3.33,6.29) (3.50,6.28) (3.67,6.31) (3.83,6.39) (4.00,6.50) (4.17,6.65) (4.33,6.80) (4.50,6.96) (4.67,7.11) (4.83,7.24) (5.00,7.33) (5.17,7.37) (5.33,7.36) (5.50,7.30) (5.67,7.18) (5.83,7.00) (6.00,6.77) (6.17,6.51) (6.33,6.21) (6.50,5.88) (6.67,5.55) (6.83,5.21) (7.00,4.88) (7.17,4.56) (7.33,4.26) (7.50,3.99) (7.67,3.74) (7.83,3.53) (8.00,3.34) (8.17,3.18) (8.33,3.05) (8.50,2.94)};
+                            </latex-image>
+                        </image>
+                    </blockquote>
+
+                    <p>
+                        <ol>
+                            <li>
+                                <p>
+                                    Use the graph to approximate his score at 8 AM, 11 AM, 2 PM, 8 PM, and 1 AM. Hint: figure out the value of <m>H</m> first.
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Estimate the <m>y</m>-intercept.
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Where does the function have local maximum points? Explain what those mean in the story.
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Where does the function have a local minimum point? Explain what that means in the story.
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Where is the function decreasing? Explain what that means in the story.
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Tomorrow is Saturday and Ming is off work. He's got a lot of math homework to catch up on and also needs to study for his Chemistry exam, each of which he needs 3 hours for. He'd also like to go for a walk, listen to an audio book, and hang with his sister. How might you suggest he schedule the day?
+                                </p>
+                            </li>
+                        </ol>
+                    </p>
+                </li>
+
+                <li>
+                    <p>
+                        <!-- workbook-->Ocean tides force seawater to flow back and forth through a narrow opening into a bay. Positive values mean water is rushing into the bay, while negative values mean water is flowing out toward the ocean. This water flow can be modeled with a sine equation <!--$$s(H)=4\sin(28.99H)$$-->where
+                        <md>
+                            H = \text{time (hours since midnight)}\sim \text{indep}
+                        </md>
+                        <md>
+                            S = \text{water's speed (knots)}\sim \text{dep}
+                        </md>
+                        and the sine function is set to take inputs in degrees. Here is the graph of <m>S=s(H)</m> for <m>0&lt;H&lt;26</m>.
+                    </p>
+
+                    <p>
+                        <em>Story also appears in 6.4.</em>
+                    </p>
+
+                    <blockquote>
+                        <image>
+                            <latex-image>
+  \draw[gray!25] (0.8,-3.5) -- (0.8,3.5);
+  \draw[gray!25] (1.6,-3.5) -- (1.6,3.5);
+  \draw[gray!25] (2.4,-3.5) -- (2.4,3.5);
+  \draw[gray!25] (3.2,-3.5) -- (3.2,3.5);
+  \draw[gray!25] (4.0,-3.5) -- (4.0,3.5);
+  \draw[gray!25] (4.8,-3.5) -- (4.8,3.5);
+  \draw[gray!25] (5.6,-3.5) -- (5.6,3.5);
+  \draw[gray!25] (6.4,-3.5) -- (6.4,3.5);
+  \draw[gray!25] (7.2,-3.5) -- (7.2,3.5);
+  \draw[gray!25] (8.0,-3.5) -- (8.0,3.5);
+  \draw[gray!25] (8.8,-3.5) -- (8.8,3.5);
+  \draw[gray!25] (9.6,-3.5) -- (9.6,3.5);
+  \draw[gray!25] (10.4,-3.5) -- (10.4,3.5);
+  \draw[gray!25] (0,-3.50) -- (10.4,-3.50);
+  \draw[gray!25] (0,-2.80) -- (10.4,-2.80);
+  \draw[gray!25] (0,-2.10) -- (10.4,-2.10);
+  \draw[gray!25] (0,-1.40) -- (10.4,-1.40);
+  \draw[gray!25] (0,-0.70) -- (10.4,-0.70);
+  \draw[gray!25] (0,0.00) -- (10.4,0.00);
+  \draw[gray!25] (0,0.70) -- (10.4,0.70);
+  \draw[gray!25] (0,1.40) -- (10.4,1.40);
+  \draw[gray!25] (0,2.10) -- (10.4,2.10);
+  \draw[gray!25] (0,2.80) -- (10.4,2.80);
+  \draw[gray!25] (0,3.50) -- (10.4,3.50);
+  \draw[-&gt;, thick] (0,0) -- (10.9,0) node[right] {$H$};
+  \draw[-&gt;, thick] (0,-3.8) -- (0,3.9) node[above] {$S$};
+  \draw (0.0,0.08) -- (0.0,-0.08) node[below left] {};
+  \draw (0.8,0.08) -- (0.8,-0.08) node[below] {2};
+  \draw (1.6,0.08) -- (1.6,-0.08) node[below] {4};
+  \draw (2.4,0.08) -- (2.4,-0.08) node[below] {6};
+  \draw (3.2,0.08) -- (3.2,-0.08) node[below] {8};
+  \draw (4.0,0.08) -- (4.0,-0.08) node[below] {10};
+  \draw (4.8,0.08) -- (4.8,-0.08) node[below] {12};
+  \draw (5.6,0.08) -- (5.6,-0.08) node[below] {14};
+  \draw (6.4,0.08) -- (6.4,-0.08) node[below] {16};
+  \draw (7.2,0.08) -- (7.2,-0.08) node[below] {18};
+  \draw (8.0,0.08) -- (8.0,-0.08) node[below] {20};
+  \draw (8.8,0.08) -- (8.8,-0.08) node[below] {22};
+  \draw (9.6,0.08) -- (9.6,-0.08) node[below] {24};
+  \draw (10.4,0.08) -- (10.4,-0.08) node[below] {26};
+  \draw (0.08,-3.50) -- (-0.08,-3.50) node[left] {-5};
+  \draw (0.08,-2.80) -- (-0.08,-2.80) node[left] {-4};
+  \draw (0.08,-2.10) -- (-0.08,-2.10) node[left] {-3};
+  \draw (0.08,-1.40) -- (-0.08,-1.40) node[left] {-2};
+  \draw (0.08,-0.70) -- (-0.08,-0.70) node[left] {-1};
+  \draw (0.08,0.70) -- (-0.08,0.70) node[left] {1};
+  \draw (0.08,1.40) -- (-0.08,1.40) node[left] {2};
+  \draw (0.08,2.10) -- (-0.08,2.10) node[left] {3};
+  \draw (0.08,2.80) -- (-0.08,2.80) node[left] {4};
+  \draw (0.08,3.50) -- (-0.08,3.50) node[left] {5};
+  \draw[very thick, blue, smooth, samples=120, domain=0.01:25.99] plot (\x*0.4, {0.7*4*sin(28.99*\x)});
+                            </latex-image>
+                        </image>
+                    </blockquote>
+
+                    <p>
+                        <ol>
+                            <li>
+                                <p>
+                                    Find the <m>y</m>-intercept and explain what it means in the story.
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Estimate the <m>x</m>-intercepts over the domain shown and explain what they mean in the story. Note: those times are <q>slack tides</q>.
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Where is the function positive and where is it negative over the domain shown?
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Where is the function increasing and where is it decreasing over the domain shown?
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Approximately where are the local maximum points and where are the local minimum points over the domain shown?
+                                </p>
+                            </li>
+                        </ol>
+                    </p>
+                </li>
+
+                <li>
+                    <p>
+                        <!-- workbook -->Up on the rooftop deck of The Blue Jay, Gráinne and Dagan play cornhole. The path of Dagan's beanbag follows the equation
+                        <md>
+                            h(D) = -0.0825D^{2} + 1.4246D + 2.75
+                        </md>
+                        where <m>D</m> is the horizontal distance (in feet) from where Dagan is standing and <m>H=h(D)</m> is the vertical height of the beanbag (also in feet) as it flies towards Gráinne's board.
+                    </p>
+
+                    <p>
+                        <em>This story also appears in 8.2 #5.</em>
+                    </p>
+
+                    <p>
+                        <ol>
+                            <li>
+                                <p>
+                                    Evaluate <m>h(0)</m>, <m>h(5)</m>, and <m>h(10)</m>.
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Graph the function for <m>0 &lt; D &lt; 20</m>. If you're graphing by hand, evaluate <m>h(8)</m>, <m>h(9)</m>, <m>h(15)</m>, and <m>h(20)</m> first.
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    What is the <m>y</m>-intercept and what does it mean in the story?
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Over this domain, where is the function increasing and where is the function decreasing?
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Approximate the coordinates of the local maximum point and explain why a local maximum point makes sense in the story.
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Now graph the function for <m>-20 &lt; D &lt; 40</m> and a reasonable scale for <m>H</m>.
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Use your graph to estimate the <m>x</m>-intercepts. Note: both are outside the realistic domain.
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Where is the function positive and where is it negative?
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Use your knowledge about function families to explain why no matter how far we zoom out we will not find a local minimum point.
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Solving challenge: Use the quadratic formula to solve <m>h(D)=0</m> and confirm that your answers make sense on the zoomed out graph. Forgot the formula? It's in 3.5.
+                                </p>
+                            </li>
+                        </ol>
+                    </p>
+                </li>
+
+                <li>
+                    <p>
+                        <!-- workbook-->A flu virus has been spreading through the college dormitories. After comparing several models, we decided to model the spread of the flu with the logistic function
+                        <md>
+                            f(D)=\frac{129}{1+15 \ast .825^{D}}
+                        </md>
+                        where
+                    </p>
+
+                    <blockquote>
+                        <tabular>
+                            <row>
+                                <cell><m>D=</m> time since first cases (days) <m>\sim</m> indep</cell>
+                            </row>
+
+                            <row>
+                                <cell><m>F= f(D)</m> total number of students with the flu (students) <m>\sim</m> dep</cell>
+                            </row>
+                        </tabular>
+                    </blockquote>
+
+                    <p>
+                        <em>Story also appears in 5.5</em>
+                    </p>
+
+                    <p>
+                        <ol>
+                            <li>
+                                <p>
+                                    Evaluate <m>f(0)</m>, <m>f(30)</m>, and <m>f(60)</m>.
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Make a graph. If you're graphing by hand, evaluate <m>f(10)</m>, <m>f(20)</m>, <m>f(40)</m>, and <m>f(50)</m> first.
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    What is the <m>y</m>-intercept and what does it mean in the story?
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Explain how you can see from the graph that the function is always positive and explain why that makes sense in the story.
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Explain how you can see from the graph that the function is always increasing and explain why that makes sense in the story.
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Where does the graph have a horizontal asymptote and what does that mean in the story?
+                                </p>
+                            </li>
+                        </ol>
+                    </p>
+                </li>
+
+                <li>
+                    <p>
+                        Earlier this year Taylor tested how the speed at which she rides (<m>S</m> km/hr) determines the distance it will go on a single charge (<m>D</m> km). She found a reasonable model was
+                        <md>
+                            d(S) = -.00145S^{4} + .0319S^{3} + 12.8
+                        </md>
+                        and graphed <m>D=d(S)</m> over <m>-15 &lt; D &lt; 25</m>. The part of the graph over the realistic domain of <m>8 \le S \le 22</m> is highlighted in red.
+                    </p>
+
+                    <p>
+                        <em>Story also appears in 8.1</em>
+                    </p>
+
+                    <blockquote>
+                        <image>
+                            <latex-image>
+    \draw[gray!30, very thin] (-3.30, -3.00) -- (-3.30, 3.00);
+    \draw[gray!30, very thin] (-2.20, -3.00) -- (-2.20, 3.00);
+    \draw[gray!30, very thin] (-1.10, -3.00) -- (-1.10, 3.00);
+    \draw[gray!30, very thin] (0.00, -3.00) -- (0.00, 3.00);
+    \draw[gray!30, very thin] (1.10, -3.00) -- (1.10, 3.00);
+    \draw[gray!30, very thin] (2.20, -3.00) -- (2.20, 3.00);
+    \draw[gray!30, very thin] (3.30, -3.00) -- (3.30, 3.00);
+    \draw[gray!30, very thin] (4.40, -3.00) -- (4.40, 3.00);
+    \draw[gray!30, very thin] (5.50, -3.00) -- (5.50, 3.00);
+    \draw[gray!30, very thin] (-3.30, -3.00) -- (5.50, -3.00);
+    \draw[gray!30, very thin] (-3.30, -2.40) -- (5.50, -2.40);
+    \draw[gray!30, very thin] (-3.30, -1.80) -- (5.50, -1.80);
+    \draw[gray!30, very thin] (-3.30, -1.20) -- (5.50, -1.20);
+    \draw[gray!30, very thin] (-3.30, -0.60) -- (5.50, -0.60);
+    \draw[gray!30, very thin] (-3.30, 0.00) -- (5.50, 0.00);
+    \draw[gray!30, very thin] (-3.30, 0.60) -- (5.50, 0.60);
+    \draw[gray!30, very thin] (-3.30, 1.20) -- (5.50, 1.20);
+    \draw[gray!30, very thin] (-3.30, 1.80) -- (5.50, 1.80);
+    \draw[gray!30, very thin] (-3.30, 2.40) -- (5.50, 2.40);
+    \draw[gray!30, very thin] (-3.30, 3.00) -- (5.50, 3.00);
+    \draw[-&gt;, thick] (-3.65, 0) -- (5.95, 0) node[right] {$S$};
+    \draw[-&gt;, thick] (0, -3.35) -- (0, 3.45) node[above] {$D$};
+    \draw (-3.30, 0.07) -- (-3.30, -0.07) node[below, font=\footnotesize] {$-15$};
+    \draw (-2.20, 0.07) -- (-2.20, -0.07) node[below, font=\footnotesize] {$-10$};
+    \draw (-1.10, 0.07) -- (-1.10, -0.07) node[below, font=\footnotesize] {$-5$};
+    \draw (1.10, 0.07) -- (1.10, -0.07) node[below, font=\footnotesize] {$5$};
+    \draw (2.20, 0.07) -- (2.20, -0.07) node[below, font=\footnotesize] {$10$};
+    \draw (3.30, 0.07) -- (3.30, -0.07) node[below, font=\footnotesize] {$15$};
+    \draw (4.40, 0.07) -- (4.40, -0.07) node[below, font=\footnotesize] {$20$};
+    \draw (5.50, 0.07) -- (5.50, -0.07) node[below, font=\footnotesize] {$25$};
+    \draw (0.07, -3.00) -- (-0.07, -3.00) node[left, font=\footnotesize] {$-50$};
+    \draw (0.07, -2.40) -- (-0.07, -2.40) node[left, font=\footnotesize] {$-40$};
+    \draw (0.07, -1.80) -- (-0.07, -1.80) node[left, font=\footnotesize] {$-30$};
+    \draw (0.07, -1.20) -- (-0.07, -1.20) node[left, font=\footnotesize] {$-20$};
+    \draw (0.07, -0.60) -- (-0.07, -0.60) node[left, font=\footnotesize] {$-10$};
+    \draw (0.07, 0.60) -- (-0.07, 0.60) node[left, font=\footnotesize] {$10$};
+    \draw (0.07, 1.20) -- (-0.07, 1.20) node[left, font=\footnotesize] {$20$};
+    \draw (0.07, 1.80) -- (-0.07, 1.80) node[left, font=\footnotesize] {$30$};
+    \draw (0.07, 2.40) -- (-0.07, 2.40) node[left, font=\footnotesize] {$40$};
+    \draw (0.07, 3.00) -- (-0.07, 3.00) node[left, font=\footnotesize] {$50$};
+    \draw[blue, thick] plot coordinates {(-2.41,-3.00) (-2.35,-2.71) (-2.30,-2.44) (-2.24,-2.19) (-2.18,-1.95) (-2.13,-1.72) (-2.07,-1.51) (-2.01,-1.31) (-1.96,-1.12) (-1.90,-0.95) (-1.84,-0.79) (-1.79,-0.64) (-1.73,-0.50) (-1.67,-0.37) (-1.62,-0.25) (-1.56,-0.13) (-1.50,-0.03) (-1.45,0.06) (-1.39,0.15) (-1.33,0.22) (-1.28,0.29) (-1.22,0.36) (-1.16,0.42) (-1.11,0.47) (-1.05,0.51) (-0.99,0.56) (-0.94,0.59) (-0.88,0.62) (-0.82,0.65) (-0.77,0.67) (-0.71,0.69) (-0.65,0.71) (-0.60,0.72) (-0.54,0.74) (-0.48,0.75) (-0.43,0.75) (-0.37,0.76) (-0.31,0.76) (-0.26,0.76) (-0.20,0.77) (-0.14,0.77) (-0.09,0.77) (-0.03,0.77) (0.03,0.77) (0.08,0.77) (0.14,0.77) (0.20,0.77) (0.25,0.77) (0.31,0.77) (0.37,0.78) (0.42,0.78) (0.48,0.79) (0.54,0.79) (0.59,0.80) (0.65,0.81) (0.71,0.82) (0.76,0.83) (0.82,0.85) (0.88,0.87) (0.93,0.89) (0.99,0.91) (1.04,0.93) (1.10,0.95) (1.16,0.98) (1.21,1.01) (1.27,1.04) (1.33,1.07) (1.38,1.11) (1.44,1.15) (1.50,1.19) (1.55,1.23) (1.61,1.27) (1.67,1.31) (1.72,1.36) (1.78,1.41) (1.84,1.46) (1.89,1.51) (1.95,1.56) (2.01,1.62) (2.06,1.67) (2.12,1.73) (2.18,1.79) (2.23,1.85) (2.29,1.91) (2.35,1.97) (2.40,2.03) (2.46,2.08) (2.52,2.14) (2.57,2.20) (2.63,2.26) (2.69,2.32) (2.74,2.38) (2.80,2.43) (2.86,2.49) (2.91,2.54) (2.97,2.59) (3.03,2.64) (3.08,2.68) (3.14,2.72) (3.20,2.76) (3.25,2.80) (3.31,2.83) (3.37,2.86) (3.42,2.88) (3.48,2.90) (3.54,2.91) (3.59,2.92) (3.65,2.92) (3.71,2.91) (3.76,2.90) (3.82,2.88) (3.88,2.85) (3.93,2.82) (3.99,2.77) (4.05,2.72) (4.10,2.66) (4.16,2.59) (4.22,2.50) (4.27,2.41) (4.33,2.31) (4.39,2.19) (4.44,2.06) (4.50,1.92) (4.56,1.76) (4.61,1.60) (4.67,1.41) (4.73,1.21) (4.78,1.00) (4.84,0.77) (4.90,0.52) (4.95,0.26) (5.01,-0.02) (5.07,-0.32) (5.12,-0.64) (5.18,-0.98) (5.24,-1.34) (5.29,-1.72) (5.35,-2.13) (5.41,-2.55) (5.46,-3.00)};
+    \draw[red, ultra thick] plot coordinates {(1.76,1.39) (1.81,1.44) (1.86,1.48) (1.92,1.53) (1.97,1.58) (2.02,1.63) (2.07,1.68) (2.13,1.74) (2.18,1.79) (2.23,1.84) (2.28,1.90) (2.33,1.95) (2.39,2.01) (2.44,2.06) (2.49,2.12) (2.54,2.17) (2.60,2.23) (2.65,2.28) (2.70,2.33) (2.75,2.38) (2.80,2.44) (2.86,2.48) (2.91,2.53) (2.96,2.58) (3.01,2.62) (3.07,2.67) (3.12,2.71) (3.17,2.74) (3.22,2.78) (3.27,2.81) (3.33,2.84) (3.38,2.86) (3.43,2.88) (3.48,2.90) (3.53,2.91) (3.59,2.92) (3.64,2.92) (3.69,2.91) (3.74,2.90) (3.80,2.89) (3.85,2.87) (3.90,2.84) (3.95,2.80) (4.00,2.76) (4.06,2.71) (4.11,2.65) (4.16,2.58) (4.21,2.51) (4.27,2.42) (4.32,2.33) (4.37,2.22) (4.42,2.11) (4.47,1.98) (4.53,1.85) (4.58,1.70) (4.63,1.54) (4.68,1.37) (4.74,1.18) (4.79,0.98) (4.84,0.77)};
+                            </latex-image>
+                        </image>
+                    </blockquote>
+
+                    <p>
+                        <ol>
+                            <li>
+                                <p>
+                                    Identify the <m>x</m> and <m>y</m>-intercepts. Which are in the realistic domain? Explain what those mean in the story.
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    According to the graph, where is the function positive and where is it negative?
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Where is the one local maximum point? What does this represent in the story?
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Where is the function increasing and where is it decreasing? Note: although it almost levels off around the <m>y</m>-intercept, in fact the function is increasing throughout one side of the local maximum and decreasing on the other.
+                                </p>
+                            </li>
+                        </ol>
+                    </p>
+                </li>
+
+                <li>
+                    <p>
+                        Foung bought a prepaid card for parking. He estimated what his weekly spending on parking would be for the semester and wrote a linear equation to estimate the balance, <m>B</m> (in dollars) as a function of the week <m>W</m>. Foung's equation was
+                        <md>
+                            p(W) = -20W + 500
+                        </md>
+                        <em>Story also appears in 8.2</em>
+                        <ol>
+                            <li>
+                                <p>
+                                    How much did Foung initial put on the prepaid card and how much did he estimate he would spend each week? Don't forget the units.
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Find the <m>x</m>-intercept and <m>y</m>-intercept of the graph of <m>p</m> using the equation. Hint: you can solve exactly because it's a linear equation. See Section 3.1 if you need some review.
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Draw the graph for <m>-5&lt;W&lt;20</m>. Highlight the portion of the graphs that's in the reasonable domain.
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Where is the function positive and where is it negative?
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    What would negative values on the card mean?
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Is the function always increasing or always decreasing? Which constant in the equation tells you that?
+                                </p>
+                            </li>
+                        </ol>
+                    </p>
+                </li>
+
+                <li>
+                    <p>
+                        Wildlife biologists monitor populations of white-tailed deer and write an equation describing how the deer population <m>D</m> (in deer) changes over time <m>Y</m> (in years). The biologists are particularly concerned about one population that is shrinking rapidly from factors such as severe winters (which lead to food shortages) and increased predator presence. They model the situation with the function
+                        <md>
+                            c(Y) = 220(0.84)^{Y}
+                        </md>
+                        They named the function <m>c</m> because the deer are in what they called Area C.
+                    </p>
+
+                    <p>
+                        <em>Story also appears in 8.2</em>
+                        <ol>
+                            <li>
+                                <p>
+                                    Draw a graph of <m>D=c(Y)</m> for <m>-5 &lt; Y &lt; 30</m>. Use a vertical scale of <m>0&lt;D&lt;500</m>. Highlight a realistic domain (up to maybe 30 years is fine).
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    What is the <m>y</m>-intercept of the graph and what does it mean in the story?
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Explain how you can see the function is always positive and always decreasing?
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    It might look like there's an <m>x</m>-intercept, but the graph never crosses the horizontal (<m>Y</m>) axis. Instead, there's a horizontal asymptote. What is the value of the asymptote?
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Solving challenge: When does the model say there will be less than one deer? Hint: it's an exponential equation. Use the log-divides formula from Section 3.4.
+                                </p>
+                            </li>
+                        </ol>
+                    </p>
+                </li>
+
+                <li>
+                    <p>
+                        Udo loves relaxing with a cup of tea. He turns on the electric kettle to heat up the water. He tracks the temperatures <m>T</m> (in <m>^{\circ}</m>F) of the water over time <m>M</m> (in minutes) to get the equation
+                        <md>
+                            t(M) = 210-140(.88)^{M}
+                        </md>
+                    </p>
+
+                    <p>
+                        <em>Story also appears in 8.2</em>
+                        <ol>
+                            <li>
+                                <p>
+                                    Draw a graph of <m>T=t(M)</m> for <m>-10 &lt;M&lt;20</m> and highlight the portion of the graph in the realistic domain.
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Evaluate the function to find the <m>y</m>-intercept and explain what it means in the story.
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Estimate the value of the <m>x</m>-intercept and discuss why it's not realistic.
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Where is the function positive and where is the function negative?
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Where is the function increasing and where is the function decreasing? Explain why this makes sense in the story
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    The graph has a horizontal asymptote. What is the value and what does that mean in the story?
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Solving challenge: Find the value of the <m>x</m>-intercept. Hint: it's an saturation equation. Use the log-divides formula from Section 3.4.
+                                </p>
+                            </li>
+                        </ol>
+                    </p>
+                </li>
+            </ol>
+        </p>
+
+        <p>
+            <alert>When you're done <ellipsis/> </alert>
+        </p>
+
+        <p>
+            <ul>
+                <li>
+                    <p>
+                        Don't forget to check your answers with those in the back of the textbook.
+                    </p>
+                </li>
+
+                <li>
+                    <p>
+                        Not sure if your answers are close enough? Compare with a classmate or ask the instructor.
+                    </p>
+                </li>
+
+                <li>
+                    <p>
+                        Getting the wrong answers or stuck on a problem? Re-read the section and try the problem again. If you're still stuck, work with a classmate or go to your instructor's office hours.
+                    </p>
+                </li>
+
+                <li>
+                    <p>
+                        It's normal to find some parts of some problems difficult, but if all the problems are giving you grief, be sure to talk with your instructor or advisor about it. They might be able to suggest strategies or support services that can help you succeed.
+                    </p>
+                </li>
+
+                <li>
+                    <p>
+                        Make a list of key ideas or processes to remember from the section. The <q>Do you know?</q> questions can be a good starting point.
+                    </p>
+                </li>
+            </ul>
+        </p>
+    </subsection>
+</section>

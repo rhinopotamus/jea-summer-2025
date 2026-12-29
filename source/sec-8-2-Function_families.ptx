@@ -1,0 +1,1203 @@
+<section>
+    <title>Graphs of families of functions</title>
+
+    <subsection>
+        <title>Playing cornhole</title>
+
+        <p>
+            Up on the rooftop deck of The Blue Jay<ndash/> a lively pub with string lights and lawn games, Gráinne and Dagan play cornhole. In the game of cornhole, players take turns pitching fabric beanbags toward an angled wooden board with a hole in it.<!-- (beanbags in the hole count 3 points; beanbags on the board count 1).-->
+        </p>
+
+        <p>
+            It's Gráinne's turn. The path of her beanbag follows the equation
+            <md>
+                h(D) = -.07(D - 8.6)^{2} + 7.6
+            </md>
+            where <m>D</m> is the horizontal distance (in feet) from where Gráinne is standing and <m>H=h(D)</m> is the vertical height of the beanbag (also in feet) as it flies towards Dagan's board.
+        </p>
+
+        <p>
+            For example,
+            <md>
+                h(0)=-.07(0-8.6)^{2}+7.6 =-.07 \times (0-8.6) \land 2 + 7.6 =2.4228 \approx 2.4
+            </md>
+            Since <m>h(0) \approx 2.4</m>, Gráinne pitches the beanbag from a height of 2.4 feet. Note that
+            <md>
+                2.4228 \text{ feet }= 2.4228 \text{ feet}\times \frac{12 \text{ inches}}{1 \text{ foot}}= 2.4228 \times 12 = 29.07... \approx 29 \text{ inches}
+            </md>
+            is a reasonable height for her hand to start.
+        </p>
+
+        <p>
+            Let's find a couple more values. We have
+            <md>
+                h(10)=-.07(10-8.6)^{2}+7.6 =-.07 \times (10-8.6) \land 2 + 7.6 =7.4628 \approx 7.5
+            </md>
+            That means, when the beanbag is 10 feet away it's at a height of 7.5 feet. Also
+            <md>
+                h(20)=-.07(20-8.6)^{2}+7.6 =-.07 \times (20-8.6) \land 2 + 7.6 =-1.4972 \approx -1.5
+            </md>
+            Note that <m>h(20)=-1.5</m> does not make sense in the story because we can't have a negative height. That means her beanbag must land before it's 20 feet away.
+        </p>
+
+        <p>
+            We have three points on the graph:
+            <md>
+                (0,2.4), (10,7.5), \text{ and }(20, -1.5)
+            </md>
+            If you're graphing by hand you'll need additional points such as
+            <md>
+                (5,6.7) \text{ and }(15, 4.7)
+            </md>
+            to see the shape of the curve.
+        </p>
+
+        <p>
+            Let's start with a graph from <m>0 \le D \le 20</m> which we know is slightly wider than the actual realistic domain.
+        </p>
+
+        <blockquote>
+            <image>
+                <latex-image>[xscale=0.42, yscale=0.65]
+  \draw[-&gt;] (-0.6, 0) -- (21.5, 0) node[right] {$D$ (ft)};
+  \draw[-&gt;] (0, -2.2) -- (0, 8.2) node[above] {$H$ (ft)};
+
+  % Faint vertical grid lines and tick marks at every integer 1..20 along D
+  \foreach \x in {1, 2, ..., 20} {
+    \draw[gray!15] (\x, -2.2) -- (\x, 8.2);
+    \draw (\x, 0.12) -- (\x, -0.12);
+  }
+
+  % Major grid lines and tick marks counting by 2s along D
+  \foreach \x in {0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20} {
+    \draw[gray!30] (\x, -2.2) -- (\x, 8.2);
+    \draw (\x, 0.18) -- (\x, -0.18);
+  }
+
+  % Axis labels along D (excluding 0)
+  \foreach \x in {2, 4, 6, 8, 10, 12, 14, 16, 18, 20} {
+    \draw (\x, -0.18) node[below, font=\small] {\x};
+  }
+
+  % Horizontal grid lines and labels along H
+  \foreach \y in {-2, -1, 1, 2, 3, 4, 5, 6, 7, 8} {
+    \draw[gray!25] (-0.6, \y) -- (21.5, \y);
+    \draw (0.14, \y) -- (-0.14, \y) node[left, font=\small] {\y};
+  }
+
+  % Threshold line H = 1
+  \draw[dashed, gray] (-0.6, 1) -- (21.5, 1) node[right, font=\small] {$H = 1$};
+
+  % Full curve for 0 &lt;= D &lt;= 20 (kept thin in blue)
+  \draw[blue!70!black, thin, domain=0:20, smooth, variable=\x]
+    plot (\x, {-0.070*(\x - 8.6)^2 + 7.6});
+
+  % Red highlight where D &gt; 0 and H &gt; 1 (on 0 &lt; D &lt;= 18.3101, extra thick)
+  \draw[red, line width=2.8pt, domain=0.01:18.3101, smooth, variable=\x]
+    plot (\x, {-0.070*(\x - 8.6)^2 + 7.6});
+
+  % Labeled points at D = 0, 5, 10, 15, 20 (H rounded to 1 decimal place, all in black)
+  \fill[black] (0, 2.4228) circle (4pt) node[black, left, xshift=-3pt, font=\small] {$(0, 2.4)$};
+  \fill[black] (5, 6.6928) circle (4pt) node[black, above left, font=\small] {$(5, 6.7)$};
+  \fill[black] (10, 7.4628) circle (4pt) node[black, above right, font=\small] {$(10, 7.5)$};
+  \fill[black] (15, 4.7328) circle (4pt) node[black, above right, font=\small] {$(15, 4.7)$};
+  \fill[black] (20, -1.4972) circle (4pt) node[black, below right, font=\small] {$(20, -1.5)$};
+                </latex-image>
+            </image>
+        </blockquote>
+
+        <p>
+            Gráinne's beanbag lands on the cornhole board at 1 foot off the ground so we drew a horizontal line at <m>H=1</m> foot. That's where the realistic domain ends.
+        </p>
+
+        <p>
+            We can use successive approximation (or graphing technology) to see that Gráinne's beanbag hits the board at a distance of approximately 18.3 feet away. By the way, the bar distance for cornhole is usually much less than the competition distance of 27 feet to keep the game fun.
+        </p>
+
+        <p>
+            Let's zoom out on the graph to see more of the domain. As before, the red highlighted section corresponds to the realistic domain.
+        </p>
+
+        <blockquote>
+            <blockquote>
+                <image>
+                    <latex-image>[xscale=0.24, yscale=0.24]
+  \draw[-&gt;] (-11.5, 0) -- (27.5, 0) node[right] {$D$ (ft)};
+  \draw[-&gt;] (0, -15.5) -- (0, 11.5) node[above] {$H$ (ft)};
+
+  % Faint vertical grid lines and minor ticks every 1 unit along D (no tick at 0)
+  \foreach \x in {-10, -9, ..., -1, 1, 2, ..., 25} {
+    \draw[gray!15] (\x, -15.5) -- (\x, 11.5);
+    \draw (\x, 0.3) -- (\x, -0.3);
+  }
+
+  % Major grid lines and labeled ticks counting by 5s along D (no tick at 0)
+  \foreach \x in {-10, -5, 5, 10, 15, 20, 25} {
+    \draw[gray!30] (\x, -15.5) -- (\x, 11.5);
+    \draw (\x, 0.5) -- (\x, -0.5) node[below, font=\small] {\x};
+  }
+
+  % Faint horizontal grid lines and tick marks at every integer along H from -15 to 10 (no tick at 0)
+  \foreach \y in {-15, -14, ..., -1, 1, 2, ..., 10} {
+    \draw[gray!12] (-11.5, \y) -- (27.5, \y);
+    \draw (0.3, \y) -- (-0.3, \y);
+  }
+
+  % Labeled ticks counting by 5s along H from -15 to 10 (no tick at 0)
+  \foreach \y in {-15, -10, -5, 5, 10} {
+    \draw[gray!30] (-11.5, \y) -- (27.5, \y);
+    \draw (0.45, \y) -- (-0.45, \y) node[left, font=\small] {\y};
+  }
+
+  % Dotted threshold line H = 1
+  \draw[dotted, gray, thick] (-11.5, 1) -- (27.5, 1) node[right, font=\small] {$H = 1$};
+
+  % Full curve clipped at H = -15 on [-10, 25] (thin blue)
+  \begin{scope}
+    \clip (-11.5, -15) rectangle (27.5, 11.5);
+    \draw[blue!70!black, thin, domain=-10:25, smooth, variable=\x]
+      plot (\x, {-0.070*(\x - 8.6)^2 + 7.6});
+  \end{scope}
+
+  % Thicker red highlight starting at (0, 2.4) and ending where curve crosses H = 1 (D = 18.3101)
+  \draw[red, line width=2.8pt, domain=0:18.3101, smooth, variable=\x]
+    plot (\x, {-0.070*(\x - 8.6)^2 + 7.6});
+                    </latex-image>
+                </image>
+            </blockquote>
+        </blockquote>
+    </subsection>
+
+    <subsection>
+        <title>Making sense of the constants</title>
+
+        <p>
+            Now that we have the graph and some sample points, we are ready to explain what the different constants in the equation mean in the story and the graph. Notice that the high point on the graph looks like it occurs between <m>D = 8</m> and <m>D=9</m> feet away and at height between <m>H = 7</m> and <m>H=8</m> feet. It turns out that the highest point is exactly <m>(8.6,7.6)</m>. The constants 8.6 and 7.6 in the equation give us the D-coordinate and the H-coordinate of the maximum point on the graph.
+        </p>
+
+        <blockquote>
+            <image>
+                <latex-image>[xscale=0.35, yscale=0.35]
+  \draw[-&gt;] (-1.5, 0) -- (22, 0) node[right] {$D$ (ft)};
+  \draw[-&gt;] (0, -2.3) -- (0, 8.8) node[above] {$H$ (ft)};
+
+  % Faint vertical grid lines for every 1 unit along D (0 to 20)
+  \foreach \x in {1, 2, ..., 20} {
+    \draw[gray!15] (\x, -2.3) -- (\x, 8.8);
+  }
+
+  % Odd D values: tick mark only (no label)
+  \foreach \x in {1, 3, 5, 7, 9, 11, 13, 15, 17, 19} {
+    \draw (\x, 0.22) -- (\x, -0.22);
+  }
+
+  % Even D values: tick mark and label
+  \foreach \x in {2, 4, 6, 8, 10, 12, 14, 16, 18, 20} {
+    \draw[gray!25] (\x, -2.3) -- (\x, 8.8);
+    \draw (\x, 0.35) -- (\x, -0.35) node[below, font=\small] {\x};
+  }
+
+  % Faint horizontal grid lines and tick marks + labels counting by 1, 2, 3, ... along H from -2 to 8 (no tick/label at 0)
+  \foreach \y in {-2, -1, 1, 2, 3, 4, 5, 6, 7, 8} {
+    \draw[gray!12] (-1.5, \y) -- (22, \y);
+    \draw (0.3, \y) -- (-0.3, \y) node[left, font=\small] {\y};
+  }
+
+  % Dotted threshold line H = 1
+  \draw[dotted, gray, thick] (-1.5, 1) -- (22, 1) node[right, font=\small] {$H = 1$};
+
+  % Full curve for 0 &lt; D &lt; 20 (thin blue), clipped to H in [-2, 8]
+  \begin{scope}
+    \clip (-1.5, -2) rectangle (22, 8);
+    \draw[blue!70!black, thin, domain=0:20, smooth, variable=\x]
+      plot (\x, {-0.070*(\x - 8.6)^2 + 7.6});
+  \end{scope}
+
+  % Thicker red highlight starting at D = 0 and ending where curve crosses H = 1 (D = 18.3101)
+  \draw[red, line width=2.8pt, domain=0:18.3101, smooth, variable=\x]
+    plot (\x, {-0.070*(\x - 8.6)^2 + 7.6});
+
+  % Black dashed lines from (8.6, 7.6) to each axis
+  \draw[black, dashed] (8.6, 7.6) -- (8.6, 0);
+  \draw[black, dashed] (8.6, 7.6) -- (0, 7.6);
+
+  % Larger highlighted maximum point at (8.6, 7.6)
+  \fill[black] (8.6, 7.6) circle (6pt) node[above, yshift=5pt, font=\small] {$(8.6, 7.6)$};
+                </latex-image>
+            </image>
+        </blockquote>
+
+        <p>
+            What does the constant -.07 in the equation tell us? The negative sign has an important impact. The U-shape opens downward (like a frown). Let's compare the graph of our function
+            <md>
+                h(D)=-.07(D - 8.6)^{2} + 7.6
+            </md>
+            to the graphs of two new closely-related functions
+            <md>
+                f(D) = -.05(D - 8.6)^{2} + 7.6
+            </md>
+            <md>
+                g(D) = -.09(D - 8.6)^{2} + 7.6
+            </md>
+            Notice that the only thing we changed in the first constant. In particular, all three graphs are U-shaped, opening down, and have maximum point of <m>(8.6,7.6)</m>.
+        </p>
+
+        <blockquote>
+            <image>
+                <latex-image>[xscale=0.24, yscale=0.24]
+  \draw[-&gt;] (-11.5, 0) -- (27.5, 0) node[right] {$D$ (ft)};
+  \draw[-&gt;] (0, -24.5) -- (0, 11.5) node[above] {$H$ (ft)};
+
+  % Faint vertical grid lines and minor ticks every 1 unit along D (no tick at 0)
+  \foreach \x in {-10, -9, ..., -1, 1, 2, ..., 25} {
+    \draw[gray!15] (\x, -24.5) -- (\x, 11.5);
+    \draw (\x, 0.3) -- (\x, -0.3);
+  }
+
+  % Major grid lines and labeled ticks counting by 5s along D (no tick at 0)
+  \foreach \x in {-10, -5, 5, 10, 15, 20, 25} {
+    \draw[gray!30] (\x, -24.5) -- (\x, 11.5);
+    \draw (\x, 0.5) -- (\x, -0.5) node[below, font=\small] {\x};
+  }
+
+  % Faint horizontal grid lines along H
+  \foreach \y in {-24, -23, ..., -1, 1, 2, ..., 10} {
+    \draw[gray!12] (-11.5, \y) -- (27.5, \y);
+  }
+
+  % Labeled ticks counting by 5s along H (no tick at 0)
+  \foreach \y in {-20, -15, -10, -5, 5, 10} {
+    \draw[gray!30] (-11.5, \y) -- (27.5, \y);
+    \draw (0.4, \y) -- (-0.4, \y) node[left, font=\small] {\y};
+  }
+
+  % h(D): blue (middle at D = 25: H = -11.227)
+  \draw[blue!70!black, thick, domain=-10:25, smooth, variable=\x]
+    plot (\x, {-0.070*(\x - 8.6)^2 + 7.6})
+    node[right, font=\small] {$h(D) = -.07(D - 8.6)^2 + 7.6$};
+
+  % f(D): black (highest at D = 25: H = -5.848)
+  \draw[black, thick, domain=-10:25, smooth, variable=\x]
+    plot (\x, {-0.05*(\x - 8.6)^2 + 7.6})
+    node[right, font=\small] {$f(D) = -.05(D - 8.6)^2 + 7.6$};
+
+  % g(D): red (lowest at D = 25: H = -16.606)
+  \draw[red, thick, domain=-10:25, smooth, variable=\x]
+    plot (\x, {-0.09*(\x - 8.6)^2 + 7.6})
+    node[right, font=\small] {$g(D) = -.09(D - 8.6)^2 + 7.6$};
+                </latex-image>
+            </image>
+        </blockquote>
+
+        <p>
+            What's different among the graphs is how wide the U-shape opens. The first constant in the equation influences that. We see the function with -.09 has the narrowest graph, our function with -.07 is the middle, and the function with -.05 has the widest graph.
+        </p>
+
+        <p>
+            Lastly, we can use the distributive rule to show that
+            <md alignment="align">
+                <mrow>h(D)&amp;= -.07(D - 8.6)^{2} + 7.6</mrow>
+                <mrow>&amp;= -.07(D - 8.6)(D-8.6) + 7.6</mrow>
+                <mrow>&amp;= -.07(D^{2} - 8.6D -8.6D + 73.96) + 7.6</mrow>
+                <mrow>&amp;= -.07(D^{2} - 17.2D + 73.96) + 7.6</mrow>
+                <mrow>&amp;= -.07D^{2} + 1.204D - 5.1772 + 7.6</mrow>
+                <mrow>&amp;= -.07D^{2} + 1.204D + 2.4228</mrow>
+            </md>
+        </p>
+
+        <p>
+            In this format, we see a familiar constant. The constant 2.4428 was the starting height of Gráinne's beanbag.
+        </p>
+    </subsection>
+
+    <subsection>
+        <title>The shape of a graph is determined by the function's family</title>
+
+        <p>
+            When we're graphing functions by hand, we can plot lots of points. How do we know the shape of the curve connecting the points? Or, if you're using graphing technology, how do you know how to set the viewing window to see all of the interesting features of the graph? It turns out that the shape depends on the function's family.
+        </p>
+
+        <p>
+            In this textbook, we have visited a variety of function families including constant, linear, quadratic, cubic (and other polynomials), exponential, saturation, logistic, and sine. Each family has its own shape graph.
+        </p>
+
+        <p>
+            Let's take a closer look at the quadratic and cubic function families. In the exercises, we explore other families.
+        </p>
+    </subsection>
+
+    <subsection>
+        <title>The quadratic function family</title>
+
+        <p>
+            The equation describing Gráinne's pitch involves the square of the variable. Recall that
+            <md>
+                h(D) = -.07(D - 8.6)^{2} + 7.6 = -.07D^{2} + 1.204D + 2.4228
+            </md>
+            The second format shows that the formula for the function <m>h</m> is a quadratic equation.
+        </p>
+
+        <p>
+            It turns out all functions in the quadratic family are U-shaped. No other wiggles or squiggles, just up then down (or vice versa). For example, in the cornhole game Gráinne's beanbag followed a quadratic function. The graph looked like a downward U-shape (frown).
+        </p>
+
+        <p>
+            Graphs of quadratic functions are called <alert>parabolas</alert>. They can also look like an upward U-shape (smile). Here are the graphs of four functions in the quadratic family. We use <m>x</m> and <m>y</m> as the variables because we don't know what the actual story is.
+        </p>
+
+        <blockquote>
+            <image>
+                <latex-image>[xscale=0.42, yscale=0.22]
+  % Gridlines: x every 1, y every 2
+  \foreach \x in {-10, -9, ..., 10} {
+    \draw[gray!15, very thin] (\x, -20) -- (\x, 20);
+  }
+  \foreach \y in {-20, -18, ..., 20} {
+    \draw[gray!15, very thin] (-10, \y) -- (10, \y);
+  }
+
+  % Axes
+  \draw[-&gt;, thick] (-11.2, 0) -- (11.5, 0) node[right] {$x$};
+  \draw[-&gt;, thick] (0, -21.5) -- (0, 21.5) node[above] {$y$};
+
+  % X-axis tick marks every 1 unit
+  \foreach \x in {-10, -9, ..., -1, 1, 2, ..., 10} {
+    \draw (\x, 0.35) -- (\x, -0.35);
+  }
+  % X-axis labels counting by 5s
+  \foreach \x in {-10, -5, 5, 10} {
+    \draw (\x, 0.65) -- (\x, -0.65) node[below, font=\small] {\x};
+  }
+
+  % Y-axis tick marks every 2 units
+  \foreach \y in {-20, -18, ..., -2, 2, 4, ..., 20} {
+    \draw (0.18, \y) -- (-0.18, \y);
+  }
+  % Y-axis labels counting by 5s
+  \foreach \y in {-20, -15, -10, -5, 5, 10, 15, 20} {
+    \draw (0.32, \y) -- (-0.32, \y) node[left, font=\small] {\y};
+  }
+
+  % b(x): black
+  \draw[black, thick, domain=-10:10, smooth, variable=\x]
+    plot (\x, {0.12*(\x - 1)^2 + 3})
+    node[right, font=\small] {$y=b(x)$};
+
+  % a(x): blue
+  \draw[blue, thick, domain=-10:10, smooth, variable=\x]
+    plot (\x, {0.15*(\x + 2)^2 - 3})
+    node[right, font=\small] {$y=a(x)$};
+
+  % c(x): red
+  \draw[red, thick, domain=-10:10, smooth, variable=\x]
+    plot (\x, {-0.15*(\x - 2)^2 + 5})
+    node[right, font=\small] {$y=c(x)$};
+
+  % d(x): green
+  \draw[green!60!black, thick, domain=-10:10, smooth, variable=\x]
+    plot (\x, {-0.12*(\x + 1)^2 - 5})
+    node[right, font=\small] {$y=d(x)$};
+                </latex-image>
+            </image>
+        </blockquote>
+
+        <p>
+            The equations are
+            <md alignment="align">
+                <mrow>a(x)&amp;= .15(x+2)^{2} - 3 = .15x^{2} + .6x - 2.4</mrow>
+                <mrow>b(x)&amp;= .12(x-1)^{2} + 3 = .12x^{2} - .24x + 3.12</mrow>
+                <mrow>c(x)&amp;= -.15(x-2)^{2} + 5 = -.15x^{2} + .6x + 4.4</mrow>
+                <mrow>d(x)&amp;= -.12(x+1)^{2} - 5 = -.12x^{2} - .24x - 5.12</mrow>
+            </md>
+        </p>
+
+        <p>
+            We wrote each equation in two formats. The first shows where the max or min point is on the graph. The second shows the standard quadratic format where we can see the starting value (where the graph crosses the vertical axis).
+        </p>
+    </subsection>
+
+    <subsection>
+        <title>The cubic function family</title>
+
+        <p>
+            Remember Pytu and his terrible cough? The function given by
+            <md>
+                a(R) = 3.7556R + 89.8519R^{2} - 103.1R^{3}
+            </md>
+            is in the <alert>cubic</alert> family because it is a polynomial equation with the highest power 3. All functions in the cubic family have graphs that look like stretched out S-shapes. Here are the graphs of four functions in the cubic family.
+        </p>
+
+        <blockquote>
+            <image>
+                <latex-image>[xscale=0.65, yscale=0.75]
+  % Gridlines: x every 1 (-7 to 7), y every 1 (-5 to 5)
+  \foreach \x in {-7, -6, ..., 7} {
+    \draw[gray!15, very thin] (\x, -5) -- (\x, 5);
+  }
+  \foreach \y in {-5, -4, ..., 5} {
+    \draw[gray!15, very thin] (-7, \y) -- (7, \y);
+  }
+
+  % Axes
+  \draw[-&gt;, thick] (-7.8, 0) -- (8.2, 0) node[right] {$x$};
+  \draw[-&gt;, thick] (0, -5.7) -- (0, 5.7) node[above] {$y$};
+
+  % X-axis tick marks and labels every 1 unit (no label at 0)
+  \foreach \x in {-7, -6, -5, -4, -3, -2, -1, 1, 2, 3, 4, 5, 6, 7} {
+    \draw (\x, 0.16) -- (\x, -0.16) node[below, font=\scriptsize] {\x};
+  }
+
+  % Y-axis tick marks and labels every 1 unit from -5 to 5 (no label at 0)
+  \foreach \y in {-5, -4, -3, -2, -1, 1, 2, 3, 4, 5} {
+    \draw (0.16, \y) -- (-0.16, \y) node[left, font=\scriptsize] {\y};
+  }
+
+  % Clip curves to [-5, 5] vertically and [-7, 7] horizontally
+  \begin{scope}
+    \clip (-7, -5) rectangle (7, 5);
+
+    % h(x): black
+    \draw[black, thick, domain=-7:7, smooth, variable=\x]
+      plot (\x, {.075*(\x)^3 - .488*(\x)^2 + .929*(\x) + 1.804});
+
+    % k(x): blue
+    \draw[blue, thick, domain=-7:7, smooth, variable=\x]
+      plot (\x, {-.075*(\x)^3 - .158*(\x)^2 + .368*(\x) + 1.417});
+
+    % g(x): red
+    \draw[red, thick, domain=-7:7, smooth, variable=\x]
+      plot (\x, {.075*(\x)^3 - .923*(\x)^2 + 3.782*(\x) - 1.969});
+
+    % f(x): green
+    \draw[green!60!black, thick, domain=-7:7, smooth, variable=\x]
+      plot (\x, {.075*(\x)^3 + .51*(\x)^2 + .867*(\x)});
+  \end{scope}
+
+  % Color-matched function labels near the top, starting at requested x positions
+  \node[blue, right, font=\small] at (-6, 5.45) {$y = k(x)$};
+  \node[green!60!black, right, font=\small] at (1, 5.45) {$y = f(x)$};
+  \node[black, right, font=\small] at (4, 5.45) {$y = h(x)$};
+  \node[red, right, font=\small] at (6.5, 5.45) {$y = g(x)$};
+
+                </latex-image>
+            </image>
+        </blockquote>
+
+        <p>
+            The equations are
+            <md alignment="align">
+                <mrow>f(x)&amp;= .075x^{3} + .51x^{2} + .867x</mrow>
+                <mrow>g(x)&amp;= .075x^{3} - .923x^{2} + 3.782x - 1.969</mrow>
+                <mrow>h(x)&amp;= .075x^{3} - .488x^{2} + .929x + 1.804</mrow>
+                <mrow>k(x)&amp;= -.075x^{3} - .158x^{2} + .368x + 1.417</mrow>
+            </md>
+        </p>
+
+        <p>
+            Notice that the graph of <m>k</m> has a similar shape to Pytu's graph, it goes down, up, and then down again. That happens when the coefficient of <m>x^{3}</m> is negative.
+        </p>
+
+        <p>
+            The graphs of <m>f</m> and <m>h</m> are the opposite. They go up, down, and then up again. That happens when the coefficient of <m>x^{3}</m> is positive. The graph of <m>g</m> goes up, almost levels off, and then goes up again which can also happen when the coefficient of <m>x^{3}</m> is positive. We didn't show an example, but a cubic graph can also go down, almost level off, and then go down again which can happen when the coefficient of <m>x^{3}</m> us negative.
+        </p>
+
+        <p>
+            We haven't explained how we know where the valleys and hills in the graphs occur. That's the sort of thing we'll see in a calculus class! But it turns out that a cubic function can have at most one hill and one valley, as in our examples.
+        </p>
+
+        <p>
+            <TODO type="unknown-macro"> <!--todo: unknown macro "\input"--> <c>\input</c> </TODO>
+        </p>
+
+        <p>
+            <alert>Do you know <ellipsis/> </alert>
+        </p>
+
+        <p>
+            <ul>
+                <li>
+                    <p>
+                        What's the shape for functions in each of the following families: constant functions, linear functions, quadratic functions, cubic functions, exponential functions, and sine functions?
+                    </p>
+                </li>
+
+                <li>
+                    <p>
+                        How to interpret constants from the equation in the graph and in the story?
+                    </p>
+                </li>
+
+                <li>
+                    <p>
+                        How to use graphing technology to compare generic graphs of functions (in the <m>xy</m>-plane)? <TODO type="unknown-macro"> <!--todo: unknown macro "\input"--> <c>\input</c> </TODO>
+                    </p>
+                </li>
+            </ul>
+        </p>
+        <!--%Does NOT include: $y = \sqrt{x}$, $y = |x|$, $y = \frac{1}{x}$.-->
+    </subsection>
+
+    <subsection>
+        <title>Exercises</title>
+
+        <p>
+            <ol>
+                <li>
+                    <p>
+                        <!-- workbook-->I'm comparing the rate for plumbers using the variables <m>T</m> for the time the plumber takes (in hours) and <m>P</m> for the plumber's total charge (in dollars) as a function of T. We have the following equations:
+                    </p>
+
+                    <blockquote>
+                        <tabular>
+                            <row>
+                                <cell>James <m>a(T) =50+120T</m></cell>
+                                <cell>Mario <m>r(T) = 90T</m></cell>
+                            </row>
+
+                            <row>
+                                <cell>Jo <m>j(T) = 45+55T</m></cell>
+                                <cell>Luigi <m>g(T) = 150</m></cell>
+                            </row>
+                        </tabular>
+                    </blockquote>
+
+                    <p>
+                        Each of these functions is a <alert>linear function</alert>. Luigi's function is a special case called a <alert>constant function</alert>.
+                    </p>
+
+                    <p>
+                        <em>Story also appears in Section 2.1 and Section 4.1</em>
+                        <ol>
+                            <li>
+                                <p>
+                                    Evaluate each function at <m>T=0,3,6</m> and display your results in a table. Gosh, I hope the plumber doesn't take 6 hours!!
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Draw all four graphs of the same set of axes for the domain <m>0&lt;T&lt;6</m>.
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    All of these linear equations fit the format <m>f(T) = b + mT</m>. Find the values of <m>b</m> and <m>m</m> in each equation. Hint: if it's missing, it's 0.
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Explain the impact of the constant <m>b</m> on the graph. Hint: what is it called?
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Explain the impact of the constant <m>m</m> on the graph. Hint: what is it called?
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Add the graph of <m>f(T) = 200-15T</m> even though that wouldn't be the pricing function for a plumber. What do you see when <m>m</m> is negative?
+                                </p>
+                            </li>
+                        </ol>
+                    </p>
+                </li>
+
+                <li>
+                    <p>
+                        <!-- workbook-->Wildlife biologists monitor populations of white-tailed deer because their browsing shapes forest regrowth, and high numbers can affect tick-borne disease and road collisions. Biologists track deer population <m>D</m> (in deer) over time <m>Y</m> (in years) across four locations:
+                    </p>
+
+                    <blockquote>
+                        <tabular>
+                            <row>
+                                <cell><alert>Area A:</alert> <m>a(Y) = 180(0.95)^{Y}</m></cell>
+                                <cell><alert>Area C:</alert> <m>c(Y) = 220(0.84)^{Y}</m></cell>
+                            </row>
+
+                            <row>
+                                <cell><alert>Area B:</alert> <m>b(Y) = 150(1.03)^{Y}</m></cell>
+                                <cell><alert>Area D:</alert> <m>d(Y) = 80(1.11)^{Y}</m></cell>
+                            </row>
+                        </tabular>
+                    </blockquote>
+
+                    <p>
+                        Each of these populations is being modeled by an <alert>exponential function</alert>.
+                        <ol>
+                            <li>
+                                <p>
+                                    Evaluate <m>D=a(Y)</m>, <m>D=b(Y)</m>, <m>D=c(Y)</m>, and <m>D=d(Y)</m> at <m>Y = 0, 5,10</m>. Display your answers in a table.
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    What were the initial populations in each location when monitoring began?
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Which location had the highest population after <m>10</m> years, and which location had the smallest?
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Which population is growing fastest (such as on protected land with low hunting pressure and plenty of forage) and which population is growing more slowly (such as where a regulated hunt keeps growth modest)?
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Which population is shrinking slowly (such as during a dry year with reduced browse), and which is shrinking rapidly (such as from severe winters/food shortages and predators)?
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Graph all four functions on the same set of axes over the realistic domain of <m>0 \le Y \le 10</m>, choosing a vertical scale for <m>D</m> that fits all four graphs cleanly.
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Now graph all functions for <m>-10 \le Y \le 15</m> using a vertical scale that shows the full spread of values (for example, <m>0 \le D \le 400</m>).
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Each of these exponential equations has the form <m>D = ag^{Y}</m>. Determine the value of the growth factor <m>g</m> in each equation and the corresponding annual percent increase or decrease. How can you see the influence of the constant <m>g</m> on the graph?
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Determine the value of the constant <m>a</m> in each equation. What does <m>a</m> mean in the story, and how can you see its influence on the graph?
+                                </p>
+                            </li>
+                        </ol>
+                    </p>
+                </li>
+
+                <li>
+                    <p>
+                        <!-- workbook-->Udo loves relaxing with a cup of tea. He tracks the temperatures <m>L</m> (in <m>^{\circ}\text{F}</m>) of liquids in four scenarios over time <m>M</m> (in minutes).
+                    </p>
+
+                    <blockquote>
+                        <tabular>
+                            <row>
+                                <cell><alert>Liquid A:</alert> <m>a(M) = 210-140(.88)^{M}</m></cell>
+                                <cell><alert>Liquid C:</alert> <m>c(M) = 25+140(.87)^{M}</m></cell>
+                            </row>
+
+                            <row>
+                                <cell><alert>Liquid B:</alert> <m>b(M) = 70+130(.92)^{M}</m></cell>
+                                <cell><alert>Liquid D:</alert> <m>d(M) = 85-45(.91)^{M}</m></cell>
+                            </row>
+                        </tabular>
+                    </blockquote>
+
+                    <p>
+                        Each of these temperatures is being modeled by an <alert>saturation function</alert> which is a type of <alert>exponential function</alert>. It might be helpful to know that on the Farhenheit temperature scale that water freezes at 32<m>^{\circ}</m>F, water boils at 212<m>^{\circ}</m>F, room temperature is 68-72<m>^{\circ}</m>F, and a hot summer day is 80-100<m>^{\circ}</m>F.
+                        <ol>
+                            <li>
+                                <p>
+                                    Evaluate <m>T=a(M)</m>, <m>T=b(M)</m>, <m>T=c(M)</m>, and <m>T=d(M)</m> at <m>M = 0, 4, 8</m> and display your answers in table.
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    What were the initial temperatures of each liquid?
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Which sample had the highest temperature after <m>8</m> minutes and which had the lowest?
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Graph all four functions on the same set of axes over the realistic domain of <m>0 \le M \le 10</m>, choosing a vertical scale for <m>T</m> that fits all four graphs cleanly.
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Based on the graph, which liquid might be a glass of iced tea that Udo left sitting out on the patio in the summer?
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Which liquid might be a mug of hot tea the Udo accidentally left out in the car during winter?
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Which liquid might be in Udo's electric kettle heating to a boil?
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Which liquid might be mug of hot tea Udo left on the counter?
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Each of these temperature equations can be written in the form <m>T = b+ag^{M}</m> for some constants <m>a</m>, <m>b</m>, and <m>g</m> where, as usual, <m>g</m> is the growth factor. Determine the value of <m>b</m> in each story and say what it represents in that story. Don't forget the units.
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    What does the sign (positive or negative) of the constant <m>a</m> tell you about the liquid?
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Now graph all functions for <m>-10 \le m \le 20</m> using the vertical scale <m>0 \le T \le 230</m>.
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    How can you see the value of <m>b</m> in the graph?
+                                </p>
+                            </li>
+                        </ol>
+                    </p>
+                </li>
+
+                <li>
+                    <p>
+                        <!-- workbook-->Solana is modeling how daylight hours vary across the year depending on latitude and hemisphere. She measures daily hours of sunlight <m>S</m> as a function of <m>N</m>, the number of days since January 1, across four cities in North and South America.
+                        <ul>
+                            <li>
+                                <p>
+                                    <alert>Minneapolis:</alert> <m>m(N) = 3.45 \sin\big(0.986(N - 81)\big) + 12.25</m>
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    <alert>Oaxaca de Juárez:</alert> <m>x(N) = 1.00 \sin\big(0.986(N - 81)\big) + 12.00</m>
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    <alert>Quito:</alert> <m>q(N) = 0.05 \sin\big(0.986(N - 81)\big) + 12.10</m>
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    <alert>Buenos Aires:</alert> <m>b(N) = -2.35 \sin\big(0.986(N - 81)\big) + 12.15</m>
+                                </p>
+                            </li>
+                        </ul>
+                        The input of each sine function is in degrees.
+                        <ol>
+                            <li>
+                                <p>
+                                    Evaluate <m>S=m(N)</m>, <m>S=x(N)</m>, <m>S=q(N)</m>, and <m>S=b(N)</m> on January 1 (<m>N = 0</m>), March 22 (<m>N = 81</m>), June 21 (<m>N = 172</m>), and December 21 (<m>N = 355</m>). Make a table for the values.
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Which city has the most hours of sunlight near June<nbsp/>21 and which has the most hours of sunlight near December<nbsp/>21? How does that connect to the location of each city? (It's okay to look at a map.)
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Graph all four functions on the same set of axes for <m>0 \le N \le 365</m>, choosing a vertical scale for <m>S</m> that clearly shows all four curves.
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Each of these functions can be written in the form <m>S = a \sin(0.986(N - 81)) + b</m>. Identify the values of the constant <m>a</m> in each equation and how you can see the effect of the value of <m>a</m> on the graph. What is this constant called? Hint: not sure? Look back at Section 6.4.
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Identify the values of the constant <m>b</m> in each equation and how you can see the effect of the value of <m>b</m> on the graph. What is this constant called?
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    All of these models have the same period. What is the period, and how can you confirm using the equation?
+                                </p>
+                            </li>
+                        </ol>
+                    </p>
+                </li>
+
+                <li>
+                    <p>
+                        Remember Gráinne and Dagan? They were playing cornhole at the Blue Jay. Suppose Dagan's pitch is modeled by
+                        <md>
+                            f(D) = -0.0825D^{2} + 1.4246D + 2.75
+                        </md>
+                        where <m>D</m> is horizontal distance (in feet) and <m>H=f(D)</m> is height above the ground (in feet).
+                    </p>
+
+                    <p>
+                        <ol>
+                            <li>
+                                <p>
+                                    Make a table showing the values of <m>f(D)</m> for D = <m>0,2, 4,6,8,10,12,16,18</m> and 20. (Note: 20 is past the realistic domain.)
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    What is the starting height of Dagan's pitch? Report your answer in feet and also convert to inches.
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Graph <m>H=f(D)</m> over the domain <m>0 \le D \le 20</m> using a vertical scale for <m>H</m> that shows the maximum height.
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Approximate the distance at which Dagan's beanbag hits the board which is 1 foot off the ground.
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Use your graph to approximate the maximum height of the beanbag and the distance from Dagan where that occurs. Compare that to the actual point from the equation.
+                                </p>
+                            </li>
+                        </ol>
+                    </p>
+                </li>
+
+                <li>
+                    <p>
+                        Ming is curious about when his best study times are throughout the day. Every hour from 8 AM to 1 AM he completes an online cognitive test scored from 0-100. He repeats this over several days and records the average score at each time.
+                    </p>
+
+                    <blockquote>
+                        <tabular>
+                            <col right="minor"/>
+                            <col halign="center" right="minor"/>
+                            <col halign="center" right="minor"/>
+                            <col halign="center" right="minor"/>
+                            <col halign="center" right="minor"/>
+                            <col halign="center" right="minor"/>
+                            <col halign="center" right="minor"/>
+                            <col halign="center" right="minor"/>
+                            <col halign="center" right="minor"/>
+                            <col halign="center"/>
+                            <row bottom="minor">
+                                <cell><alert>Time</alert></cell>
+                                <cell><m>8\text{ AM}</m></cell>
+                                <cell><m>9\text{ AM}</m></cell>
+                                <cell><m>10\text{ AM}</m></cell>
+                                <cell><m>11\text{ AM}</m></cell>
+                                <cell><m>12\text{ PM}</m></cell>
+                                <cell><m>1\text{ PM}</m></cell>
+                                <cell><m>2\text{ PM}</m></cell>
+                                <cell><m>3\text{ PM}</m></cell>
+                                <cell><m>4\text{ PM}</m></cell>
+                            </row>
+
+                            <row bottom="minor">
+                                <cell><alert> <m>H</m> </alert></cell>
+                                <cell><m>0</m></cell>
+                                <cell><m>1</m></cell>
+                                <cell><m>2</m></cell>
+                                <cell><m>3</m></cell>
+                                <cell><m>4</m></cell>
+                                <cell><m>5</m></cell>
+                                <cell><m>6</m></cell>
+                                <cell><m>7</m></cell>
+                                <cell><m>8</m></cell>
+                            </row>
+
+                            <row>
+                                <cell><alert> <m>S</m> </alert></cell>
+                                <cell><m>55</m></cell>
+                                <cell><m>64</m></cell>
+                                <cell><m>72</m></cell>
+                                <cell><m>77</m></cell>
+                                <cell><m>76</m></cell>
+                                <cell><m>70</m></cell>
+                                <cell><m>64</m></cell>
+                                <cell><m>62</m></cell>
+                                <cell><m>65</m></cell>
+                            </row>
+                        </tabular>
+
+                        <tabular>
+                            <col right="minor"/>
+                            <col halign="center" right="minor"/>
+                            <col halign="center" right="minor"/>
+                            <col halign="center" right="minor"/>
+                            <col halign="center" right="minor"/>
+                            <col halign="center" right="minor"/>
+                            <col halign="center" right="minor"/>
+                            <col halign="center" right="minor"/>
+                            <col halign="center" right="minor"/>
+                            <col halign="center"/>
+                            <row bottom="minor">
+                                <cell><alert>Time</alert></cell>
+                                <cell><m>5\text{ PM}</m></cell>
+                                <cell><m>6\text{ PM}</m></cell>
+                                <cell><m>7\text{ PM}</m></cell>
+                                <cell><m>8\text{ PM}</m></cell>
+                                <cell><m>9\text{ PM}</m></cell>
+                                <cell><m>10\text{ PM}</m></cell>
+                                <cell><m>11\text{ PM}</m></cell>
+                                <cell><m>12\text{ AM}</m></cell>
+                                <cell><m>1\text{ AM}</m></cell>
+                            </row>
+
+                            <row bottom="minor">
+                                <cell><alert> <m>H</m> </alert></cell>
+                                <cell><m>9</m></cell>
+                                <cell><m>10</m></cell>
+                                <cell><m>11</m></cell>
+                                <cell><m>12</m></cell>
+                                <cell><m>13</m></cell>
+                                <cell><m>14</m></cell>
+                                <cell><m>15</m></cell>
+                                <cell><m>16</m></cell>
+                                <cell><m>17</m></cell>
+                            </row>
+
+                            <row>
+                                <cell><alert> <m>S</m> </alert></cell>
+                                <cell><m>70</m></cell>
+                                <cell><m>74</m></cell>
+                                <cell><m>73</m></cell>
+                                <cell><m>67</m></cell>
+                                <cell><m>58</m></cell>
+                                <cell><m>49</m></cell>
+                                <cell><m>41</m></cell>
+                                <cell><m>34</m></cell>
+                                <cell><m>28</m></cell>
+                            </row>
+                        </tabular>
+                    </blockquote>
+
+                    <p>
+                        Here <m>S</m> is Ming's average score at <m>H</m> hours after 8 AM. Ming compares five different polynomial models for the data.
+                        <ul>
+                            <li>
+                                <p>
+                                    <alert>Quadratic:</alert> <m>q(H) = -0.35H^{2} + 4.2H + 57.5</m>
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    <alert>Cubic:</alert> <m>c(H) = -0.012H^{3} - 0.14H^{2} + 3.8H + 57.0</m>
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    <alert>Quartic:</alert> <m>t(H) = -0.0085H^{4} + 0.28H^{3} - 3.1H^{2} + 12.5H + 54.0</m>
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    <alert>Quintic:</alert> <m>f(H) = 0.0019H^{5} - 0.085H^{4} + 1.34H^{3} - 9.0H^{2} + 24.2H + 52.5</m>
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    <alert>7th-degree polynomial:</alert> <m>p(H) = -0.000069H^{7} + 0.00424H^{6} - 0.10075H^{5} + 1.1555H^{4} - 6.4109H^{3} + 14.157H^{2} - 1.376H + 55.30</m>
+                                </p>
+                            </li>
+                        </ul>
+
+                        <ol>
+                            <li>
+                                <p>
+                                    According to the data, when are Ming's best study times? That is, when are his cognitive scores the highest?
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Evaluate <m>q(H)</m>, <m>c(H)</m>, <m>t(H)</m>, <m>f(H)</m>, and <m>p(H)</m> at <m>H = 0, 8</m> and <m>17</m>.
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Compare those predictions to the recorded scores.
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Graph the models along with the plotted data points over the realistic domain <m>0 \le H \le 17</m> (with a vertical scale that fits the data cleanly).
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    What does each model predict for Ming's best study times?
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Which model best captures Ming's afternoon slump?
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Now graph the models over a wider window such as <m>-6 \le H \le 23</m> with a vertical scale like <m>-300 \le S \le 160</m>.
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Discuss why would it be unrealistic in this story to use any of these polynomial equations to predict alertness scores far outside <m>0 \le H \le 17</m>.
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    If we wanted to model Ming's cognitive scores over the course of a month, what sort of functions might be involved?
+                                </p>
+                            </li>
+                        </ol>
+                    </p>
+                </li>
+
+                <li>
+                    <p>
+                        Foung just hates carrying cash and when he uses his credit card he loses track of his budget. His solution? Start each semester with prepaid cards for things he buys regularly. He estimates what his weekly spending will be on each card and writes linear equations to estimate the balance, <m>B</m> (in dollars) as a function of the week <m>W</m>.
+                        <ul>
+                            <li>
+                                <p>
+                                    <alert>Parking pass:</alert> <m>p(W) = -20W + 500</m>
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    <alert>Coffee Shop card:</alert> <m>c(W) = -12W + 200</m>
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    <alert>Snack Shop card:</alert> <m>s(W) = -6W + 100</m>
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    <alert>Express Bus pass:</alert> <m>e(W) = -8W + 120</m>
+                                </p>
+                            </li>
+                        </ul>
+
+                        <ol>
+                            <li>
+                                <p>
+                                    What is the initial value Foung puts on each card?
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    How much does Foung estimate he spends each week on parking, coffee, snacks, and the express bus?
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Graph all four functions on the same set of axes over the domain <m>0 &lt; W &lt; 16</m> (because there are approximately 16 weeks in the semester.
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Which card runs out of money first and which has the most left at the end of the term?
+                                </p>
+                            </li>
+
+                            <li>
+                                <p>
+                                    Explain how the slope of the lines influences the graph.
+                                </p>
+                            </li>
+                        </ol>
+                    </p>
+                </li>
+            </ol>
+        </p>
+
+        <p>
+            <alert>When you're done <ellipsis/> </alert>
+        </p>
+
+        <p>
+            <ul>
+                <li>
+                    <p>
+                        Don't forget to check your answers with those in the back of the textbook.
+                    </p>
+                </li>
+
+                <li>
+                    <p>
+                        Not sure if your answers are close enough? Compare with a classmate or ask the instructor.
+                    </p>
+                </li>
+
+                <li>
+                    <p>
+                        Getting the wrong answers or stuck on a problem? Re-read the section and try the problem again. If you're still stuck, work with a classmate or go to your instructor's office hours.
+                    </p>
+                </li>
+
+                <li>
+                    <p>
+                        It's normal to find some parts of some problems difficult, but if all the problems are giving you grief, be sure to talk with your instructor or advisor about it. They might be able to suggest strategies or support services that can help you succeed.
+                    </p>
+                </li>
+
+                <li>
+                    <p>
+                        Make a list of key ideas or processes to remember from the section. The <q>Do you know?</q> questions can be a good starting point.
+                    </p>
+                </li>
+            </ul>
+        </p>
+    </subsection>
+</section>

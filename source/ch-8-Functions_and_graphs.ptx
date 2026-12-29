@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- For now I am putting the entire chapter in not-workbook. -->
+<!-- This makes it easier for me to build/stage/deploy the workbook -->
+<!-- before the spacing for these new exercises is fixed. -->
+
+<chapter component="not-workbook" xml:id="ch-8-Functions_and_graphs" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Functions and graphs</title>
+
+    <introduction component="not-workbook">
+
+        <p>
+            Throughout this textbook, we've been looking at functions. For example, we sometimes say that the dependent variable <em>is a function of</em> the independent variable. In this chapter, we work with all sorts of functions. We revisit many families that we've seen, including linear functions, quadratic functions, polynomial functions, exponential functions, trigonometric functions, and more.
+        </p>
+
+        <p>
+            In many contexts, including precalculus and calculus courses, functions are represented using a formal function notation, which we introduce in Section 8.1 We also explore the connection between function notation and points on the graph of a function. In Section 8.2, we look at families of functions and how we know information about the shape of the graph of a function by recognizing its family. In Section 8.3, we introduce some vocabulary used to describe the graph of a function. In Section 8.4 we revisit exponential functions, this time using the number <m>e \approx 2.718281828459045...</m> as the base and introducing the natural log, <em>ln</em>. The number <m>e</m> has a special role in calculus. <!--% SU LATER EDITIONS? In 8.5 we introduce logarithmic functions. -->
+        </p>
+    </introduction>
+
+	<xi:include href="./sec-8-1-Function_notation.ptx" />
+	<!-- <xi:include href="./sec-8-2-Function_families.ptx" />
+	<xi:include href="./sec-8-3-Describing_graphs_functions.ptx" />
+	<xi:include href="./sec-8-4-Exp_functions.ptx" /> -->
+
+	<!-- practice exams? surely not -->
+</chapter>

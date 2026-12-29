@@ -1,0 +1,521 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<section xml:id="sec-8-1-Function_notation" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Function notation</title>
+
+    <subsection xml:id="ss-8-1-coughing" component="not-workbook">
+        <title>Coughing</title>
+
+        <p>
+            It's cold season and Pytu keeps coughing. Over and over. What's the science behind coughing?
+        </p>
+
+        <p>
+            When Pytu coughs to clear phlegm or dust from their throat, their body uses a clever physics trick<mdash/>the same one you use if you place your thumb over the end of a garden hose or sink tap to make water spray faster.
+        </p>
+
+        <p>
+            Normally, an adult's windpipe (trachea) has a radius of about <m>0.9</m> cm. During a cough, the muscles around your windpipe squeeze inward, narrowing the opening to a smaller radius <m>R</m> (measured in centimeters). If the windpipe stays wide open (<m>R = 0.9</m>), air moves too gently to clear anything out, about 1 meter/second. If it squeezed completely shut (<m>R = 0</m>), no air would pass through at all. In between, there's a radius that creates a high-speed jet of air.
+        </p>
+
+        <p>
+            The air velocity, <m>A</m>, during a cough is measured in meters per second (m/s). So you know, we measure the velocity as the air leaves the mouth. This air velocity depends on the contracted radius of the windpipe, <m>R</m>. Because <m>A</m> depends on <m>R</m>, we say that <alert> <m>A</m> is a function of <m>R</m> </alert>, and we write:
+            <md>
+                A = a(R)
+            </md>
+        </p>
+
+        <p>
+            We read <m>a(R)</m> aloud as <alert> <q> <m>a</m> of <m>R</m>.</q> </alert> It might look like <m>a</m> times <m>R</m> but it's not. The notation <m>a(R)</m> is called <alert>function notation</alert>. Here, <m>a</m> is the name of the function, <m>R</m> is the independent variable which is also known as the <alert>input</alert> to the function, and <m>A</m> is the dependent variable which is also known as the <alert>output</alert> of the function. For example, from the story we know that <m>a(0)=0</m> and also <m>a(0.9) = 1</m>.
+        </p>
+
+        <p>
+            For Pytu, this relationship is modeled by the equation
+            <md>
+                a(R) = 3.7556R + 89.8519R^{2} - 103.1R^{3}
+            </md>
+            Notice that we have a polynomial equation. For example, we can check that
+            <md>
+                a(0)= 3.7556(0) + 89.8519(0)^{2} - 103.1(0)^{3}
+            </md>
+            <md>
+                = 3.7556\times 0 + 89.8519\times 0 \land 2 - 103.1 \times 0 \land 3 = 0.0 \text{ m/s}
+            </md>
+            and
+            <md>
+                a(0.9) = 3.7556(0.9) + 89.8519(0.9)^{2} - 103.1(0.9)^{3}
+            </md>
+            <md>
+                = 3.7556\times 0.9 + 89.8519\times 0.9 \land 2 - 103.1 \times 0.9 \land 3 = 1.000179\ldots \approx 1.0 \text{ m/s}
+            </md>
+            It's okay that we didn't get an exact decimal match at <m>0.9</m>. After all, this model is only approximate.
+        </p>
+    </subsection>
+
+    <subsection xml:id="ss-8-1-evaluating-vs-solving" component="not-workbook">
+        <title>Evaluating a function vs. solving a function equation</title>
+
+        <p>
+            Function notation gives us a compact way to ask two very different questions.
+            <ul>
+                <li>
+                    <p>
+                        Given an input value, evaluate the function to find the corresponding output value. For example, what's <m>a(0.8)</m>?
+                    </p>
+                </li>
+
+                <li>
+                    <p>
+                        Given an output value, solve or approximate a solution to the function equation to find the corresponding input value(s). For example, when is <m>a(R) = 9</m>?
+                    </p>
+                </li>
+            </ul>
+        </p>
+
+        <p>
+            Let's look more closely at these two questions. First, Pytu wants to know the air velocity when their windpipe narrows to a radius of 0.8 cm. In function notation, we want to <alert>evaluate</alert> <m>a(0.8)</m>. When Pytu substitutes <m>0.8</m> for <m>R</m>, they get
+            <md>
+                a(0.8)= 3.7556(0.8) + 890.8519(0.8)^{2} - 103.1(0.8)^{3}
+            </md>
+            <md>
+                = 3.7556\times 0.8 + 89.8519\times 0.8 \land 2 - 103.1 \times 0.8 \land 3 = 7.722496\ldots \approx 7.7 \text{ m/s}
+            </md>
+            So <m>a(0.8) \approx 7.7</m>. When Pytu's windpipe contracts to a radius of 0.8 cm, the cough's air velocity is about 7.7 m/s. In this example, we knew the input value <m>R=0.8</m>, and we evaluated the function to find the corresponding output value <m>a(R) \approx 7.7</m>.
+        </p>
+
+        <p>
+            Next, Pytu wonders if there is a radius that would produce a cough with air velocity of 9 m/s. In function notation, we are asked to <alert>solve</alert> <m>a(R) = 9</m>. That is, we want to solve the equation
+            <md>
+                3.7556R + 89.8519R^{2} - 103.1R^{3} =9
+            </md>
+        </p>
+
+        <p>
+            Hmmm. We know how to solve some types of equations exactly including linear equations (Section 3.1), quadratic equations (Section 3.5), power equations (Section 3.3), and exponential equations (Section 3.4). This equation is a polynomial equation, but it's not a quadratic equation because of the <m>R^{3}</m> term. It's also not a power equation because it has <m>R^{3}</m>, <m>R^{2}</m>, and <m>R</m> terms. We don't know how to solve this type of complicated cubic equation.
+        </p>
+
+        <p>
+            Pytu decides to estimate the solution and starts by making a table of values. They round the values to one decimal place.
+        </p>
+
+        <tabular>
+            <col halign="center" right="minor"/>
+            <col halign="center" right="minor"/>
+            <col halign="center" right="minor"/>
+            <col halign="center" right="minor"/>
+            <col halign="center" right="minor"/>
+            <col halign="center" right="minor"/>
+            <col halign="center" right="minor"/>
+            <col halign="center" right="minor"/>
+            <col halign="center" right="minor"/>
+            <col halign="center" right="minor"/>
+            <col halign="center"/>
+            <row bottom="minor">
+                <cell><m>R</m></cell>
+                <cell>0</cell>
+                <cell>0.1</cell>
+                <cell>0.2</cell>
+                <cell>0.3</cell>
+                <cell>0.4</cell>
+                <cell>0.5</cell>
+                <cell>0.6</cell>
+                <cell>0.7</cell>
+                <cell>0.8</cell>
+                <cell>0.9</cell>
+            </row>
+
+            <row>
+                <cell><m>a(R)</m></cell>
+                <cell>0.0</cell>
+                <cell>1.2</cell>
+                <cell>3.5</cell>
+                <cell>6.4</cell>
+                <cell>9.3</cell>
+                <cell>11.5</cell>
+                <cell>12.3</cell>
+                <cell>11.3</cell>
+                <cell>7.7</cell>
+                <cell>1.0</cell>
+            </row>
+        </tabular>
+
+        <p>
+            Because a cough speeds up as the windpipe first narrows and then slows back down as the airway becomes too tight, the equation <m>a(R) =9</m> has two valid solutions. We see in the table that <m>a(0.3) = 6.4</m> which is less than 9 and <m>a(0.4) = 9.3</m> which is greater than 9, so there is one solution between 0.3 and 0.4 cm. Also, <m>a(0.7)=11.3</m> which is greater than 9 and <m>a(0.8)=7.7</m> is less than 9, so there is another solution between 0.7 and 0.8 cm.
+        </p>
+
+        <p>
+            Pytu decides to use successive approximations to estimate the first value. They summarize their guesses in a table. As before, we round to one decimal place.
+        </p>
+
+        <tabular>
+            <col halign="center" right="minor"/>
+            <col halign="center" right="minor"/>
+            <col halign="center" right="minor"/>
+            <col halign="center" right="minor"/>
+            <col halign="center" right="minor"/>
+            <col halign="center"/>
+            <row bottom="minor">
+                <cell><m>R</m></cell>
+                <cell>0.3</cell>
+                <cell>0.4</cell>
+                <cell>0.35</cell>
+                <cell>0.38</cell>
+                <cell>0.39</cell>
+            </row>
+
+            <row bottom="minor">
+                <cell><m>a(R)</m></cell>
+                <cell>6.4</cell>
+                <cell>9.3</cell>
+                <cell>7.9</cell>
+                <cell>8.7</cell>
+                <cell>9.0</cell>
+            </row>
+
+            <row>
+                <cell>vs. 9</cell>
+                <cell>low</cell>
+                <cell>high</cell>
+                <cell>low</cell>
+                <cell>low</cell>
+                <cell>good</cell>
+            </row>
+        </tabular>
+
+        <p>
+            The air velocity is 9 m/s when Pytu's windpipe is at radius around 0.39 cm. It turns out the other time the air velocity is 9 m/s is around 0.77 cm radius windpipe. That is,
+            <md>
+                a(0.39) \approx 9 \text{ and }a(0.77) \approx 9
+            </md>
+        </p>
+    </subsection>
+
+    <subsection xml:id="ss-8-1-connecting-to-graph" component="not-workbook">
+        <title>Connecting function notation to the graph</title>
+
+        <p>
+            To check their answers, Pytu draws the graph.
+        </p>
+
+        <image width="100%">
+            <latex-image xml:id="tikz-8-1-graph">
+                \begin{tikzpicture}[xscale=8, yscale=0.35]
+% Gridlines matching axis tick marks
+\foreach \x in {0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9} {
+    \draw[gray!40, very thin] (\x, 0) -- (\x, 14);
+}
+\foreach \y in {2, 4, 6, 8, 10, 12} {
+    \draw[gray!40, very thin] (0, \y) -- (0.9, \y);
+}
+
+% Axes
+\draw[-&gt;, thick] (0,0) -- (1.0,0) node[right] {$R$ (cm)};
+\draw[-&gt;, thick] (0,0) -- (0,14.5) node[above] {$A$ (m/s)};
+
+% x-axis ticks and labels
+\foreach \x in {0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9} {
+    \draw (\x, 0.15) -- (\x, -0.15) node[below, font=\small] {$\x$};
+}
+
+% y-axis ticks and labels
+\foreach \y in {2, 4, 6, 8, 10, 12} {
+    \draw (0.015, \y) -- (-0.015, \y) node[left, font=\small] {$\y$};
+}
+
+% Plot the cubic curve: a(R) = 3.7556R + 89.8519R^2 - 103.1R^3
+\draw[blue, very thick, domain=0:0.9, samples=100] 
+    plot (\x, {3.7556*(\x) + 89.8519*(\x)^2 - 103.1*(\x)^3});
+    
+% All 10 points from the table (R = 0 to 0.9)
+\fill[red] (0, 0) circle[x radius=0.01, y radius=0.23] 
+    node[below left, black, font=\footnotesize] {$(0, 0)$};
+\fill[red] (.1, 1.17) circle[x radius=0.01, y radius=0.23] 
+    node[right, black, font=\footnotesize] {$(0.1, 1.2)$};
+\fill[red] (.2, 3.52) circle[x radius=0.01, y radius=0.23] 
+    node[above left, black, font=\footnotesize] {$(0.2, 3.5)$};
+\fill[red] (.3, 6.43) circle[x radius=0.01, y radius=0.23] 
+    node[above left, black, font=\footnotesize] {$(0.3, 6.4)$};
+\fill[red] (.4, 9.28) circle[x radius=0.01, y radius=0.23] 
+    node[above left, black, font=\footnotesize] {$(0.4, 9.3)$};
+\fill[red] (.5, 11.45) circle[x radius=0.01, y radius=0.23] 
+    node[above left, black, font=\footnotesize] {$(0.5, 11.5)$};
+\fill[red] (.6, 12.33) circle[x radius=0.01, y radius=0.23] 
+    node[above, black, font=\footnotesize] {$(0.6, 12.3)$};
+\fill[red] (.7, 11.29) circle[x radius=0.01, y radius=0.23] 
+    node[above right, black, font=\footnotesize] {$(0.7, 11.3)$};
+\fill[red] (.8, 7.72) circle[x radius=0.01, y radius=0.23] 
+    node[above right, black, font=\footnotesize] {$(0.8, 7.7)$};
+\fill[red] (.9, 1.0) circle[x radius=0.01, y radius=0.23] 
+    node[above right, black, font=\footnotesize] {$(0.9, 1.0)$};
+                \end{tikzpicture}
+                </latex-image>
+            </image>
+
+        <p>
+            To see where <m>a(R) = 9</m>, we can add a horizontal line at height 9 and read the corresponding <m>R</m> values.
+        </p>
+
+        <image width="100%">
+            <latex-image xml:id="tikz-8-2-graph-2">
+                \begin{tikzpicture}[xscale=8, yscale=0.35]
+% Gridlines matching axis tick marks
+\foreach \x in {0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9} {
+\draw[gray!40, very thin] (\x, 0) -- (\x, 14);
+}
+\foreach \y in {2, 4, 6, 8, 10, 12} {
+\draw[gray!40, very thin] (0, \y) -- (0.9, \y);
+}
+
+% Axes
+\draw[-&gt;, thick] (0,0) -- (1.0,0) node[right] {$R$ (cm)};
+\draw[-&gt;, thick] (0,0) -- (0,14.5) node[above] {$A$ (m/s)};
+
+% x-axis ticks and labels
+\foreach \x in {0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9} {
+\draw (\x, 0.15) -- (\x, -0.15) node[below, font=\small] {$\x$};
+}
+
+% y-axis ticks and labels
+\foreach \y in {2, 4, 6, 8, 10, 12} {
+\draw (0.015, \y) -- (-0.015, \y) node[left, font=\small] {$\y$};
+}
+
+% Plot the cubic curve: a(R) = 3.7556R + 89.8519R^2 - 103.1R^3
+\draw[blue, very thick, domain=0:0.9, samples=100] 
+plot (\x, {3.7556*(\x) + 89.8519*(\x)^2 - 103.1*(\x)^3});
+
+% Horizontal dashed red line at A = 9 from the A-axis to the second intersection
+\draw[red, dashed, thick] (0, 9) -- (0.7723, 9);
+
+% Vertical dashed red lines with arrows ending on the R-axis
+\draw[-&gt;, red, dashed, thick] (0.3894, 9) -- (0.3894, 0);
+\draw[-&gt;, red, dashed, thick] (0.7723, 9) -- (0.7723, 0);
+                \end{tikzpicture}
+            </latex-image>
+        </image>
+
+        <p>
+            From the graph, it seems that the points <m>(0.39,9)</m> and <m>(0.77,9)</m> are on the graph, which confirms that <m>a(0.39) \approx 9</m> and <m>a(0.77) \approx 9</m>. In terms of the story, the air velocity is 9 m/s when Pytu's windpipe is at 0.39 cm (very closed) or at 0.77 cm (a little closed).
+        </p>
+
+        <p>
+            We can also see in the graph that the largest air velocity occurs at or near the point <m>(0.6,12.3)</m>. That means <m>a(0.6) = 12.3</m>. You can use successive approximation to confirm that the peak air velocity of about 12.3 m/s occurs when the radius of Pytu's windpipe about 0.60 cm, so this guess is correct.
+        </p>
+
+        <p>
+            In precalculus courses, you often see functions named <m>f</m> because the word function begins with the letter f. In this notation:
+            <md>
+                y = f(x) \text{ if and only if }(x, y) \text{ is on the graph of }f
+            </md>
+        </p>
+    </subsection>
+
+    <subsection xml:id="ss-8-1-big-picture" component="not-workbook">
+        <title>The big picture</title>
+
+        <p>
+            In the cough example and throughout this textbook, we have graphed functions on a <alert>realistic domain</alert>. That's the set of values of the independent variable (or input values of the function) where the story makes sense. For the coughing example, the realistic domain was <m>0 \le R \le 0.9</m>. The domain is always an interval of values.
+        </p>
+
+        <p>
+            To really understand graph families and the graphs of functions, we often want to consider a larger <alert>domain</alert>, the set of all values where the rule for the function makes sense. For the coughing example (and many examples), this larger domain is the set of all real (decimal) numbers, which is denoted <m>\mathbb{R}</m>.
+        </p>
+
+        <p>
+            For example, while a negative radius makes no sense at all in the story, the rule works for negative numbers. To understand what happens, let's look at <m>R=-0.3</m>. According to the rule for the function <m>a</m> we get
+            <md>
+                a(-0.3)= 3.7556(-0.3) + 89.8519(-0.3)^{2} - 103.1(-0.3)^{3}
+            </md>
+            <md>
+                = 3.7556\times (-0.3) + 89.8519\times (-0.3) \land 2 - 103.1 \times (-0.3) \land 3 = 9.743691\ldots \approx 9.7 \text{ m/s}
+            </md>
+            When <m>R = -0.6</m>, we get
+            <md>
+                a(-0.6)= 3.7556(-0.6) + 89.8519(-0.6)^{2} - 103.1(-0.6)^{3}
+            </md>
+            <md>
+                = 3.7556\times (-0.6) + 89.8519\times (-0.6) \land 2 - 103.1 \times (-0.6) \land 3 = 52.362924\ldots \approx 52.4 \text{ m/s}
+            </md>
+            Notice that we entered the input values of -0.3 and -0.6 in parentheses. That is something we'll always do when the input is negative. Depending on your calculator, those parentheses might not be necessary (but they never hurt).
+        </p>
+
+        <p>
+            Similarly, while a radius larger than 0.9 cm is impossible in the story, the rule works for larger numbers. To understand what happens, let's look at <m>R = 1.2</m>. According to the rule for the function <m>a</m> we get
+            <md>
+                a(1.2)= 3.7556(1.2) + 89.8519(1.2)^{2} - 103.1(1.2)^{3}
+            </md>
+            <md>
+                = 3.7556\times 1.2 + 89.8519\times 1.2 \land 2 - 103.1 \times 1.2 \land 3 = -44.263344 \ldots \approx -44.3 \text{ m/s}
+            </md>
+            Of course, a negative velocity is also impossible in the story.
+        </p>
+
+        <p>
+            While we cannot graph the function on the entire domain because it's infinite, we can look at the function in several different windows.
+        </p>
+
+        <p>
+            The first graph shows the function for <m>-0.6 \le R \le 1.2</m>. The corresponding values of <m>A</m> are <m>a(-0.6) \approx 52.4</m> and <m>a(1.2) \approx -44.3</m> so we scaled the <m>A</m>-axis from -60 to 60. The red highlighted section corresponds to the realistic domain.
+        </p>
+
+        <image>
+            <latex-image xml:id="tikz-8-1-domain-1">
+                \begin{tikzpicture}[x=4.8cm, y=0.6cm]
+% Gridlines: R from -0.6 to 1.2 (step 0.1), A from -60 to 60 (step 10 -&gt; y in [-6, 6] by 1)
+\foreach \x in {-0.6, -0.5, -0.4, -0.3, -0.2, -0.1, 0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0, 1.1, 1.2} {
+\draw[gray!20, very thin] (\x, -6) -- (\x, 6);
+}
+\foreach \y in {-6, -5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5, 6} {
+\draw[gray!35, very thin] (-0.6, \y) -- (1.2, \y);
+}
+
+% Axes
+\draw[-&gt;, thick] (-0.6, 0) -- (1.32, 0) node[right] {$R$ (cm)};
+\draw[-&gt;, thick] (0, -6) -- (0, 6.5) node[above] {$A$ (m/s)};
+
+% R-axis ticks every 0.1 (including -.5 and .5); labels without -.5 or .5
+\foreach \x in {-0.6, -0.5, -0.4, -0.3, -0.2, -0.1, 0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0, 1.1, 1.2} {
+\draw (\x, 0.12) -- (\x, -0.12);
+}
+\foreach \x/\xlabel in {
+-0.6/-0.6, -0.4/-0.4, -0.2/-0.2, 0.2/0.2, 0.4/0.4, 0.6/0.6, 0.8/0.8, 1.0/1.0, 1.2/1.2
+} {
+\draw (\x, 0.18) -- (\x, -0.18) node[below, font=\scriptsize] {$\xlabel$};
+}
+
+% A-axis ticks and labels every 10 from -60 to 60 (plotted as y = A/10 in steps of 1)
+\foreach \y/\ylabel in {
+-6/-60, -5/-50, -4/-40, -3/-30, -2/-20, -1/-10, 1/10, 2/20, 3/30, 4/40, 5/50, 6/60
+} {
+\draw (0.015, \y) -- (-0.015, \y) node[left, font=\tiny] {$\ylabel$};
+}
+
+% Full cubic curve on [-0.6, 1.2]: y = (3.7556R + 89.8519R^2 - 103.1R^3)/10
+\draw[blue, thick, domain=-0.6:1.2, samples=250]
+plot (\x, {(3.7556*(\x) + 89.8519*(\x)^2 - 103.1*(\x)^3)/10});
+
+% First-quadrant portion (R &gt;= 0, A &gt;= 0, from R = 0 to root near R = 0.911467) in thicker red
+\draw[red, ultra thick, domain=0:0.911467, samples=120]
+plot (\x, {(3.7556*(\x) + 89.8519*(\x)^2 - 103.1*(\x)^3)/10});
+                \end{tikzpicture}
+            </latex-image>
+        </image>
+
+        <p>
+            The second graph zooms out to show the function for <m>-1.5\le R \le 2</m>. The values of <m>A</m> correspond to <m>a(-1.5) \approx 544</m> and <m>a(2) \approx -458</m> so we scaled the <m>A</m>-axis from -500 to 600.
+        </p>
+
+        <image>
+            <latex-image xml:id="tikz-8-1-domain-2">
+                \begin{tikzpicture}[x=2.6cm, y=0.75cm]
+  % Gridlines: R from -1.5 to 2.0 (step 0.1), A from -500 to 600 (step 100 -&gt; y in [-5, 6])
+  \foreach \x in {-1.5, -1.4, -1.3, -1.2, -1.1, -1.0, -0.9, -0.8, -0.7, -0.6, -0.5, -0.4, -0.3, -0.2, -0.1, 0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8, 1.9, 2.0} {
+    \draw[gray!20, very thin] (\x, -5) -- (\x, 6);
+  }
+  \foreach \y in {-5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5, 6} {
+    \draw[gray!40, very thin] (-1.5, \y) -- (2.0, \y);
+  }
+
+  % Axes
+  \draw[-&gt;, thick] (-1.5, 0) -- (2.15, 0) node[right] {$R$ (cm)};
+  \draw[-&gt;, thick] (0, -5) -- (0, 6.4) node[above] {$A$ (m/s)};
+
+  % R-axis ticks every 0.1; labels at -.5, .5, and integers
+  \foreach \x in {-1.5, -1.4, -1.3, -1.2, -1.1, -1.0, -0.9, -0.8, -0.7, -0.6, -0.5, -0.4, -0.3, -0.2, -0.1, 0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8, 1.9, 2.0} {
+    \draw (\x, 0.08) -- (\x, -0.08);
+  }
+  \foreach \x/\xlabel in {
+    -1.5/-1.5, -1.0/-1.0, -0.5/-0.5, 0.5/0.5, 1.0/1.0, 1.5/1.5, 2.0/2.0
+  } {
+    \draw (\x, 0.13) -- (\x, -0.13) node[below, font=\small] {$\xlabel$};
+  }
+
+  % A-axis ticks and labels every 100 (plotted in units of 100: y = A/100)
+  \foreach \y/\ylabel in {
+    -5/-500, -4/-400, -3/-300, -2/-200, -1/-100, 1/100, 2/200, 3/300, 4/400, 5/500, 6/600
+  } {
+    \draw (0.02, \y) -- (-0.02, \y) node[left, font=\small] {$\ylabel$};
+  }
+
+  % Full cubic curve: y = (3.7556R + 89.8519R^2 - 103.1R^3)/100
+  \draw[blue, thick, domain=-1.5:2.0, samples=250]
+    plot (\x, {(3.7556*(\x) + 89.8519*(\x)^2 - 103.1*(\x)^3)/100});
+
+  % First-quadrant portion (R &gt;= 0, A &gt;= 0, from R = 0 to root near R = 0.911467) in thicker red
+  \draw[red, ultra thick, domain=0:0.911467, samples=120]
+    plot (\x, {(3.7556*(\x) + 89.8519*(\x)^2 - 103.1*(\x)^3)/100});
+                \end{tikzpicture}
+            </latex-image>
+        </image>
+
+        <p>
+            The last graph is zoomed way out to show the function for <m>-5 \le R \le 5</m>. The values of <m>A</m> correspond to <m>a(-5) \approx 15115</m> and <m>a(5) \approx -10622</m> so we scaled the <m>A</m>-axis from -12000 to 16000. At this scale, we can hardly see that the small (red) piece of the graph corresponding to the realistic domain is above the <m>R</m>-axis.
+        </p>
+
+        <image>
+            <latex-image xml:id="tikz-8-1-domain-3">
+                \begin{tikzpicture}[x=0.85cm, y=0.5cm]
+  % Clip to plot area so cubic tails stay cleanly bounded
+  \clip (-5.6, -6.9) rectangle (6.2, 8.9);
+
+  % Gridlines: R from -5 to 5 (step 1), A from -12000 to 16000 (step 2000 -&gt; y in [-6, 8] by 1)
+  \foreach \x in {-5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5} {
+    \draw[gray!20, very thin] (\x, -6) -- (\x, 8);
+  }
+  \foreach \y in {-6, -5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5, 6, 7, 8} {
+    \draw[gray!35, very thin] (-5, \y) -- (5, \y);
+  }
+
+  % Axes
+  \draw[-&gt;, thick] (-5, 0) -- (5.6, 0) node[right, font=\small] {$R$ (cm)};
+  \draw[-&gt;, thick] (0, -6) -- (0, 8.6) node[above, font=\small] {$A$ (m/s)};
+
+  % R-axis ticks and labels every 1
+  \foreach \x in {-5, -4, -3, -2, -1, 1, 2, 3, 4, 5} {
+    \draw (\x, 0.18) -- (\x, -0.18) node[below, font=\footnotesize] {$\x$};
+  }
+
+  % A-axis ticks and labels every 2000 (y = A/2000 in steps of 1)
+  \foreach \y/\ylabel in {
+    -6/-12000, -5/-10000, -4/-8000, -3/-6000, -2/-4000, -1/-2000,
+    1/2000, 2/4000, 3/6000, 4/8000, 5/10000, 6/12000, 7/14000, 8/16000
+  } {
+    \draw (0.12, \y) -- (-0.12, \y) node[left, font=\footnotesize] {$\ylabel$};
+  }
+
+  % Full cubic curve on [-5, 5] (scaled so 1 unit in y = 2000 m/s)
+  \draw[blue, thick, domain=-5:5, samples=250]
+    plot (\x, {(3.7556*(\x) + 89.8519*(\x)^2 - 103.1*(\x)^3)/2000});
+
+  % First-quadrant portion (R &gt;= 0, A &gt;= 0, from R = 0 to root near R = 0.911467) in thicker red
+  \draw[red, ultra thick, domain=0:0.911467, samples=100]
+    plot (\x, {(3.7556*(\x) + 89.8519*(\x)^2 - 103.1*(\x)^3)/2000});
+                \end{tikzpicture}
+            </latex-image>
+        </image>
+    </subsection>
+
+    <subsection component="not-workbook">
+		<title>Do you know <ellipsis /></title>
+
+		<p>
+			<xi:include href="./dyk/dyk-Function_notation.ptx" />
+		</p>
+		<xi:include href="./NotSure.ptx" />
+	</subsection>
+
+	
+	<xi:include href="./exercises/ex-8-1-Function_notation.ptx" />
+
+	<xi:include href="./WYD.ptx" />
+		
+		
+	<subsection component="workbook">
+		<title>Do you know <ellipsis /></title>
+		<p>
+			<xi:include href="./dyk/dyk-Function_notation.ptx" />
+		</p>
+		<xi:include href="./NotSure.ptx" />
+	</subsection>
+
+</section>
