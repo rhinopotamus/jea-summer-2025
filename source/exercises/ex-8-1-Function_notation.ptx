@@ -15,7 +15,7 @@
         <p>
             <!-- workbook-->Samir is studying how student use of a lounge depends on the number of events hosted each month. Hosting a few events brings students to the lounge, but too many events is overwhelming and students go elsewhere. He calculates <m>S</m>, the average number of students per day using the lounge when there are <m>E</m> organized events that week. He names the function as <m>s</m> so that <m>S=s(E)</m> is a function of <m>E</m>. Based on a few weeks of data, he models the usage with the equation
             <md>
-                s(E) = .073E^{3} - 2.12E^{2} + 13.91E + 16.1
+                s(E) = 0.073E^{3} - 2.12E^{2} + 13.91E + 16.1
             </md>
         </p>
     </introduction>
@@ -81,7 +81,7 @@
             </md>
             and <m>D=d(S)</m>, then a reasonable model is
             <md>
-                d(S) = -.00145S^{4} + .0319S^{3} + 12.8
+                d(S) = -0.00145S^{4} + 0.0319S^{3} + 12.8
             </md>
             over the realistic domain of <m>8 \le S \le 22</m>.
         </p>
@@ -219,13 +219,13 @@
     </introduction>
     <task>
         <p>
-            Use successive approximation starting with <m>R=.7</m> and <m>R=.8</m> to solve <m>a(R) = 9</m>. Confirm <m>R \approx .77</m>, and include some in-between points.
+            Use successive approximation starting with <m>R=0.7</m> and <m>R=0.8</m> to solve <m>a(R) = 9</m>. Confirm <m>R \approx 0.77</m>, and include some in-between points.
         </p>
     </task>
 
     <task>
         <p>
-            Use successive approximation, starting with <m>R=.5</m> and <m>R= .6</m>, to find the maximum value of <m>a(R)</m> in the realistic domain. Hint: it's about .60. Check points on either side to be sure.
+            Use successive approximation, starting with <m>R=0.5</m> and <m>R= 0.6</m>, to find the maximum value of <m>a(R)</m> in the realistic domain. Hint: it's about 0.60. Check points on either side to be sure.
         </p>
     </task>
 </exercise>
