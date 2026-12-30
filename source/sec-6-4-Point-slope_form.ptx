@@ -1,10 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 
 <section xml:id="sec-6-4-Point-slope_form" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title component="not-workbook">Interlude: Point-slope equation of a line</title>
-    <title component="workbook">Interlude: Point-slope equation of a line - Practice exercises</title>
+    <title>Interlude: Point-slope equation of a line</title>
 
-    <subsection>
+    <subsection component="not-workbook">
         <title>Learning to make pasta</title>
 
         <p>
@@ -129,7 +128,7 @@
         </p>
     </subsection>
 
-    <subsection>
+    <subsection component="not-workbook">
         <title>Point-slope and slope-intercept equations</title>
 
         <p>

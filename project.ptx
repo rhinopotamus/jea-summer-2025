@@ -63,7 +63,7 @@
         />
 
 <!-- LaTeX targets, mostly for debugging-->
-<!--  
+ 
         <target 
             name="workbook-latex" 
             format="latex" 
@@ -72,12 +72,15 @@
             >
                 <stringparams latex.preamble.early="\usepackage{parskip}" />
         </target>
+        
+<!--         
         <target 
             name="fullprint-latex" 
             format="latex" 
             publication="publication-fullprint.ptx"
             xsl="custom-latex-fullprint.xsl" 
-        />
- -->
+        /> 
+-->
+
     </targets>
 </project>

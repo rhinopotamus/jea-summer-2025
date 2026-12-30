@@ -10,6 +10,7 @@
     </p>
 </introduction>
 
+<page>
     <exercise xml:id="design-business-point-slope">
         <introduction>
             <p>
@@ -26,9 +27,9 @@
                     </xref>.
                 </p>
             </aside>
-            
+    
         </introduction>
-        <task>
+        <task workspace="1.25in">
             <statement>
                 <p>
                     Using the variables
@@ -41,14 +42,14 @@
                 </p>
             </statement>
         </task>
-        <task>
+        <task workspace="1.25in">
             <statement>
                 <p>
                     What were Maryn's start-up costs? Hint: Use <m>H=0</m>.
                 </p>
             </statement>
         </task>
-        <task>
+        <task workspace="1.25in">
             <statement>
                 <p>
                     What will Maryn's profit be once she's logged 1000
@@ -56,7 +57,7 @@
                 </p>
             </statement>
         </task>
-        <task>
+        <task workspace="1.25in">
             <statement>
                 <p>
                     Use the distributive property and algebra to rewrite your
@@ -65,7 +66,9 @@
             </statement>
         </task>
     </exercise>
+</page>
 
+<page>
     <exercise xml:id="light-flashes-point-slope">
         <introduction>
             <p>
@@ -78,7 +81,7 @@
                 decrease the average by 3.5 points.
             </p>
         </introduction>
-        <task>
+        <task workspace="3.5in">
             <statement>
                 <p>
                     If what Huiyi read is correct, what would be a linear
@@ -88,11 +91,19 @@
                 </p>
             </statement>
         </task>
-        <task>
+        <task workspace="1.5in">
             <statement>
                 <p>
                     According to your equation, what is the predicted average
                     score if Huiyi introduces 8 flashes of light?
+                </p>
+            </statement>
+        </task>
+        <task workspace="1.5in">
+            <statement>
+                <p>
+                    According to your equation, what is the predicted average
+                    score if there are no distractions?
                 </p>
             </statement>
         </task>
@@ -104,7 +115,7 @@
                 <image component="workbook" source='GraphPaper.jpg' width="90%" />
             </statement>
         </task>
-        <task>
+        <task workspace="2in">
             <statement>
                 <p>
                     According to your graph, how many flashes of light result
@@ -112,7 +123,7 @@
                 </p>
             </statement>
         </task>
-        <task>
+        <task workspace="2in">
             <statement>
                 <p>
                     Set up and solve an equation to determine the number of
@@ -122,7 +133,9 @@
             </statement>
         </task>
     </exercise>
+</page>
 
+<page>
     <exercise xml:id="giant-panda-point-slope">
         <introduction>
             <p>
@@ -135,16 +148,24 @@
                 equation. There were approximately 1596 Giant Pandas in 2004 and
                 around 1864 Giant Pandas in 2025.
             </p>
-            <aside><p>Source: <url href="https://wwf.panda.org/what_we_do/endangered_species/giant_panda/panda/panda_survey">wwf.panda.org</url></p></aside>
+            <aside>
+                <p>
+                    Source: 
+                    <url href="https://wwf.panda.org/what_we_do/endangered_species/giant_panda/panda/panda_survey"
+                    visual="wwf.panda.org">
+                        wwf.panda.org
+                    </url>
+                </p>
+            </aside>
         </introduction>
-        <task>
+        <task workspace="1in">
             <statement>
                 <p>
                     Name the variables, measuring years since 2000.
                 </p>
             </statement>
         </task>
-        <task>
+        <task workspace="1in">
             <statement>
                 <p>
                     Assuming that the growth of the panda population is
@@ -152,7 +173,7 @@
                 </p>
             </statement>
         </task>
-        <task>
+        <task workspace="1in">
             <statement>
                 <p>
                     Use the point-slope equation of a line to write a linear
@@ -161,7 +182,7 @@
                 </p>
             </statement>
         </task>
-        <task>
+        <task workspace="1in">
             <statement>
                 <p>
                     Use the distributive property and algebra to simplify your
@@ -169,7 +190,7 @@
                 </p>
             </statement>
         </task>
-        <task>
+        <task workspace="1in">
             <statement>
                 <p>
                     What is the intercept of the line and what does it mean in
@@ -177,7 +198,7 @@
                 </p>
             </statement>
         </task>
-        <task>
+        <task workspace="0in">
             <statement>
                 <p>
                     What does your equation predict the Giant Panda population
@@ -194,7 +215,7 @@
                 <image component="workbook" source='GraphPaper.jpg' width="90%" />
             </statement>
         </task>
-        <task>
+        <task workspace="1in">
             <statement>
                 <p>
                     According to your graph, when did the panda population
@@ -203,7 +224,7 @@
                 </p>
             </statement>
         </task>
-        <task>
+        <task workspace="1in">
             <statement>
                 <p>
                     Set up and solve an equation to determine when the panda
@@ -211,7 +232,7 @@
                 </p>
             </statement>
         </task>
-        <task>
+        <task workspace="1in">
             <statement>
                 <p>
                     Set up and solve an equation to determine when the panda
@@ -220,7 +241,9 @@
             </statement>
         </task>
     </exercise>
+</page>
 
+<page>
     <exercise xml:id="sound-transmission-point-slope">
         <introduction>
             <p>
@@ -234,7 +257,7 @@
                 transmitted noise level.
             </p>
         </introduction>
-        <task>
+        <task workspace="1.5in">
             <statement>
                 <p>
                     Name the variables, including units. Use STC as the units
@@ -242,14 +265,14 @@
                 </p>
             </statement>
         </task>
-        <task>
+        <task workspace="1.5in">
             <statement>
                 <p>
                     Assuming STC increases linearly, what is the slope?
                 </p>
             </statement>
         </task>
-        <task>
+        <task workspace="1.5in">
             <statement>
                 <p>
                     Use the point-slope equation of a line to write an
@@ -257,7 +280,7 @@
                 </p>
             </statement>
         </task>
-        <task>
+        <task workspace="1.5in">
             <statement>
                 <p>
                     Which piece of information did you use as your point? Use
@@ -266,247 +289,248 @@
             </statement>
         </task>
     </exercise>
+</page>
 
-    <exercise component="not-workbook" xml:id="knit-scarf-point-slope">
-        <introduction>
+<exercise component="not-workbook" xml:id="knit-scarf-point-slope">
+    <introduction>
+        <p>
+            Haajira is knitting a scarf.  She's worked on it for two hours and has knit 10<dblprime/> so far.  It took her some time to get everything set up, but now that she's going, she  expects to knit about 7<dblprime/> per hour.
+        </p>
+    </introduction>
+    <task>
+        <statement>
             <p>
-                Haajira is knitting a scarf.  She's worked on it for two hours and has knit 10<dblprime/> so far.  It took her some time to get everything set up, but now that she's going, she  expects to knit about 7<dblprime/> per hour.
+                How long will Haajira's scarf be if she works another two hours?
             </p>
-        </introduction>
-        <task>
-            <statement>
-                <p>
-                    How long will Haajira's scarf be if she works another two hours?
-                </p>
-            </statement>
-        </task>
-        <task>
-            <statement>
-                <p>
-                    Name the variables, including units, and use the point-slope form of an equation to write an equation describing the dependence.
-                </p>
-            </statement>
-        </task>
-        <task>
-            <statement>
-                <p>
-                    Use the distributive property and algebra to rewrite your equation in slope-intercept (standard) form.  
-                </p>
-            </statement>
-        </task>
-        <task>
-            <statement>
-                <p>
-                    According to your equation in (c), what is the intercept?  Does that make sense in the story?  Explain.
-                </p>
-            </statement>
-        </task>
-        <task>
-            <statement>
-                <p>
-                    When will Haajira reach her target length of 5 feet?
-                </p>
-            </statement>
-        </task>
-    </exercise>
-    
-    <exercise xml:id="rental-car-point-slope">
-        <introduction>
+        </statement>
+    </task>
+    <task>
+        <statement>
             <p>
-                Nyong is going to visit friends for a week.  He has a flight but has not yet made arrangements to get a rental car. He'd like to rent a midsize SUV because he and his friends are going on a golf trip for the first 3 days.  He's not sure if he should just rent the car for the full week. Nyong looked online and found 3 days will cost $295 and the full week cost $444, both prices include all taxes and fees. Assume that cost increasing linearly in the number of days.
+                Name the variables, including units, and use the point-slope form of an equation to write an equation describing the dependence.
             </p>
-        </introduction>
-        <task>
-            <statement>
-                <p>
-                    Name the variables, including units.
-                </p>
-            </statement>
-        </task>
-        <task>
-            <statement>
-                <p>
-                    Find the slope of the line, including units.
-                </p>
-            </statement>
-        </task>
-        <task>
-            <statement>
-                <p>
-                    What would renting a car for 10 days cost?
-                </p>
-            </statement>
-        </task>
-        <task>
-            <statement>
-                <p>
-                    Write the point-slope form of the line using the data for 3 days.
-                </p>
-            </statement>
-        </task>
-        <task>
-            <statement>
-                <p>
-                    Write the point-slope form of the line using the data for a week.
-                </p>
-            </statement>
-        </task>
-        <task>
-            <statement>
-                <p>
-                    Use algebra to rewrite each equation in slope-intercept (standard) form.
-                </p>
-            </statement>
-        </task>
-    </exercise>
+        </statement>
+    </task>
+    <task>
+        <statement>
+            <p>
+                Use the distributive property and algebra to rewrite your equation in slope-intercept (standard) form.  
+            </p>
+        </statement>
+    </task>
+    <task>
+        <statement>
+            <p>
+                According to your equation in (c), what is the intercept?  Does that make sense in the story?  Explain.
+            </p>
+        </statement>
+    </task>
+    <task>
+        <statement>
+            <p>
+                When will Haajira reach her target length of 5 feet?
+            </p>
+        </statement>
+    </task>
+</exercise>
 
-    <exercise xml:id="canopy-height-point-slope">
-        <introduction>
+<exercise component="not-workbook" xml:id="rental-car-point-slope">
+    <introduction>
+        <p>
+            Nyong is going to visit friends for a week.  He has a flight but has not yet made arrangements to get a rental car. He'd like to rent a midsize SUV because he and his friends are going on a golf trip for the first 3 days.  He's not sure if he should just rent the car for the full week. Nyong looked online and found 3 days will cost $295 and the full week cost $444, both prices include all taxes and fees. Assume that cost increasing linearly in the number of days.
+        </p>
+    </introduction>
+    <task>
+        <statement>
             <p>
-                Ecologists studying mountain ecosystems observe that trees grow shorter at higher elevations. A research team found that at an elevation of 1,200 feet, the canopy height is around 150 feet. Their data show that above this elevation, the canopy height decreases at a constant rate of 0.02 feet for every additional foot of elevation.
+                Name the variables, including units.
             </p>
-        </introduction>
-        <task>
-            <statement>
-                <p>
-                    Name the variables, including units, and write a linear model for this story using the point-slope equation of a line.
-                </p>
-            </statement>
-        </task>
-        <task>
-            <statement>
-                <p>
-                    What does your equation predict for canopy height at an elevation of 2500 feet?
-                </p>
-            </statement>
-        </task>
-        <task>
-            <statement>
-                <p>
-                    What is the intercept, what would it mean in the story, and do you think it's realistic? 
-                </p>
-            </statement>
-        </task>
-        <task>
-            <statement>
-                <p>
-                    Using the distributive property and algebra, rewrite the equation in slope-intercept (standard) form. Hint: make sure your equation includes your answer to (c).
-                </p>
-            </statement>
-        </task>
-        <task>
-            <statement>
-                <p>
-                    Draw a graph illustrating the dependence.
-                </p>
-            </statement>
-        </task>
-        <task>
-            <statement>
-                <p>
-                    Set up and solve an equation to determine the elevation of a forest with canopy height of 130 feet.  Check that your answer agrees with your graph.
-                </p>
-            </statement>
-        </task>
-    </exercise>
+        </statement>
+    </task>
+    <task>
+        <statement>
+            <p>
+                Find the slope of the line, including units.
+            </p>
+        </statement>
+    </task>
+    <task>
+        <statement>
+            <p>
+                What would renting a car for 10 days cost?
+            </p>
+        </statement>
+    </task>
+    <task>
+        <statement>
+            <p>
+                Write the point-slope form of the line using the data for 3 days.
+            </p>
+        </statement>
+    </task>
+    <task>
+        <statement>
+            <p>
+                Write the point-slope form of the line using the data for a week.
+            </p>
+        </statement>
+    </task>
+    <task>
+        <statement>
+            <p>
+                Use algebra to rewrite each equation in slope-intercept (standard) form.
+            </p>
+        </statement>
+    </task>
+</exercise>
 
-    <exercise xml:id="voter-registration-point-slope">
-        <introduction>
+<exercise component="not-workbook" xml:id="canopy-height-point-slope">
+    <introduction>
+        <p>
+            Ecologists studying mountain ecosystems observe that trees grow shorter at higher elevations. A research team found that at an elevation of 1,200 feet, the canopy height is around 150 feet. Their data show that above this elevation, the canopy height decreases at a constant rate of 0.02 feet for every additional foot of elevation.
+        </p>
+    </introduction>
+    <task>
+        <statement>
             <p>
-                A citizen's group is working to register people to vote across the county. After 3 weeks, they were able to lower the unregistered voters rate to 36%. Two weeks later (after 5 weeks total), they were able to lower the unregistered voters rate to 28%.
+                Name the variables, including units, and write a linear model for this story using the point-slope equation of a line.
             </p>
-        </introduction>
-        <task>
-            <statement>
-                <p>
-                    Name the variables, including units.
-                </p>
-            </statement>
-        </task>
-        <task>
-            <statement>
-                <p>
-                    Calculate the slope, including units.
-                </p>
-            </statement>
-        </task>
-        <task>
-            <statement>
-                <p>
-                    Write an equation describing the dependence using the point-slope equation of the line.
-                </p>
-            </statement>
-        </task>
-        <task>
-            <statement>
-                <p>
-                    Use the other point to check your equation.
-                </p>
-            </statement>
-        </task>
-        <task>
-            <statement>
-                <p>
-                    According to your equation, what was the unregistered voter rate when they started?
-                </p>
-            </statement>
-        </task>
-    </exercise>
+        </statement>
+    </task>
+    <task>
+        <statement>
+            <p>
+                What does your equation predict for canopy height at an elevation of 2500 feet?
+            </p>
+        </statement>
+    </task>
+    <task>
+        <statement>
+            <p>
+                What is the intercept, what would it mean in the story, and do you think it's realistic? 
+            </p>
+        </statement>
+    </task>
+    <task>
+        <statement>
+            <p>
+                Using the distributive property and algebra, rewrite the equation in slope-intercept (standard) form. Hint: make sure your equation includes your answer to (c).
+            </p>
+        </statement>
+    </task>
+    <task>
+        <statement>
+            <p>
+                Draw a graph illustrating the dependence.
+            </p>
+        </statement>
+    </task>
+    <task>
+        <statement>
+            <p>
+                Set up and solve an equation to determine the elevation of a forest with canopy height of 130 feet.  Check that your answer agrees with your graph.
+            </p>
+        </statement>
+    </task>
+</exercise>
 
-    <exercise xml:id="fun-card-point-slope">
-        <introduction>
+<exercise component="not-workbook" xml:id="voter-registration-point-slope">
+    <introduction>
+        <p>
+            A citizen's group is working to register people to vote across the county. After 3 weeks, they were able to lower the unregistered voters rate to 36%. Two weeks later (after 5 weeks total), they were able to lower the unregistered voters rate to 28%.
+        </p>
+    </introduction>
+    <task>
+        <statement>
             <p>
-                Zaneta and Melia are so excited!  It's time for the Minnesota State Fair.  They are especially looking forward to riding the Midway rides.  They can buy a Fun Card for $44 which is worth 40 tickets or Fun Card for $70 which is worth 80 tickets. (So you know, each ride itself costs 4-8 tickets so they use up tickets pretty quickly.)  Assume that the price of a Fun Card is a linear function of the number of tickets it's worth.
+                Name the variables, including units.
             </p>
-        </introduction>
-        <task>
-            <statement>
-                <p>
-                    Name the variables, including units.
-                </p>
-            </statement>
-        </task>
-        <task>
-            <statement>
-                <p>
-                    Calculate the slope, including units.
-                </p>
-            </statement>
-        </task>
-        <task>
-            <statement>
-                <p>
-                    Write an equation describing the dependence using the point-slope equation of the line.
-                </p>
-            </statement>
-        </task>
-        <task>
-            <statement>
-                <p>
-                    What is the intercept of the line?
-                </p>
-            </statement>
-        </task>
-        <task>
-            <statement>
-                <p>
-                    Draw a graph illustrating the dependence. Your graph should include the two points of information and the intercept.
-                </p>
-            </statement>
-        </task>
-        <task>
-            <statement>
-                <p>
-                    Based on your line, how many tickets should a $100 Fun Card be worth?
-                </p>
-            </statement>
-        </task>
-        <task>
-            <statement>
-                <p>
-                    Set up and solve an equation to find the number of tickets for a $100 Fun Card.
-                </p>
-            </statement>
-        </task>
-    </exercise>
+        </statement>
+    </task>
+    <task>
+        <statement>
+            <p>
+                Calculate the slope, including units.
+            </p>
+        </statement>
+    </task>
+    <task>
+        <statement>
+            <p>
+                Write an equation describing the dependence using the point-slope equation of the line.
+            </p>
+        </statement>
+    </task>
+    <task>
+        <statement>
+            <p>
+                Use the other point to check your equation.
+            </p>
+        </statement>
+    </task>
+    <task>
+        <statement>
+            <p>
+                According to your equation, what was the unregistered voter rate when they started?
+            </p>
+        </statement>
+    </task>
+</exercise>
+
+<exercise component="not-workbook" xml:id="fun-card-point-slope">
+    <introduction>
+        <p>
+            Zaneta and Melia are so excited!  It's time for the Minnesota State Fair.  They are especially looking forward to riding the Midway rides.  They can buy a Fun Card for $44 which is worth 40 tickets or Fun Card for $70 which is worth 80 tickets. (So you know, each ride itself costs 4-8 tickets so they use up tickets pretty quickly.)  Assume that the price of a Fun Card is a linear function of the number of tickets it's worth.
+        </p>
+    </introduction>
+    <task>
+        <statement>
+            <p>
+                Name the variables, including units.
+            </p>
+        </statement>
+    </task>
+    <task>
+        <statement>
+            <p>
+                Calculate the slope, including units.
+            </p>
+        </statement>
+    </task>
+    <task>
+        <statement>
+            <p>
+                Write an equation describing the dependence using the point-slope equation of the line.
+            </p>
+        </statement>
+    </task>
+    <task>
+        <statement>
+            <p>
+                What is the intercept of the line?
+            </p>
+        </statement>
+    </task>
+    <task>
+        <statement>
+            <p>
+                Draw a graph illustrating the dependence. Your graph should include the two points of information and the intercept.
+            </p>
+        </statement>
+    </task>
+    <task>
+        <statement>
+            <p>
+                Based on your line, how many tickets should a $100 Fun Card be worth?
+            </p>
+        </statement>
+    </task>
+    <task>
+        <statement>
+            <p>
+                Set up and solve an equation to find the number of tickets for a $100 Fun Card.
+            </p>
+        </statement>
+    </task>
+</exercise>
 </exercises>
