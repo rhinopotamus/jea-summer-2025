@@ -16,7 +16,7 @@
             <!--workbook-->Ming is curious about when his best study times are throughout the day. Every hour from 8 AM to 1 AM he completes an online cognitive test scored from 0-100. He repeats this over several days and records the average score at each time. He makes a graph of <m>S=s(H)</m>, his average score at <m>H</m> hours after 8 AM. The graph is essentially putting a smooth curve through the points Ming observed.
         </p>
         <aside>
-            <p>Story also appears in 8.2.</p>
+            <p>Story also appears in <xref ref="sec-8-2-Function_families" text="type-global"/>.</p>
         </aside>
         <image>
             <latex-image xml:id="tikz-8-3-cognitive-test">
@@ -217,7 +217,7 @@
             where <m>D</m> is the horizontal distance (in feet) from where Dagan is standing and <m>H=h(D)</m> is the vertical height of the beanbag (also in feet) as it flies towards Gráinne's board.
         </p>
         <aside>
-            <p>This story also appears in 8.2 #5.</p>
+            <p>This story also appears in <xref ref="sec-8-2-Function_families" text="type-global" /> #5.</p>
         </aside>
     </introduction>
 
@@ -343,66 +343,66 @@
 
 <!-- not workbook -->
 <exercise xml:id="electric-scooter-describing-graphs" component="not-workbook">
-    <p>
-        Earlier this year Taylor tested how the speed at which she rides (<m>S</m> km/hr) determines the distance it will go on a single charge (<m>D</m> km). She found a reasonable model was
-        <md>
-            d(S) = -0.00145S^{4} + 0.0319S^{3} + 12.8
-        </md>
-        and graphed <m>D=d(S)</m> over <m>-15 &lt; D &lt; 25</m>. The part of the graph over the realistic domain of <m>8 \le S \le 22</m> is highlighted in red.
-    </p>
-
-    <aside>
-        <p>Story also appears in 8.1</p>
-    </aside>
-
-    <image>
-        <latex-image xml:id="tikz-8-3-scooter">
-            \begin{tikzpicture}
-    \draw[gray!30, very thin] (-3.30, -3.00) -- (-3.30, 3.00);
-    \draw[gray!30, very thin] (-2.20, -3.00) -- (-2.20, 3.00);
-    \draw[gray!30, very thin] (-1.10, -3.00) -- (-1.10, 3.00);
-    \draw[gray!30, very thin] (0.00, -3.00) -- (0.00, 3.00);
-    \draw[gray!30, very thin] (1.10, -3.00) -- (1.10, 3.00);
-    \draw[gray!30, very thin] (2.20, -3.00) -- (2.20, 3.00);
-    \draw[gray!30, very thin] (3.30, -3.00) -- (3.30, 3.00);
-    \draw[gray!30, very thin] (4.40, -3.00) -- (4.40, 3.00);
-    \draw[gray!30, very thin] (5.50, -3.00) -- (5.50, 3.00);
-    \draw[gray!30, very thin] (-3.30, -3.00) -- (5.50, -3.00);
-    \draw[gray!30, very thin] (-3.30, -2.40) -- (5.50, -2.40);
-    \draw[gray!30, very thin] (-3.30, -1.80) -- (5.50, -1.80);
-    \draw[gray!30, very thin] (-3.30, -1.20) -- (5.50, -1.20);
-    \draw[gray!30, very thin] (-3.30, -0.60) -- (5.50, -0.60);
-    \draw[gray!30, very thin] (-3.30, 0.00) -- (5.50, 0.00);
-    \draw[gray!30, very thin] (-3.30, 0.60) -- (5.50, 0.60);
-    \draw[gray!30, very thin] (-3.30, 1.20) -- (5.50, 1.20);
-    \draw[gray!30, very thin] (-3.30, 1.80) -- (5.50, 1.80);
-    \draw[gray!30, very thin] (-3.30, 2.40) -- (5.50, 2.40);
-    \draw[gray!30, very thin] (-3.30, 3.00) -- (5.50, 3.00);
-    \draw[-&gt;, thick] (-3.65, 0) -- (5.95, 0) node[right] {$S$};
-    \draw[-&gt;, thick] (0, -3.35) -- (0, 3.45) node[above] {$D$};
-    \draw (-3.30, 0.07) -- (-3.30, -0.07) node[below, font=\footnotesize] {$-15$};
-    \draw (-2.20, 0.07) -- (-2.20, -0.07) node[below, font=\footnotesize] {$-10$};
-    \draw (-1.10, 0.07) -- (-1.10, -0.07) node[below, font=\footnotesize] {$-5$};
-    \draw (1.10, 0.07) -- (1.10, -0.07) node[below, font=\footnotesize] {$5$};
-    \draw (2.20, 0.07) -- (2.20, -0.07) node[below, font=\footnotesize] {$10$};
-    \draw (3.30, 0.07) -- (3.30, -0.07) node[below, font=\footnotesize] {$15$};
-    \draw (4.40, 0.07) -- (4.40, -0.07) node[below, font=\footnotesize] {$20$};
-    \draw (5.50, 0.07) -- (5.50, -0.07) node[below, font=\footnotesize] {$25$};
-    \draw (0.07, -3.00) -- (-0.07, -3.00) node[left, font=\footnotesize] {$-50$};
-    \draw (0.07, -2.40) -- (-0.07, -2.40) node[left, font=\footnotesize] {$-40$};
-    \draw (0.07, -1.80) -- (-0.07, -1.80) node[left, font=\footnotesize] {$-30$};
-    \draw (0.07, -1.20) -- (-0.07, -1.20) node[left, font=\footnotesize] {$-20$};
-    \draw (0.07, -0.60) -- (-0.07, -0.60) node[left, font=\footnotesize] {$-10$};
-    \draw (0.07, 0.60) -- (-0.07, 0.60) node[left, font=\footnotesize] {$10$};
-    \draw (0.07, 1.20) -- (-0.07, 1.20) node[left, font=\footnotesize] {$20$};
-    \draw (0.07, 1.80) -- (-0.07, 1.80) node[left, font=\footnotesize] {$30$};
-    \draw (0.07, 2.40) -- (-0.07, 2.40) node[left, font=\footnotesize] {$40$};
-    \draw (0.07, 3.00) -- (-0.07, 3.00) node[left, font=\footnotesize] {$50$};
-    \draw[blue, thick] plot coordinates {(-2.41,-3.00) (-2.35,-2.71) (-2.30,-2.44) (-2.24,-2.19) (-2.18,-1.95) (-2.13,-1.72) (-2.07,-1.51) (-2.01,-1.31) (-1.96,-1.12) (-1.90,-0.95) (-1.84,-0.79) (-1.79,-0.64) (-1.73,-0.50) (-1.67,-0.37) (-1.62,-0.25) (-1.56,-0.13) (-1.50,-0.03) (-1.45,0.06) (-1.39,0.15) (-1.33,0.22) (-1.28,0.29) (-1.22,0.36) (-1.16,0.42) (-1.11,0.47) (-1.05,0.51) (-0.99,0.56) (-0.94,0.59) (-0.88,0.62) (-0.82,0.65) (-0.77,0.67) (-0.71,0.69) (-0.65,0.71) (-0.60,0.72) (-0.54,0.74) (-0.48,0.75) (-0.43,0.75) (-0.37,0.76) (-0.31,0.76) (-0.26,0.76) (-0.20,0.77) (-0.14,0.77) (-0.09,0.77) (-0.03,0.77) (0.03,0.77) (0.08,0.77) (0.14,0.77) (0.20,0.77) (0.25,0.77) (0.31,0.77) (0.37,0.78) (0.42,0.78) (0.48,0.79) (0.54,0.79) (0.59,0.80) (0.65,0.81) (0.71,0.82) (0.76,0.83) (0.82,0.85) (0.88,0.87) (0.93,0.89) (0.99,0.91) (1.04,0.93) (1.10,0.95) (1.16,0.98) (1.21,1.01) (1.27,1.04) (1.33,1.07) (1.38,1.11) (1.44,1.15) (1.50,1.19) (1.55,1.23) (1.61,1.27) (1.67,1.31) (1.72,1.36) (1.78,1.41) (1.84,1.46) (1.89,1.51) (1.95,1.56) (2.01,1.62) (2.06,1.67) (2.12,1.73) (2.18,1.79) (2.23,1.85) (2.29,1.91) (2.35,1.97) (2.40,2.03) (2.46,2.08) (2.52,2.14) (2.57,2.20) (2.63,2.26) (2.69,2.32) (2.74,2.38) (2.80,2.43) (2.86,2.49) (2.91,2.54) (2.97,2.59) (3.03,2.64) (3.08,2.68) (3.14,2.72) (3.20,2.76) (3.25,2.80) (3.31,2.83) (3.37,2.86) (3.42,2.88) (3.48,2.90) (3.54,2.91) (3.59,2.92) (3.65,2.92) (3.71,2.91) (3.76,2.90) (3.82,2.88) (3.88,2.85) (3.93,2.82) (3.99,2.77) (4.05,2.72) (4.10,2.66) (4.16,2.59) (4.22,2.50) (4.27,2.41) (4.33,2.31) (4.39,2.19) (4.44,2.06) (4.50,1.92) (4.56,1.76) (4.61,1.60) (4.67,1.41) (4.73,1.21) (4.78,1.00) (4.84,0.77) (4.90,0.52) (4.95,0.26) (5.01,-0.02) (5.07,-0.32) (5.12,-0.64) (5.18,-0.98) (5.24,-1.34) (5.29,-1.72) (5.35,-2.13) (5.41,-2.55) (5.46,-3.00)};
-    \draw[red, ultra thick] plot coordinates {(1.76,1.39) (1.81,1.44) (1.86,1.48) (1.92,1.53) (1.97,1.58) (2.02,1.63) (2.07,1.68) (2.13,1.74) (2.18,1.79) (2.23,1.84) (2.28,1.90) (2.33,1.95) (2.39,2.01) (2.44,2.06) (2.49,2.12) (2.54,2.17) (2.60,2.23) (2.65,2.28) (2.70,2.33) (2.75,2.38) (2.80,2.44) (2.86,2.48) (2.91,2.53) (2.96,2.58) (3.01,2.62) (3.07,2.67) (3.12,2.71) (3.17,2.74) (3.22,2.78) (3.27,2.81) (3.33,2.84) (3.38,2.86) (3.43,2.88) (3.48,2.90) (3.53,2.91) (3.59,2.92) (3.64,2.92) (3.69,2.91) (3.74,2.90) (3.80,2.89) (3.85,2.87) (3.90,2.84) (3.95,2.80) (4.00,2.76) (4.06,2.71) (4.11,2.65) (4.16,2.58) (4.21,2.51) (4.27,2.42) (4.32,2.33) (4.37,2.22) (4.42,2.11) (4.47,1.98) (4.53,1.85) (4.58,1.70) (4.63,1.54) (4.68,1.37) (4.74,1.18) (4.79,0.98) (4.84,0.77)};
-  \end{tikzpicture}
-        </latex-image>
-    </image>
+    <introduction>
+        <p>
+            Earlier this year Taylor tested how the speed at which she rides (<m>S</m> km/hr) determines the distance it will go on a single charge (<m>D</m> km). She found a reasonable model was
+            <md>
+                d(S) = -0.00145S^{4} + 0.0319S^{3} + 12.8
+            </md>
+            and graphed <m>D=d(S)</m> over <m>-15 &lt; D &lt; 25</m>. The part of the graph over the realistic domain of <m>8 \le S \le 22</m> is highlighted in red.
+        </p>
+        <aside>
+            <p>Story also appears in <xref ref="sec-8-1-Function_notation" text="type-global"/>.</p>
+        </aside>
+        <image>
+            <latex-image xml:id="tikz-8-3-scooter">
+                \begin{tikzpicture}
+        \draw[gray!30, very thin] (-3.30, -3.00) -- (-3.30, 3.00);
+        \draw[gray!30, very thin] (-2.20, -3.00) -- (-2.20, 3.00);
+        \draw[gray!30, very thin] (-1.10, -3.00) -- (-1.10, 3.00);
+        \draw[gray!30, very thin] (0.00, -3.00) -- (0.00, 3.00);
+        \draw[gray!30, very thin] (1.10, -3.00) -- (1.10, 3.00);
+        \draw[gray!30, very thin] (2.20, -3.00) -- (2.20, 3.00);
+        \draw[gray!30, very thin] (3.30, -3.00) -- (3.30, 3.00);
+        \draw[gray!30, very thin] (4.40, -3.00) -- (4.40, 3.00);
+        \draw[gray!30, very thin] (5.50, -3.00) -- (5.50, 3.00);
+        \draw[gray!30, very thin] (-3.30, -3.00) -- (5.50, -3.00);
+        \draw[gray!30, very thin] (-3.30, -2.40) -- (5.50, -2.40);
+        \draw[gray!30, very thin] (-3.30, -1.80) -- (5.50, -1.80);
+        \draw[gray!30, very thin] (-3.30, -1.20) -- (5.50, -1.20);
+        \draw[gray!30, very thin] (-3.30, -0.60) -- (5.50, -0.60);
+        \draw[gray!30, very thin] (-3.30, 0.00) -- (5.50, 0.00);
+        \draw[gray!30, very thin] (-3.30, 0.60) -- (5.50, 0.60);
+        \draw[gray!30, very thin] (-3.30, 1.20) -- (5.50, 1.20);
+        \draw[gray!30, very thin] (-3.30, 1.80) -- (5.50, 1.80);
+        \draw[gray!30, very thin] (-3.30, 2.40) -- (5.50, 2.40);
+        \draw[gray!30, very thin] (-3.30, 3.00) -- (5.50, 3.00);
+        \draw[-&gt;, thick] (-3.65, 0) -- (5.95, 0) node[right] {$S$};
+        \draw[-&gt;, thick] (0, -3.35) -- (0, 3.45) node[above] {$D$};
+        \draw (-3.30, 0.07) -- (-3.30, -0.07) node[below, font=\footnotesize] {$-15$};
+        \draw (-2.20, 0.07) -- (-2.20, -0.07) node[below, font=\footnotesize] {$-10$};
+        \draw (-1.10, 0.07) -- (-1.10, -0.07) node[below, font=\footnotesize] {$-5$};
+        \draw (1.10, 0.07) -- (1.10, -0.07) node[below, font=\footnotesize] {$5$};
+        \draw (2.20, 0.07) -- (2.20, -0.07) node[below, font=\footnotesize] {$10$};
+        \draw (3.30, 0.07) -- (3.30, -0.07) node[below, font=\footnotesize] {$15$};
+        \draw (4.40, 0.07) -- (4.40, -0.07) node[below, font=\footnotesize] {$20$};
+        \draw (5.50, 0.07) -- (5.50, -0.07) node[below, font=\footnotesize] {$25$};
+        \draw (0.07, -3.00) -- (-0.07, -3.00) node[left, font=\footnotesize] {$-50$};
+        \draw (0.07, -2.40) -- (-0.07, -2.40) node[left, font=\footnotesize] {$-40$};
+        \draw (0.07, -1.80) -- (-0.07, -1.80) node[left, font=\footnotesize] {$-30$};
+        \draw (0.07, -1.20) -- (-0.07, -1.20) node[left, font=\footnotesize] {$-20$};
+        \draw (0.07, -0.60) -- (-0.07, -0.60) node[left, font=\footnotesize] {$-10$};
+        \draw (0.07, 0.60) -- (-0.07, 0.60) node[left, font=\footnotesize] {$10$};
+        \draw (0.07, 1.20) -- (-0.07, 1.20) node[left, font=\footnotesize] {$20$};
+        \draw (0.07, 1.80) -- (-0.07, 1.80) node[left, font=\footnotesize] {$30$};
+        \draw (0.07, 2.40) -- (-0.07, 2.40) node[left, font=\footnotesize] {$40$};
+        \draw (0.07, 3.00) -- (-0.07, 3.00) node[left, font=\footnotesize] {$50$};
+        \draw[blue, thick] plot coordinates {(-2.41,-3.00) (-2.35,-2.71) (-2.30,-2.44) (-2.24,-2.19) (-2.18,-1.95) (-2.13,-1.72) (-2.07,-1.51) (-2.01,-1.31) (-1.96,-1.12) (-1.90,-0.95) (-1.84,-0.79) (-1.79,-0.64) (-1.73,-0.50) (-1.67,-0.37) (-1.62,-0.25) (-1.56,-0.13) (-1.50,-0.03) (-1.45,0.06) (-1.39,0.15) (-1.33,0.22) (-1.28,0.29) (-1.22,0.36) (-1.16,0.42) (-1.11,0.47) (-1.05,0.51) (-0.99,0.56) (-0.94,0.59) (-0.88,0.62) (-0.82,0.65) (-0.77,0.67) (-0.71,0.69) (-0.65,0.71) (-0.60,0.72) (-0.54,0.74) (-0.48,0.75) (-0.43,0.75) (-0.37,0.76) (-0.31,0.76) (-0.26,0.76) (-0.20,0.77) (-0.14,0.77) (-0.09,0.77) (-0.03,0.77) (0.03,0.77) (0.08,0.77) (0.14,0.77) (0.20,0.77) (0.25,0.77) (0.31,0.77) (0.37,0.78) (0.42,0.78) (0.48,0.79) (0.54,0.79) (0.59,0.80) (0.65,0.81) (0.71,0.82) (0.76,0.83) (0.82,0.85) (0.88,0.87) (0.93,0.89) (0.99,0.91) (1.04,0.93) (1.10,0.95) (1.16,0.98) (1.21,1.01) (1.27,1.04) (1.33,1.07) (1.38,1.11) (1.44,1.15) (1.50,1.19) (1.55,1.23) (1.61,1.27) (1.67,1.31) (1.72,1.36) (1.78,1.41) (1.84,1.46) (1.89,1.51) (1.95,1.56) (2.01,1.62) (2.06,1.67) (2.12,1.73) (2.18,1.79) (2.23,1.85) (2.29,1.91) (2.35,1.97) (2.40,2.03) (2.46,2.08) (2.52,2.14) (2.57,2.20) (2.63,2.26) (2.69,2.32) (2.74,2.38) (2.80,2.43) (2.86,2.49) (2.91,2.54) (2.97,2.59) (3.03,2.64) (3.08,2.68) (3.14,2.72) (3.20,2.76) (3.25,2.80) (3.31,2.83) (3.37,2.86) (3.42,2.88) (3.48,2.90) (3.54,2.91) (3.59,2.92) (3.65,2.92) (3.71,2.91) (3.76,2.90) (3.82,2.88) (3.88,2.85) (3.93,2.82) (3.99,2.77) (4.05,2.72) (4.10,2.66) (4.16,2.59) (4.22,2.50) (4.27,2.41) (4.33,2.31) (4.39,2.19) (4.44,2.06) (4.50,1.92) (4.56,1.76) (4.61,1.60) (4.67,1.41) (4.73,1.21) (4.78,1.00) (4.84,0.77) (4.90,0.52) (4.95,0.26) (5.01,-0.02) (5.07,-0.32) (5.12,-0.64) (5.18,-0.98) (5.24,-1.34) (5.29,-1.72) (5.35,-2.13) (5.41,-2.55) (5.46,-3.00)};
+        \draw[red, ultra thick] plot coordinates {(1.76,1.39) (1.81,1.44) (1.86,1.48) (1.92,1.53) (1.97,1.58) (2.02,1.63) (2.07,1.68) (2.13,1.74) (2.18,1.79) (2.23,1.84) (2.28,1.90) (2.33,1.95) (2.39,2.01) (2.44,2.06) (2.49,2.12) (2.54,2.17) (2.60,2.23) (2.65,2.28) (2.70,2.33) (2.75,2.38) (2.80,2.44) (2.86,2.48) (2.91,2.53) (2.96,2.58) (3.01,2.62) (3.07,2.67) (3.12,2.71) (3.17,2.74) (3.22,2.78) (3.27,2.81) (3.33,2.84) (3.38,2.86) (3.43,2.88) (3.48,2.90) (3.53,2.91) (3.59,2.92) (3.64,2.92) (3.69,2.91) (3.74,2.90) (3.80,2.89) (3.85,2.87) (3.90,2.84) (3.95,2.80) (4.00,2.76) (4.06,2.71) (4.11,2.65) (4.16,2.58) (4.21,2.51) (4.27,2.42) (4.32,2.33) (4.37,2.22) (4.42,2.11) (4.47,1.98) (4.53,1.85) (4.58,1.70) (4.63,1.54) (4.68,1.37) (4.74,1.18) (4.79,0.98) (4.84,0.77)};
+          \end{tikzpicture}
+            </latex-image>
+        </image>
+    </introduction>
 
     <task>
         <p>
@@ -438,7 +438,7 @@
             </md>
         </p>
         <aside>
-            <p>Story also appears in 8.2</p>
+            <p>Story also appears in <xref ref="sec-8-2-Function_families" text="type-global"/>.</p>
         </aside>
     </introduction>
 
@@ -490,7 +490,7 @@
         </p>
         <aside>
             <p>
-                Story also appears in 8.2
+                Story also appears in <xref ref="sec-8-2-Function_families" text="type-global"/>.
             </p>
         </aside>
     </introduction>
@@ -536,7 +536,7 @@
         </p>
         <aside>
             <p>
-                Story also appears in 8.2
+                Story also appears in <xref ref="sec-8-2-Function_families" text="type-global"/>.
             </p>
         </aside>
     </introduction>

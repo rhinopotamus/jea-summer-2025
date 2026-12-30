@@ -88,64 +88,59 @@
             Each of these populations is being modeled by an <alert>exponential function</alert>.
         </p>
     </introduction>
-    <p>
-        
-        <ol>
-            <task>
-                <p>
-                    Evaluate <m>D=a(Y)</m>, <m>D=b(Y)</m>, <m>D=c(Y)</m>, and <m>D=d(Y)</m> at <m>Y = 0, 5,10</m>. Display your answers in a table.
-                </p>
-            </task>
+    <task>
+        <p>
+            Evaluate <m>D=a(Y)</m>, <m>D=b(Y)</m>, <m>D=c(Y)</m>, and <m>D=d(Y)</m> at <m>Y = 0, 5,10</m>. Display your answers in a table.
+        </p>
+    </task>
 
-            <task>
-                <p>
-                    What were the initial populations in each location when monitoring began?
-                </p>
-            </task>
+    <task>
+        <p>
+            What were the initial populations in each location when monitoring began?
+        </p>
+    </task>
 
-            <task>
-                <p>
-                    Which location had the highest population after <m>10</m> years, and which location had the smallest?
-                </p>
-            </task>
+    <task>
+        <p>
+            Which location had the highest population after <m>10</m> years, and which location had the smallest?
+        </p>
+    </task>
 
-            <task>
-                <p>
-                    Which population is growing fastest (such as on protected land with low hunting pressure and plenty of forage) and which population is growing more slowly (such as where a regulated hunt keeps growth modest)?
-                </p>
-            </task>
+    <task>
+        <p>
+            Which population is growing fastest (such as on protected land with low hunting pressure and plenty of forage) and which population is growing more slowly (such as where a regulated hunt keeps growth modest)?
+        </p>
+    </task>
 
-            <task>
-                <p>
-                    Which population is shrinking slowly (such as during a dry year with reduced browse), and which is shrinking rapidly (such as from severe winters/food shortages and predators)?
-                </p>
-            </task>
+    <task>
+        <p>
+            Which population is shrinking slowly (such as during a dry year with reduced browse), and which is shrinking rapidly (such as from severe winters/food shortages and predators)?
+        </p>
+    </task>
 
-            <task>
-                <p>
-                    Graph all four functions on the same set of axes over the realistic domain of <m>0 \le Y \le 10</m>, choosing a vertical scale for <m>D</m> that fits all four graphs cleanly.
-                </p>
-            </task>
+    <task>
+        <p>
+            Graph all four functions on the same set of axes over the realistic domain of <m>0 \le Y \le 10</m>, choosing a vertical scale for <m>D</m> that fits all four graphs cleanly.
+        </p>
+    </task>
 
-            <task>
-                <p>
-                    Now graph all functions for <m>-10 \le Y \le 15</m> using a vertical scale that shows the full spread of values (for example, <m>0 \le D \le 400</m>).
-                </p>
-            </task>
+    <task>
+        <p>
+            Now graph all functions for <m>-10 \le Y \le 15</m> using a vertical scale that shows the full spread of values (for example, <m>0 \le D \le 400</m>).
+        </p>
+    </task>
 
-            <task>
-                <p>
-                    Each of these exponential equations has the form <m>D = ag^{Y}</m>. Determine the value of the growth factor <m>g</m> in each equation and the corresponding annual percent increase or decrease. How can you see the influence of the constant <m>g</m> on the graph?
-                </p>
-            </task>
+    <task>
+        <p>
+            Each of these exponential equations has the form <m>D = ag^{Y}</m>. Determine the value of the growth factor <m>g</m> in each equation and the corresponding annual percent increase or decrease. How can you see the influence of the constant <m>g</m> on the graph?
+        </p>
+    </task>
 
-            <task>
-                <p>
-                    Determine the value of the constant <m>a</m> in each equation. What does <m>a</m> mean in the story, and how can you see its influence on the graph?
-                </p>
-            </task>
-        </ol>
-    </p>
+    <task>
+        <p>
+            Determine the value of the constant <m>a</m> in each equation. What does <m>a</m> mean in the story, and how can you see its influence on the graph?
+        </p>
+    </task>
 </exercise>
 
 <exercise xml:id="tea-function-families">
@@ -245,26 +240,26 @@
         <p>
             <!-- workbook-->Solana is modeling how daylight hours vary across the year depending on latitude and hemisphere. She measures daily hours of sunlight <m>S</m> as a function of <m>N</m>, the number of days since January 1, across four cities in North and South America.
             <ul>
-                <task>
+                <li>
                     <p>
                         <alert>Minneapolis:</alert> <m>m(N) = 3.45 \sin\big(0.986(N - 81)\big) + 12.25</m>
                     </p>
-                </task>
-                <task>
+                </li>
+                <li>
                     <p>
                         <alert>Oaxaca de Juárez:</alert> <m>x(N) = 1.00 \sin\big(0.986(N - 81)\big) + 12.00</m>
                     </p>
-                </task>
-                <task>
+                </li>
+                <li>
                     <p>
                         <alert>Quito:</alert> <m>q(N) = 0.05 \sin\big(0.986(N - 81)\big) + 12.10</m>
                     </p>
-                </task>
-                <task>
+                </li>
+                <li>
                     <p>
                         <alert>Buenos Aires:</alert> <m>b(N) = -2.35 \sin\big(0.986(N - 81)\big) + 12.15</m>
                     </p>
-                </task>
+                </li>
             </ul>
             The input of each sine function is in degrees.
         </p>
@@ -452,31 +447,31 @@
         <p>
             Here <m>S</m> is Ming's average score at <m>H</m> hours after 8 AM. Ming compares five different polynomial models for the data.
             <ul>
-                <task>
+                <li>
                     <p>
                         <alert>Quadratic:</alert> <m>q(H) = -0.35H^{2} + 4.2H + 57.5</m>
                     </p>
-                </task>
-                <task>
+                </li>
+                <li>
                     <p>
                         <alert>Cubic:</alert> <m>c(H) = -0.012H^{3} - 0.14H^{2} + 3.8H + 57.0</m>
                     </p>
-                </task>
-                <task>
+                </li>
+                <li>
                     <p>
                         <alert>Quartic:</alert> <m>t(H) = -0.0085H^{4} + 0.28H^{3} - 3.1H^{2} + 12.5H + 54.0</m>
                     </p>
-                </task>
-                <task>
+                </li>
+                <li>
                     <p>
                         <alert>Quintic:</alert> <m>f(H) = 0.0019H^{5} - 0.085H^{4} + 1.34H^{3} - 9.0H^{2} + 24.2H + 52.5</m>
                     </p>
-                </task>
-                <task>
+                </li>
+                <li>
                     <p>
                         <alert>7th-degree polynomial:</alert> <m>p(H) = -0.000069H^{7} + 0.00424H^{6} - 0.10075H^{5} + 1.1555H^{4} - 6.4109H^{3} + 14.157H^{2} - 1.376H + 55.30</m>
                     </p>
-                </task>
+                </li>
             </ul>
         </p>
     </introduction>
