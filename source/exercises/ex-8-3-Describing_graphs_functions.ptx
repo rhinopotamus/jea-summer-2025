@@ -19,7 +19,7 @@
             <p>Story also appears in <xref ref="sec-8-2-Function_families" text="type-global"/>.</p>
         </aside>
         <image>
-            <latex-image xml:id="tikz-8-3-cognitive-test">
+            <latex-image label="tikz-8-3-cognitive-test">
         \begin{tikzpicture}
           \draw[gray!30] (1.0,0) -- (1.0,8.0);
           \draw[gray!30] (2.0,0) -- (2.0,8.0);
@@ -118,7 +118,7 @@
             <p>Story also appears in 6.4.</p>
         </aside>
         <image>
-            <latex-image xml:id="tikz-8-3-tides">
+            <latex-image label="tikz-8-3-tides">
                 \begin{tikzpicture}
           \draw[gray!25] (0.8,-3.5) -- (0.8,3.5);
           \draw[gray!25] (1.6,-3.5) -- (1.6,3.5);
@@ -277,7 +277,7 @@
 
     <task>
         <p>
-            Solving challenge: Use the quadratic formula to solve <m>h(D)=0</m> and confirm that your answers make sense on the zoomed out graph. Forgot the formula? It's in 3.5.
+            Solving challenge: Use the quadratic formula to solve <m>h(D)=0</m> and confirm that your answers make sense on the zoomed out graph. Forgot the formula? It's in <xref ref="sec-3-5-Solving_quadratic_equations" text="type-global"/>.
         </p>
     </task>
 </exercise>
@@ -355,7 +355,7 @@
             <p>Story also appears in <xref ref="sec-8-1-Function_notation" text="type-global"/>.</p>
         </aside>
         <image>
-            <latex-image xml:id="tikz-8-3-scooter">
+            <latex-image label="tikz-8-3-scooter">
                 \begin{tikzpicture}
         \draw[gray!30, very thin] (-3.30, -3.00) -- (-3.30, 3.00);
         \draw[gray!30, very thin] (-2.20, -3.00) -- (-2.20, 3.00);
@@ -444,7 +444,7 @@
 
     <task>
         <p>
-            How much did Foung initial put on the prepaid card and how much did he estimate he would spend each week? Don't forget the units.
+            How much did Foung initially put on the prepaid card and how much did he estimate he would spend each week? Don't forget the units.
         </p>
     </task>
 

@@ -160,7 +160,7 @@
         </p>
 
         <image>
-            <latex-image xml:id="tikz-7-4-scatter-plot">
+            <latex-image label="tikz-7-4-scatter-plot">
             \begin{tikzpicture}[x=0.45cm, y=1.8cm]
                 % Grid (x step = 1, y step = 0.2, y max = 3.2)
                 \draw[gray!20, very thin, xstep=1, ystep=0.2] (0,0) grid (20,3.2);
@@ -206,7 +206,7 @@
         </p>
     
         <image>
-            <latex-image xml:id="tikz-7-4-smooth-curve">
+            <latex-image label="tikz-7-4-smooth-curve">
             \begin{tikzpicture}[x=0.45cm, y=1.8cm]
                 % Grid (x step = 1, y step = 0.2, y max = 3.2)
                 \draw[gray!20, very thin, xstep=1, ystep=0.2] (0,0) grid (20,3.2);
@@ -306,7 +306,7 @@
         </p>
 
         <image>
-            <latex-image xml:id="tikz-7-4-mid-amp-period">
+            <latex-image label="tikz-7-4-mid-amp-period">
             \begin{tikzpicture}[x=0.45cm, y=1.8cm]
                 % Grid (x step = 1, y step = 0.2, y max = 3.2)
                 \draw[gray!20, very thin, xstep=1, ystep=0.2] (0,0) grid (20,3.2);

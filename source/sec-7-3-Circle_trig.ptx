@@ -14,7 +14,7 @@
 		<figure xml:id="fig_ferris">
 			<caption>Dimensions of a Ferris Wheel.</caption>
 			<image>
-				<latex-image xml:id="tikz-7-3-ferris">
+				<latex-image label="tikz-7-3-ferris">
 				\begin{tikzpicture}[&gt;=stealth, scale=0.07]
 					% Define key Y-coordinates (heights)
 					\def\groundY{0}
@@ -90,7 +90,7 @@
 		</p>
 
 		<image width='60%'>
-			<latex-image xml:id="tikz-7-3-ferris-30-deg">
+			<latex-image label="tikz-7-3-ferris-30-deg">
 			\begin{tikzpicture}[scale=0.1, &gt;=stealth]
 				% Coordinates for 30-60-90 triangle
 				% Base = 47 * cos(30) = 40.703 ft
@@ -230,7 +230,7 @@
 		</p>
 
 		<image>
-			<latex-image xml:id="tikz-7-3-radius-in-circle">
+			<latex-image label="tikz-7-3-radius-in-circle">
 			\begin{tikzpicture}[&gt;=stealth, scale=2.0]
 				% Grid / Axes
 				\draw[-&gt;, thick] (-1.4, 0) -- (1.4, 0) node[right] {$x$};
@@ -314,7 +314,7 @@
 		</p>
 
 		<image>
-			<latex-image xml:id="tikz-7-3-10-cm">
+			<latex-image label="tikz-7-3-10-cm">
 			\begin{tikzpicture}[&gt;=stealth, scale=2.0]
 				% Grid / Axes
 				\draw[-&gt;, thick] (-1.4, 0) -- (1.4, 0) node[right] {$x$};

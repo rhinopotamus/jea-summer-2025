@@ -78,7 +78,7 @@
             Nahiz drew a graph showing three years of expected revenue if Sara's model continues.
         </p>
         <image>
-            <latex-image xml:id="tikz-7-4-latte-revenue">
+            <latex-image label="tikz-7-4-latte-revenue">
             \begin{tikzpicture}[xscale=0.2333, yscale=0.35]
                 % Grid lines (horizontal)
                 \draw[gray!20, line width=0.4pt] (0,2) -- (36,2);
@@ -292,7 +292,7 @@
             Here's a graph of this function for three years.
         </p>
         <image>
-            <latex-image xml:id="tikz-7-4-food-bank">
+            <latex-image label="tikz-7-4-food-bank">
             \begin{tikzpicture}[xscale=0.22, yscale=0.018]
                 % Vertical Graph Paper Lines (Every 3 months from M = 0 to 36)
                 \foreach \x in {0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36} {

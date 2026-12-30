@@ -20,7 +20,7 @@
         </p>
 
         <image>
-            <latex-image xml:id="tikz-8-3-altin">
+            <latex-image label="tikz-8-3-altin">
                 \begin{tikzpicture}[xscale=0.28, yscale=0.45]
   % Gridlines every 1 unit along M (0 to 30) and t(M) (-4 to 8)
   \foreach \x in {0, 1, ..., 30} {

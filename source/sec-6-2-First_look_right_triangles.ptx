@@ -16,7 +16,7 @@
       practice. How far is that?
     </p>
       <image width="70%">
-        <latex-image xml:id="tikz-6-2-soccer-field">
+        <latex-image label="tikz-6-2-soccer-field">
         \begin{tikzpicture}[line width=1.5pt, scale = .5]
           \draw (0,0) rectangle (11.7,6.5);
           \draw[\lt -, \gt =stealth, line width=0.8pt] (0, -1) -- (4.9, -1);
@@ -83,7 +83,7 @@
       angle.
     </p>
     <image width="70%">
-      <latex-image xml:id="tikz-6-2-triangle">
+      <latex-image label="tikz-6-2-triangle">
         \begin{tikzpicture}[line width=1.5pt, scale = .5]
           \draw (0,0) -- (0,6.5);
           \draw (0,0) -- (11.7,0);
@@ -130,7 +130,7 @@
       opposite the right angle.
     </p>
       <image width="30%">
-        <latex-image xml:id="tikz-6-2-ladder">
+        <latex-image label="tikz-6-2-ladder">
           \begin{tikzpicture}[line width=1.5pt, scale = .5]
             \draw (0,0) -- (4,0);
             \draw (4,0) -- (4,15.491);
@@ -183,7 +183,7 @@
     </p>
 
     <image>
-      <latex-image xml:id="tikz-6-2-proof">
+      <latex-image label="tikz-6-2-proof">
         \begin{tikzpicture}[scale=0.6, line width=1.5pt]
           \def\a{2}
           \def\b{4}

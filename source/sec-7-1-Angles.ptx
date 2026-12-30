@@ -53,7 +53,7 @@
         </p>
 
         <image width="60%">
-            <latex-image xml:id="tikz-7-1-bungalow-roof">
+            <latex-image label="tikz-7-1-bungalow-roof">
             \begin{tikzpicture}
                 % Coordinates
                 \coordinate (A) at (0, 0);
@@ -84,7 +84,7 @@
         </p>
 
         <image width="60%">
-            <latex-image xml:id="tikz-7-1-bungalow-roof-sides">
+            <latex-image label="tikz-7-1-bungalow-roof-sides">
             \begin{tikzpicture}
                 % Coordinates
                 \coordinate (A) at (0, 0);
@@ -127,7 +127,7 @@
         </p>
 
         <image width="60%">
-            <latex-image xml:id="tikz-7-1-special-triangle">
+            <latex-image label="tikz-7-1-special-triangle">
             \begin{tikzpicture}
                 % Coordinates
                 \coordinate (A) at (0, 3);          % Right-angle corner (top-left)
@@ -160,7 +160,7 @@
         </p>
 
         <image width="60%">
-            <latex-image xml:id="tikz-7-1-top-bottom">
+            <latex-image label="tikz-7-1-top-bottom">
             \begin{tikzpicture}
                 % Coordinates for Bottom Triangle
                 \coordinate (A) at (0, 3);          % Shared Right-angle corner
@@ -257,7 +257,7 @@
         </p>
 
         <image width="60%">
-            <latex-image xml:id="tikz-7-1-sqrt-3">
+            <latex-image label="tikz-7-1-sqrt-3">
             \begin{tikzpicture}
                 % Coordinates
                 \coordinate (A) at (0, 3);          % Right-angle corner (top-left)
@@ -293,7 +293,7 @@
 
             <!--% Triangle in branch position-->
             <image>
-                <latex-image xml:id="tikz-7-1-branch-pos">
+                <latex-image label="tikz-7-1-branch-pos">
                 \begin{tikzpicture}[scale=.75]
                     % Coordinates
                     \coordinate (A) at (0, 3);          % Right-angle corner (top-left)
@@ -323,7 +323,7 @@
             <!--%%%%%%%-->
             <!--% Triangle in standard 60 degree position-->
             <image>
-                <latex-image xml:id="tikz-7-1-std-60-pos">
+                <latex-image label="tikz-7-1-std-60-pos">
                 \begin{tikzpicture}[scale=.75]
                     % Coordinates: 
                     % Side 1 (horizontal): length = 3
@@ -355,7 +355,7 @@
             <!--%%%%%%%-->
             <!--% Triangle in standard 30 degree position-->
             <image>
-                <latex-image xml:id="tikz-7-1-std-30-pos">
+                <latex-image label="tikz-7-1-std-30-pos">
                 \begin{tikzpicture}[scale=.75]
                     % Coordinates:
                     % Side \sqrt{3} (horizontal bottom): length = 1.732 * 3 ≈ 5.196
@@ -404,7 +404,7 @@
         </p>
 
         <image width="60%">
-            <latex-image xml:id="tikz-7-1-angles-1">
+            <latex-image label="tikz-7-1-angles-1">
             \begin{tikzpicture}
                 % Draw Axes (without tick marks)
                 \draw[-&gt;, thick] (-3.7, 0) -- (3.7, 0) node[right] {$x$};
@@ -447,7 +447,7 @@
         </p>
 
         <image width="60%">
-            <latex-image xml:id="tikz-7-1-angles-2">
+            <latex-image label="tikz-7-1-angles-2">
             \begin{tikzpicture}
                 % Draw Axes (without tick marks)
                 \draw[-&gt;, thick] (-3.7, 0) -- (3.7, 0) node[right] {$x$};
@@ -490,7 +490,7 @@
         </p>
 
         <image width="60%">
-            <latex-image xml:id="tikz-7-1-neg-angles">
+            <latex-image label="tikz-7-1-neg-angles">
             \begin{tikzpicture}
                 % Draw Axes (without tick marks)
                 \draw[-&gt;, thick] (-3.7, 0) -- (3.7, 0) node[right] {$x$};

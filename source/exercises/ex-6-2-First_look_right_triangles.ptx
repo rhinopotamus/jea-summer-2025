@@ -277,7 +277,7 @@
                 of the Tie Beam.
             </p>
             <image>
-                <latex-image xml:id="tikz-6-2-roof-truss">
+                <latex-image label="tikz-6-2-roof-truss">
                 \begin{tikzpicture}[scale=0.35]
                     \coordinate (A) at (0,0);
                     \coordinate (B) at (24,0);

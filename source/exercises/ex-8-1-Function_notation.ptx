@@ -145,7 +145,8 @@
 
     <task>
         <p>
-            Solve the equation <m>p(W) = 300</m> and explain what it means in the story. Note: you should be able to solve exactly because the equation is linear. (Section 3.1)
+            Solve the equation <m>p(W) = 300</m> and explain what it means in the story. Note: you should be able to solve exactly because the equation is linear. 
+            (<xref ref="sec-3-1-Solving_linear_equations" text="type-global"/>)
         </p>
     </task>
 
@@ -196,7 +197,9 @@
 
     <task>
         <p>
-            Solve the equation <m>m(D) = 250</m> using the log-divides formula (Section 3.4) and explain what it means in the story.
+            Solve the equation <m>m(D) = 250</m> using the log-divides formula
+            (<xref ref="sec-3-4-Solving_exponential_equations" text="type-global"/>)
+            and explain what it means in the story.
         </p>
     </task>
 

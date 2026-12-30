@@ -59,7 +59,7 @@
         </p>
 
         <image>
-            <latex-image xml:id="tikz-8-2-cornhole-graph">
+            <latex-image label="tikz-8-2-cornhole-graph">
                 \begin{tikzpicture}[xscale=0.42, yscale=0.65]
   \draw[-&gt;] (-0.6, 0) -- (21.5, 0) node[right] {$D$ (ft)};
   \draw[-&gt;] (0, -2.2) -- (0, 8.2) node[above] {$H$ (ft)};
@@ -121,7 +121,7 @@
         </p>
 
         <image>
-            <latex-image xml:id="tikz-8-2-cornhole-graph-2">
+            <latex-image label="tikz-8-2-cornhole-graph-2">
                 \begin{tikzpicture}[xscale=0.24, yscale=0.24]
   \draw[-&gt;] (-11.5, 0) -- (27.5, 0) node[right] {$D$ (ft)};
   \draw[-&gt;] (0, -15.5) -- (0, 11.5) node[above] {$H$ (ft)};
@@ -176,7 +176,7 @@
         </p>
 
         <image>
-            <latex-image xml:id="tikz-8-2-cornhole-vertex">
+            <latex-image label="tikz-8-2-cornhole-vertex">
                 \begin{tikzpicture}[xscale=0.35, yscale=0.35]
   \draw[-&gt;] (-1.5, 0) -- (22, 0) node[right] {$D$ (ft)};
   \draw[-&gt;] (0, -2.3) -- (0, 8.8) node[above] {$H$ (ft)};
@@ -346,7 +346,7 @@
         </p>
 
         <image>
-            <latex-image xml:id="tikz-8-2-four-quadratics">
+            <latex-image label="tikz-8-2-four-quadratics">
                 \begin{tikzpicture}[xscale=0.42, yscale=0.22]
   % Gridlines: x every 1, y every 2
   \foreach \x in {-10, -9, ..., 10} {
@@ -428,7 +428,7 @@
         </p>
 
         <image>
-            <latex-image xml:id="tikz-8-2-four-cubics">
+            <latex-image label="tikz-8-2-four-cubics">
                 \begin{tikzpicture}[xscale=0.65, yscale=0.75]
   % Gridlines: x every 1 (-7 to 7), y every 1 (-5 to 5)
   \foreach \x in {-7, -6, ..., 7} {

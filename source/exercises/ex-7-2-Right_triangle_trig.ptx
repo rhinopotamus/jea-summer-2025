@@ -78,7 +78,7 @@
 
         <sidebyside widths="45% 45%">
             <image>
-                <latex-image xml:id="tikz-7-2-30-60-90">
+                <latex-image label="tikz-7-2-30-60-90">
                 \begin{tikzpicture}
                     % Coordinates:
                     % Side \sqrt{3} (horizontal bottom): length = 1.732 * 3 ≈ 5.196
@@ -109,7 +109,7 @@
             </image>
     
             <image>
-                <latex-image xml:id="tikz-7-2-45-45-90">
+                <latex-image label="tikz-7-2-45-45-90">
                 \begin{tikzpicture}
                     % Coordinates for 45-45-90 isosceles right triangle (legs of equal length 3)
                     \coordinate (A) at (3, 0);    % Right-angle corner (bottom-right)

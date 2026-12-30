@@ -121,7 +121,7 @@
         </p>
 
         <image>
-            <latex-image xml:id="tikz-7-3-revolving-door">
+            <latex-image label="tikz-7-3-revolving-door">
             \begin{tikzpicture}[&gt;=stealth, scale=2.0]
                 % Grid / Axes
                 \draw[-&gt;, thick] (-1.7, 0) -- (1.7, 0) node[right] {$x$};
@@ -250,7 +250,7 @@
             Here's a top-view of what Aksel sees at the moment the four glass panels are vertical and horizontal.
         </p>
         <image>
-            <latex-image xml:id="tikz-7-3-revolving-door-2">
+            <latex-image label="tikz-7-3-revolving-door-2">
             \begin{tikzpicture}[&gt;=stealth, scale=2.0]
                 % Grid / Axes
                 \draw[-&gt;, thick] (-1.7, 0) -- (1.7, 0) node[right] {$x$};
@@ -409,7 +409,7 @@
             Remember Aksel and the revolving door?  Here's an overview picture of a position of the doors at another time.
         </p>
         <image>
-            <latex-image xml:id="tikz-7-3-revolving-door-3">
+            <latex-image label="tikz-7-3-revolving-door-3">
             \begin{tikzpicture}[&gt;=stealth, scale=2.0]
                 % Grid / Axes
                 \draw[-&gt;, thick] (-1.7, 0) -- (1.7, 0) node[right] {$x$};

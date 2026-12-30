@@ -13,19 +13,18 @@
 		</p>
 	</introduction>
 
-	<subsection component="not-workbook" xml:id="sec-4-1-affordable-housing">
+	<subsection component="not-workbook" xml:id="ss-4-1-affordable-housing">
 		<title>Affordable housing</title>
 		
 		
 		<p>
 			A family with one full-time worker earning minimum wage cannot afford the local fair-market rent for a two-bedroom apartment anywhere in the United States. Even families earning above minimum can struggle to rent an apartment for less than 30% of their income. As a result, many people need affordable housing. There are various local, state, and federally funded programs as well as non-profit agencies working to increase availability.
-			<aside>
-				<p>
-					Source: U.S. Department of Housing and Urban Development
-				</p>
-			</aside>
 		</p>
-
+		<aside>
+			<p>
+				Source: U.S. Department of Housing and Urban Development
+			</p>
+		</aside>
 
 		<p>
 			In our city there are about 64,100 apartments considered affordable. So the city partnered with local developers to build 7,800 more apartments each year. Our variables are

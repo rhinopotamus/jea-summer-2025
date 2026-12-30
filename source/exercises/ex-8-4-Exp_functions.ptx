@@ -19,7 +19,7 @@ Exercises 1-4 are available in a separate workbook format.
             and the graph is drawn below.
         </p>
         <image>
-            <latex-image>
+            <latex-image label="tikz-8-4-dry-mug">
 \begin{tikzpicture}[x=0.52cm, y=0.52cm]
 % Fake coords: xp = H/2 (0 to 12 -&gt; H = 0 to 24), yp = W/10 (0 to 8 -&gt; W = 0 to 80)
 \foreach \xp in {1,2,3,4,5,6,7,8,9,10,11,12} {
@@ -85,7 +85,7 @@ Exercises 1-4 are available in a separate workbook format.
             Here is the graph.
         </p>
         <image>
-            <latex-image>
+            <latex-image label="tikz-8-4-smart-grid">
         \begin{tikzpicture}[x=0.75cm, y=0.65cm]
         % Grid lines: M = 1..12 (step 1), S = 200..2000 (step 200 -&gt; y = 1..10)
         \foreach \x in {1,2,...,12} {
@@ -193,7 +193,7 @@ Exercises 1-4 are available in a separate workbook format.
 <exercise xml:id="balance-exp-functions" component="not-workbook">
     <statement>
         <p>
-            The balance <m>B = b(Y)</m> (in dollars) of a small savings account <m>Y</m> years after a <m>\</m> deposit is described by the function <m>b(Y) = 450(1.055)^{Y}</m>. Is the balance increasing or decreasing? Use the Exponential Base Change Formula to rewrite the equation using <m>e</m> as the base. Then check both equations at <m>Y = 0</m> and <m>Y = 10</m> to confirm that you get (approximately) the same answer.
+            The balance <m>B = b(Y)</m> (in dollars) of a small savings account <m>Y</m> years after a <m>\$450</m> deposit is described by the function <m>b(Y) = 450(1.055)^{Y}</m>. Is the balance increasing or decreasing? Use the Exponential Base Change Formula to rewrite the equation using <m>e</m> as the base. Then check both equations at <m>Y = 0</m> and <m>Y = 10</m> to confirm that you get (approximately) the same answer.
         </p>
     </statement>
 </exercise>
@@ -222,7 +222,7 @@ Exercises 1-4 are available in a separate workbook format.
             The graph is drawn below.
         </p>
         <image>
-            <latex-image>
+            <latex-image label="tikz-8-4-ballpark-attendance">
         \begin{tikzpicture}[x=1.25cm, y=0.72cm]
         % Scaled coords: x_p = T/10 (0 to 6 -&gt; T = 0 to 60), y_p = B/5000 (0 to 6 -&gt; B = 0 to 30000)
         % Minor grid lines at every tick mark: every 5 min (0.5 in x_p) and every 2500 (0.5 in y_p)

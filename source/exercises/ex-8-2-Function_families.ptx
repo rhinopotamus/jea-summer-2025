@@ -11,9 +11,13 @@
 
 <exercise xml:id="plumbers-function-families">
     <introduction>
+        
         <p>
             <!-- workbook-->I'm comparing the rate for plumbers using the variables <m>T</m> for the time the plumber takes (in hours) and <m>P</m> for the plumber's total charge (in dollars) as a function of T. We have the following equations:
         </p>
+        <aside>
+            <p>Story also appears in <xref ref="sec-2-1-First_look_linear" text="type-global"/> and <xref ref="sec-4-1-Modeling_linear_equations" text="type-global"/>.</p>
+        </aside>
         <tabular>
             <row>
                 <cell>James <m>a(T) =50+120T</m></cell>
@@ -27,10 +31,6 @@
         <p>
             Each of these functions is a <alert>linear function</alert>. Luigi's function is a special case called a <alert>constant function</alert>.
         </p>
-
-        <aside>
-            <p>Story also appears in Section 2.1 and Section 4.1</p>
-        </aside>
     </introduction>
     <task>
         <p>
@@ -159,7 +159,7 @@
             </row>
         </tabular>
         <p>
-            Each of these temperatures is being modeled by an <alert>saturation function</alert> which is a type of <alert>exponential function</alert>. It might be helpful to know that on the Farhenheit temperature scale that water freezes at 32<m>^{\circ}</m>F, water boils at 212<m>^{\circ}</m>F, room temperature is 68-72<m>^{\circ}</m>F, and a hot summer day is 80-100<m>^{\circ}</m>F.
+            Each of these temperatures is being modeled by a <alert>saturation function</alert> which is a type of <alert>exponential function</alert>. It might be helpful to know that on the Farhenheit temperature scale that water freezes at 32<degree />F, water boils at 212<degree />F, room temperature is 68-72<degree />F, and a hot summer day is 80-100<degree />F.
         </p>
     </introduction>
     <task>
@@ -535,27 +535,27 @@
         <p>
             Foung just hates carrying cash and when he uses his credit card he loses track of his budget. His solution? Start each semester with prepaid cards for things he buys regularly. He estimates what his weekly spending will be on each card and writes linear equations to estimate the balance, <m>B</m> (in dollars) as a function of the week <m>W</m>.
             <ul>
-                <task>
+                <li>
                     <p>
                         <alert>Parking pass:</alert> <m>p(W) = -20W + 500</m>
                     </p>
-                </task>
-                <task>
+                </li>
+                <li>
                     <p>
                         <alert>Coffee Shop card:</alert> <m>c(W) = -12W + 200</m>
                     </p>
-                </task>
-                <task>
+                </li>
+                <li>
                     <p>
                         <alert>Snack Shop card:</alert> <m>s(W) = -6W + 100</m>
                     </p>
-                </task>
-                <task>
+                </li>
+                <li>
                     <p>
                         <alert>Express Bus pass:</alert> <m>e(W) = -8W + 120</m>
                     </p>
         
-                </task>
+                </li>
             </ul>
         </p>
     </introduction>

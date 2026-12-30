@@ -21,7 +21,7 @@
         </p>
 
         <image width="75%">
-            <latex-image xml:id="tikz-7-2-insertion-pathway">
+            <latex-image label="tikz-7-2-insertion-pathway">
             \begin{tikzpicture}
                 % Define coordinates: Origin (left), Right angle (right), Top vertex
                 \coordinate (A) at (0, 0);
@@ -72,7 +72,7 @@
         </p>
     
         <image>
-            <latex-image xml:id="tikz-7-2-opp-adj-hyp">
+            <latex-image label="tikz-7-2-opp-adj-hyp">
             \begin{tikzpicture}
                 % Define coordinates: Origin (left), Right angle (right), Top vertex
                 \coordinate (A) at (0, 0);
@@ -166,7 +166,7 @@
         </p>
 
         <image>
-            <latex-image xml:id="tikz-7-2-new-design">
+            <latex-image label="tikz-7-2-new-design">
             \begin{tikzpicture}
                 % Coordinates scaled to match real proportions (a = 38, b = 31)
                 % Angle theta = atan(31/38) ≈ 39.22 degrees

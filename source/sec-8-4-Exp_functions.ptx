@@ -89,7 +89,7 @@
         </p>
 
         <image>
-            <latex-image xml:id="tikz-8-4-carbonation">
+            <latex-image label="tikz-8-4-carbonation">
 \begin{tikzpicture}[x=0.12cm, y=0.055cm]
     % Grid lines (every 5 on T up to 90, every 10 on C from 10 to 100)
     \foreach \t in {5,10,15,20,25,30,35,40,45,50,55,60,65,70,75,80,85,90} {

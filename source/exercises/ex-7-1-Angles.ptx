@@ -22,7 +22,7 @@
                 What is the center angle <m>\alpha</m> on the roof of a Tudor house?
             </p>
             <image width="60%">
-                <latex-image xml:id="tikz-7-1-ex-1-a">
+                <latex-image label="tikz-7-1-ex-1-a">
                 \begin{tikzpicture}[scale=1]
                     % Coordinates
                     \coordinate (A) at (0, 0);
@@ -55,7 +55,7 @@
                 What is the center angle <m>\beta</m> on the roof of a Gothic Revival house? 
             </p>
             <image width="60%">
-                <latex-image xml:id="tikz-7-1-ex-1-b">
+                <latex-image label="tikz-7-1-ex-1-b">
                 \begin{tikzpicture}
                     % Coordinates
                     \coordinate (A) at (0, 0);
@@ -134,7 +134,7 @@
             </aside>
 
             <image>
-                <latex-image xml:id="tikz-7-2-ex-1-d">
+                <latex-image label="tikz-7-2-ex-1-d">
                 \begin{tikzpicture}[line width=1.5pt, scale=0.22]
                     % Coordinates: width ≈ 47.83 ft, height = 4 ft
                     \coordinate (A) at (0, 0);
@@ -215,7 +215,7 @@
         </p>
 
         <image width="60%">
-            <latex-image xml:id="tikz-7-1-ex-3">
+            <latex-image label="tikz-7-1-ex-3">
             \begin{tikzpicture}[scale=1]
                 % Coordinates
                 \coordinate (A) at (0, 3); % Right-angle corner (top-left)
@@ -280,7 +280,7 @@
             Suba is tossing and turning.  Can't sleep!  She looks at the clock and it says 2:50 AM (and 20 seconds). Argh.  Suba wonders, what angle each of the clock hands has traveled since midnight when she went to bed?
         </p>
         <image width="60%">
-            <latex-image xml:id="tikz-7-2-ex-4">
+            <latex-image label="tikz-7-2-ex-4">
             \begin{tikzpicture}[scale=1]
                 % Clock face outline
                 \draw[thick] (0,0) circle (2);
