@@ -1,8 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 
 <section xml:id="sec-7-1-Angles" xmlns:xi="http://www.w3.org/2001/XInclude">
-	<title component="not-workbook">Angles</title>
-	<title component="workbook">Angles - Practice exercises</title>
+	<title >Angles</title>
 
 	<subsection xml:id="ss-7-1-neighborhood-angles" component="not-workbook">
         <title>Neighborhood angles</title>
@@ -554,7 +553,7 @@
         </p>
     </subsection>
 	
-    <subsection xml:id="ss-7-1-greek-letters">
+    <subsection xml:id="ss-7-1-greek-letters" component="not-workbook">
         <title>Naming angles with Greek letters</title>
         <p>
             Textbooks often name angles using Greek letters. Two commonly used Greek letters are

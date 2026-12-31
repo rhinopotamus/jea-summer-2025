@@ -10,277 +10,287 @@
     </p>
 </introduction>
 
-<exercise xml:id="dehumidifier-sine-models">
-    <introduction>
-        <p>
-            Sara and her brother Nahiz run a small coffee shop, Qamaria Cafe. The basement serves as storage and tends to be fairly humid so they run a dehumidifier to remove water from the air. The dehumidifier automatically cycles on and off. When it turns off, the humidity rises a bit and when it turns back on, the humidity falls again. The humidity (<m>H</m>%) depends on the time (<m>T</m> hours) where we measure time from 12:00 PM (midnight) when the machine turns off. An equation describing this dependence is
-            <md>
-                H = 10\sin(90T)+45
-            </md>
-            where the sine function is set to take inputs in degrees.
-        </p>
-    </introduction>
-    <task>
-        <statement>
+<page>
+    <exercise xml:id="dehumidifier-sine-models">
+        <introduction>
             <p>
-                According to the equation, what is the humidity level at midnight? Hint: <m>T = 0</m>. 
+                Sara and her brother Nahiz run a small coffee shop, Qamaria Cafe. The basement serves as storage and tends to be fairly humid so they run a dehumidifier to remove water from the air. The dehumidifier automatically cycles on and off. When it turns off, the humidity rises a bit and when it turns back on, the humidity falls again. The humidity (<m>H</m>%) depends on the time (<m>T</m> hours) where we measure time from 12:00 PM (midnight) when the machine turns off. An equation describing this dependence is
+                <md>
+                    H = 10\sin(90T)+45
+                </md>
+                where the sine function is set to take inputs in degrees.
             </p>
-        </statement>
-    </task>
-    <task>
-        <statement>
-            <p>
-                Make a table showing the humidity at midnight, 1:00 AM, 2:00 AM, 3:00 AM, 4:00 AM, 5:00 AM, 6:00 AM, 7:00 AM and 8:00 AM. 
-            </p>
-        </statement>
-    </task>
-    <task>
-        <statement>
-            <p>
-                Draw a graph illustrating the relationship.
-            </p>
-        </statement>
-    </task>
-    <task>
-        <statement>
-            <p>
-                What is the average humidity level? Hint: it's the height of the midline of the graph. 
-            </p>
-        </statement>
-    </task>
-    <task>
-        <statement>
-            <p>
-                How often does the humidifier make a full cycle (on/off)?  Hint: it's the period.
-            </p>
-        </statement>
-    </task>
-</exercise>
+        </introduction>
+        <task workspace="2.5in">
+            <statement>
+                <p>
+                    According to the equation, what is the humidity level at midnight? Hint: <m>T = 0</m>.
+                </p>
+            </statement>
+        </task>
+        <task workspace="4in">
+            <statement>
+                <p>
+                    Make a table showing the humidity at midnight, 1:00 AM, 2:00 AM, 3:00 AM, 4:00 AM, 5:00 AM, 6:00 AM, 7:00 AM and 8:00 AM.
+                </p>
+            </statement>
+        </task>
+        <task>
+            <statement>
+                <p>
+                    Draw a graph illustrating the relationship.
+                </p>
+                <image component="workbook" source='GraphPaper.jpg' width="90%" />
+            </statement>
+        </task>
+        <task workspace="1in">
+            <statement>
+                <p>
+                    What is the average humidity level? Hint: it's the height of the midline of the graph.
+                </p>
+            </statement>
+        </task>
+        <task workspace="3in">
+            <statement>
+                <p>
+                    How often does the humidifier make a full cycle (on/off)?  Hint: it's the period.
+                </p>
+            </statement>
+        </task>
+    </exercise>
+</page>
 
-<exercise xml:id="latte-revenue-sine-models">
-    <introduction>
-        <p>
-            Sara's specialty is lattes <ndash/> hot espresso coffee with steamed milk. Qamaria Cafe's monthly latte revenue goes up and down depending on the season. Based on data from 2025, Sara estimates that
-            <md>
-                R=6000\sin(30M)+8000
-            </md>
-            where
-            <md>
-                M = \text{ time (in months since October 2025) }\sim \text{ indep}
-            </md>
-            <md>
-                R = \text{ latte revenue (in \$) }\sim \text{ dep}
-            </md>
-            and the sine function is set to take inputs in degrees.
-        </p>
+<page>
+    <exercise xml:id="latte-revenue-sine-models">
+        <introduction>
+            <p>
+                Sara's specialty is lattes <ndash/> hot espresso coffee with steamed milk. Qamaria Cafe's monthly latte revenue goes up and down depending on the season. Based on data from 2025, Sara estimates that
+                <md>
+                    R=6000\sin(30M)+8000
+                </md>
+                where
+                <md>
+                    M = \text{ time (in months since October 2025) }\sim \text{ indep}
+                </md>
+                <md>
+                    R = \text{ latte revenue (in \$) }\sim \text{ dep}
+                </md>
+                and the sine function is set to take inputs in degrees.
+            </p>
+    
+            <p>
+                Nahiz drew a graph showing three years of expected revenue if Sara's model continues.
+            </p>
+            <image width="70%">
+                <latex-image label="tikz-7-4-latte-revenue">
+                \begin{tikzpicture}[xscale=0.2333, yscale=0.35]
+                    % Grid lines (horizontal)
+                    \draw[gray!20, line width=0.4pt] (0,2) -- (36,2);
+                    \draw[gray!20, line width=0.4pt] (0,4) -- (36,4);
+                    \draw[gray!20, line width=0.4pt] (0,6) -- (36,6);
+                    \draw[gray!20, line width=0.4pt] (0,8) -- (36,8);
+                    \draw[gray!20, line width=0.4pt] (0,10) -- (36,10);
+                    \draw[gray!20, line width=0.4pt] (0,12) -- (36,12);
+                    \draw[gray!20, line width=0.4pt] (0,14) -- (36,14);
+    
+                    % Grid lines (vertical)
+                    \foreach \x in {0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36} {
+                        \draw[gray!20, line width=0.4pt] (\x,0) -- (\x,14);
+                    }
+    
+                    % Axes
+                    \draw[-&gt;, thick] (0,0) -- (37.5,0) node[below right] {$M$};
+                    \draw[-&gt;, thick] (0,0) -- (0,15.5) node[above left] {$R$};
+    
+                    % Y-axis ticks and labels
+                    \foreach \y/\label in {2/2000, 4/4000, 6/6000, 8/8000, 10/10000, 12/12000, 14/14000} {
+                        \draw (0.3,\y) -- (-0.3,\y) node[left] {\small\label};
+                    }
+                    \node[left] at (-0.3,0) {\small 0};
+    
+                    % X-axis ticks and labels (3 years / 36 months)
+                    \foreach \x in {0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36} {
+                        \draw (\x, 0.25) -- (\x, -0.25) node[below] {\small\x};
+                    }
+    
+                    % Plot the Sine Curve R = 6*sin(30*M) + 8
+                    \draw[smooth, ultra thick, blue!80!black, domain=0:36, samples=200]
+                        plot (\x, {6*sin(30*\x) + 8});
+                \end{tikzpicture}
+                </latex-image>
+            </image>
+        </introduction>
+        <task workspace="1.75in">
+            <statement>
+                <p>
+                    According to the equation, what is the latte revenue in October 2026?  Indicate the point on the graph that shows the answer.
+                </p>
+            </statement>
+        </task>
+        <task workspace="1.75in">
+            <statement>
+                <p>
+                    According to the graph, what is the highest latte revenue and in which month of the year does it occur? Explain why your answer makes sense.
+                </p>
+            </statement>
+        </task>
+        <task workspace="2in">
+            <statement>
+                <p>
+                    According to the graph, what is the lowest latte revenue and in which month does it occur? Explain why your answer makes sense.
+                </p>
+            </statement>
+        </task>
+        <task workspace="2in">
+            <statement>
+                <p>
+                    According to the graph, what is the period of this sine model and what does it mean in the story?
+                </p>
+            </statement>
+        </task>
+        <task workspace="2in">
+            <statement>
+                <p>
+                    How could we calculate the period of this sine model from the equation?
+                </p>
+            </statement>
+        </task>
+        <task workspace="0in">
+            <statement>
+                <p>
+                    If we were to include iced latte sales, how do you think the graph would change?  Note: iced lattes are lovely when it's hot out!
+                </p>
+            </statement>
+        </task>
+    </exercise>
+</page>
 
-        <p>
-            Nahiz drew a graph showing three years of expected revenue if Sara's model continues.
-        </p>
-        <image>
-            <latex-image label="tikz-7-4-latte-revenue">
-            \begin{tikzpicture}[xscale=0.2333, yscale=0.35]
-                % Grid lines (horizontal)
-                \draw[gray!20, line width=0.4pt] (0,2) -- (36,2);
-                \draw[gray!20, line width=0.4pt] (0,4) -- (36,4);
-                \draw[gray!20, line width=0.4pt] (0,6) -- (36,6);
-                \draw[gray!20, line width=0.4pt] (0,8) -- (36,8);
-                \draw[gray!20, line width=0.4pt] (0,10) -- (36,10);
-                \draw[gray!20, line width=0.4pt] (0,12) -- (36,12);
-                \draw[gray!20, line width=0.4pt] (0,14) -- (36,14);
+<page>
+    <exercise xml:id="piston-sine-models">
+        <introduction>
+            <p>
+                Inside a car's engine, controlled micro-explosions of gasoline push a metal cylinder called a piston up and down. The piston's movement turns these explosions into rotational force that powers the vehicle's wheels. When a car is parked with its engine running (idling) the height, <m>H</m> cm, of the middle of the piston (above the base) is given by the equation
+                <md>
+                    H=4 \sin(4500\ S) + 10
+                </md>
+                where <m>S</m> is the time since the car started, measured in seconds, and the sine function is set to take inputs in degrees.
+            </p>
+        </introduction>
+        <task workspace="3.5in">
+            <statement>
+                <p>
+                    Make a table showing the height of the middle of the piston after 0, 0.02, 0.04, 0.06, 0.08, 0.10, 0.12, 0.14, 0.16, 0.18, and 0.20 seconds.
+                </p>
+            </statement>
+        </task>
+        <task workspace="3.5in">
+            <statement>
+                <p>
+                    Use the equation to find the period and explain what it means in the story.
+                </p>
+            </statement>
+        </task>
+        <task>
+            <statement>
+                <p>
+                    Draw a graph showing the height of the piston for the first 0.20 seconds.
+                </p>
+                <image component="workbook" source='GraphPaper.jpg' width="90%" />
+            </statement>
+        </task>
+        <task workspace="0.5in">
+            <statement>
+                <p>
+                    What does the constant 10 mean in the story and what are its units?
+                </p>
+            </statement>
+        </task>
+        <task workspace="0.5in">
+            <statement>
+                <p>
+                    What does the 4 mean in the story and what are its units?
+                </p>
+            </statement>
+        </task>
+        <task workspace="0.25in">
+            <statement>
+                <p>
+                    Indicate where we can see 10, 4, and 0.08 on the graph.
+                </p>
+            </statement>
+        </task>
+        <task workspace="1in">
+            <statement>
+                <p>
+                    The car's engine runs at 0.08 seconds per cycle.  Convert units to see that the car's engine runs at 12.5 cycles per second.
+                </p>
+            </statement>
+        </task>
+        <task workspace="1in">
+            <statement>
+                <p>
+                    Convert units to calculate the RPM, which is revolutions (or cycles) per minute.
+                </p>
+            </statement>
+        </task>
+    </exercise>
+</page>
 
-                % Grid lines (vertical)
-                \foreach \x in {0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36} {
-                    \draw[gray!20, line width=0.4pt] (\x,0) -- (\x,14);
-                }
-
-                % Axes
-                \draw[-&gt;, thick] (0,0) -- (37.5,0) node[below right] {$M$};
-                \draw[-&gt;, thick] (0,0) -- (0,15.5) node[above left] {$R$};
-
-                % Y-axis ticks and labels
-                \foreach \y/\label in {2/2000, 4/4000, 6/6000, 8/8000, 10/10000, 12/12000, 14/14000} {
-                    \draw (0.3,\y) -- (-0.3,\y) node[left] {\small\label};
-                }
-                \node[left] at (-0.3,0) {\small 0};
-
-                % X-axis ticks and labels (3 years / 36 months)
-                \foreach \x in {0, 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36} {
-                    \draw (\x, 0.25) -- (\x, -0.25) node[below] {\small\x};
-                }
-
-                % Plot the Sine Curve R = 6*sin(30*M) + 8
-                \draw[smooth, ultra thick, blue!80!black, domain=0:36, samples=200] 
-                    plot (\x, {6*sin(30*\x) + 8});
-            \end{tikzpicture}
-            </latex-image>
-        </image>
-    </introduction>
-    <task>
-        <statement>
+<page>
+    <exercise xml:id="tides-sine-models">
+        <introduction>
             <p>
-                According to the equation, what is the latte revenue in October 2026?  Indicate the point on the graph that shows the answer.
+                Ocean tides force seawater to flow back and forth through a narrow opening into a bay. At midnight on Monday, the water reached <q>slack tide</q>, momentarily stopping before it began flowing inward. The water's speed (measured in knots) changes continuously: positive values mean water is rushing into the bay, while negative values mean water is flowing out toward the ocean. The water reaches a maximum inward speed of <m>+4\text{ knots}</m>, drops back to <m>0\text{ knots}</m> at slack tide, reaches a peak outward speed of <m>-4\text{ knots}</m>, and then returns to <m>0\text{ knots}</m> to repeat the process. This complete back-and-forth cycle repeats every 12 hours and 25 minutes.
             </p>
-        </statement>
-    </task>
-    <task>
-        <statement>
+    
             <p>
-                According to the graph, what is the highest latte revenue and in which month of the year does it occur? Explain why your answer makes sense.
+                This water flow can be modeled with a sine equation where
+                <md>
+                    H = \text{time (hours since midnight)}\sim \text{indep}
+                </md>
+                <md>
+                    S = \text{water's speed (knots)}\sim \text{dep}
+                </md>
+                and the sine function is set to take inputs in degrees.
             </p>
-        </statement>
-    </task>
-    <task>
-        <statement>
-            <p>
-                According to the graph, what is the lowest latte revenue and in which month does it occur? Explain why your answer makes sense. 
-            </p>
-        </statement>
-    </task>
-    <task>
-        <statement>
-            <p>
-                According to the graph, what is the period of this sine model and what does it mean in the story? 
-            </p>
-        </statement>
-    </task>
-    <task>
-        <statement>
-            <p>
-                How could we calculate the period of this sine model from the equation?
-            </p>
-        </statement>
-    </task>
-    <task>
-        <statement>
-            <p>
-                If we were to include iced latte sales, how do you think the graph would change?  Note: iced lattes are lovely when it's hot out! 
-            </p>
-        </statement>
-    </task>
-</exercise>
-
-<exercise xml:id="piston-sine-models">
-    <introduction>
-        <p>
-            Inside a car's engine, controlled micro-explosions of gasoline push a metal cylinder called a piston up and down. The piston's movement turns these explosions into rotational force that powers the vehicle's wheels. When a car is parked with its engine running (idling) the height, <m>H</m> cm, of the middle of the piston (above the base) is given by the equation
-            <md>
-                H=4 \sin(4500S) + 10
-            </md>
-            where <m>S</m> is the time since the car started, measured in seconds, and the sine function is set to take inputs in degrees.
-        </p>
-    </introduction>
-    <task>
-        <statement>
-            <p>
-                Make a table showing the height of the middle of the piston after 0, 0.02, 0.04, 0.06, 0.08, 0.10, 0.12, 0.14, 0.16, 0.18, and 0.20 seconds.
-            </p>
-        </statement>
-    </task>
-    <task>
-        <statement>
-            <p>
-                Use the equation to find the period and explain what it means in the story.
-            </p>
-        </statement>
-    </task>
-    <task>
-        <statement>
-            <p>
-                Draw a graph showing the height of the piston for the first 0.20 seconds.
-            </p>
-        </statement>
-    </task>
-    <task>
-        <statement>
-            <p>
-                What does the constant 10 mean in the story and what are its units? 
-            </p>
-        </statement>
-    </task>
-    <task>
-        <statement>
-            <p>
-                What does the 4 mean in the story and what are its units?
-            </p>
-        </statement>
-    </task>
-    <task>
-        <statement>
-            <p>
-                Indicate where we can see 10, 4, and 0.08 on the graph. 
-            </p>
-        </statement>
-    </task>
-    <task>
-        <statement>
-            <p>
-                The car's engine runs at 0.08 seconds per cycle.  Convert units to see that the car's engine runs at 12.5 cycles per second.
-            </p>
-        </statement>
-    </task>
-    <task>
-        <statement>
-            <p>
-                Convert units to calculate the RPM, which is revolutions (or cycles) per minute.
-            </p>
-        </statement>
-    </task>
-</exercise>
-
-<exercise xml:id="tides-sine-models">
-    <introduction>
-        <p>
-            Ocean tides force seawater to flow back and forth through a narrow opening into a bay. At midnight on Monday, the water reached <q>slack tide</q>, momentarily stopping before it began flowing inward. The water's speed (measured in knots) changes continuously: positive values mean water is rushing into the bay, while negative values mean water is flowing out toward the ocean. The water reaches a maximum inward speed of <m>+4\text{ knots}</m>, drops back to <m>0\text{ knots}</m> at slack tide, reaches a peak outward speed of <m>-4\text{ knots}</m>, and then returns to <m>0\text{ knots}</m> to repeat the process. This complete back-and-forth cycle repeats every 12 hours and 25 minutes.
-        </p>
-
-        <p>
-            This water flow can be modeled with a sine equation where
-            <md>
-                H = \text{time (hours since midnight)}\sim \text{indep}
-            </md>
-            <md>
-                S = \text{water's speed (knots)}\sim \text{dep}
-            </md>
-            and the sine function is set to take inputs in degrees.
-        </p>
-    </introduction>
-    <task>
-        <statement>
-            <p>
-                According to the story, what is the midline of the sine model?  Hint: it occurs at the slack tide.
-            </p>
-        </statement>
-    </task>
-    <task>
-        <statement>
-            <p>
-                According to the story, what is the amplitude of the sine model?
-            </p>
-        </statement>
-    </task>
-    <task>
-        <statement>
-            <p>
-                According to the story, what is the period of the sine model? 
-            </p>
-        </statement>
-    </task>
-    <task>
-        <statement>
-            <p>
-                Convert 12 hours and 25 minutes to decimal hours.
-            </p>
-        </statement>
-    </task>
-    <task>
-        <statement>
-            <p>
-                Write an equation showing how the water's speed varies over time. Hint: You will need to use the number 360 and your answer to (d) to find the constant multiplying <m>H</m> in the equation.
-            </p>
-        </statement>
-    </task>
-</exercise>
+        </introduction>
+        <task workspace="0.5in">
+            <statement>
+                <p>
+                    According to the story, what is the midline of the sine model?  Hint: it occurs at the slack tide.
+                </p>
+            </statement>
+        </task>
+        <task workspace="0.5in">
+            <statement>
+                <p>
+                    According to the story, what is the amplitude of the sine model?
+                </p>
+            </statement>
+        </task>
+        <task workspace="0.5in">
+            <statement>
+                <p>
+                    According to the story, what is the period of the sine model?
+                </p>
+            </statement>
+        </task>
+        <task workspace="0.5in">
+            <statement>
+                <p>
+                    Convert 12 hours and 25 minutes to decimal hours.
+                </p>
+            </statement>
+        </task>
+        <task workspace="2in">
+            <statement>
+                <p>
+                    Write an equation showing how the water's speed varies over time. Hint: You will need to use the number 360 and your answer to (d) to find the constant multiplying <m>H</m> in the equation.
+                </p>
+            </statement>
+        </task>
+    </exercise>
+</page>
 
 <exercise xml:id="food-bank-sine-models" component="not-workbook">
     <introduction>
